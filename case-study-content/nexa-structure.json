@@ -1,0 +1,92 @@
+{
+  "research": {
+    "participants": 25,
+    "method": "Google Form survey",
+    "audience": "Students, interns and professionals working in small to mid-size teams.",
+    "focus": "Everyday team communication",
+    "topics": [
+      {"title": "Current tools", "question": "Which communication tools are people already using?"},
+      {"title": "Communication frequency", "question": "How often do people connect with their team?"},
+      {"title": "Messaging challenges", "question": "Where does using a messaging tool become difficult?"},
+      {"title": "Productivity features", "question": "Which features would make collaboration easier?"},
+      {"title": "Devices & habits", "question": "How do devices and everyday usage habits shape the experience?"}
+    ]
+  },
+  "architecture": {
+    "entry": ["Splash screen", "Onboarding · 3 screens", "Login / Sign up", "Create / Join workspace"],
+    "destinations": [
+      {
+        "name": "Home",
+        "purpose": "The workspace at a glance.",
+        "groups": [
+          {"name": "Workspace overview", "children": ["Direct message preview", "Channels: General, Human Resources, Engineering/Dev, Finance", "Add teammates"]},
+          {"name": "Integrations", "children": ["Google Calendar", "VoxPilot"]},
+          {"name": "Create new", "children": ["New message", "Start meeting", "Add workspace"]}
+        ]
+      },
+      {
+        "name": "Direct Messages",
+        "purpose": "One-to-one conversations.",
+        "groups": [{"name": "Conversation list"}, {"name": "Message detail"}, {"name": "New message"}]
+      },
+      {
+        "name": "Notifications",
+        "purpose": "Updates with a clear next step.",
+        "groups": [
+          {"name": "Filters", "children": ["All", "Workspace Activity", "Direct Messages"]},
+          {"name": "Notification list"},
+          {"name": "Notification actions"}
+        ]
+      },
+      {
+        "name": "Settings",
+        "purpose": "Personal controls and support.",
+        "groups": [{"name": "Profile"}, {"name": "App Preferences"}, {"name": "Privacy & Security"}, {"name": "Help & Support"}]
+      }
+    ]
+  },
+  "journeys": [
+    {
+      "id": "getting-started", "label": "Getting started", "title": "Find your way into a workspace.",
+      "description": "Splash and onboarding introduce NEXA. Account access then separates returning users from people joining for the first time.",
+      "routes": [
+        {"title": "Returning user", "steps": ["Sign in", "Account verified", "Existing workspace?"], "outcomes": ["Yes → Home", "No → Workspace setup"], "note": "If sign-in fails, show an error and let the user retry without losing their place."},
+        {"title": "New user", "steps": ["Sign up", "Account created", "Workspace setup"], "note": "If account creation fails, explain the error and return to sign-up."},
+        {"title": "Create a workspace", "steps": ["Choose Create", "Enter details", "Create workspace & default channel", "Home"], "note": "Inviting teammates is optional after creation. A creation error returns to the details step."},
+        {"title": "Join a workspace", "steps": ["Choose Join", "Enter invite code / link", "Valid invite → Join", "Home"], "note": "An invalid invite returns to the code field with a clear error."}
+      ]
+    },
+    {
+      "id": "collaboration", "label": "Collaboration", "title": "Get to the right conversation.",
+      "description": "Channel conversations, direct messages and quick actions share a short route from the main navigation.",
+      "routes": [
+        {"title": "Workspace & channels", "steps": ["Home", "Select workspace", "Choose channel", "Conversation"], "note": "Read, send, reply, mention someone, share a file or start a meeting. Switching workspaces returns to the selected workspace’s Home."},
+        {"title": "Direct messages", "steps": ["Direct Messages", "Conversation list", "Select conversation", "Chat"], "note": "Send, reply, share files or start a meeting. For a new DM: New message → search/select a person → open chat → type and send. No match shows a no-results state."},
+        {"title": "Create new", "steps": ["Home → Create new", "Choose an action", "Choose people / workspace", "Conversation / Meeting / Setup"], "note": "New message selects a person; Start meeting selects participants or a channel; Add workspace returns to Create or Join."},
+        {"title": "Workspace management", "steps": ["Select workspace", "Workspace management", "Choose management action"], "note": "Add teammates, manage members, create channels, edit the workspace or open workspace settings."}
+      ]
+    },
+    {
+      "id": "notifications", "label": "Notifications", "title": "Turn an update into an action.",
+      "description": "Notifications lead back to their context, so the user can act without searching for the original conversation.",
+      "routes": [
+        {"title": "Find an update", "steps": ["Notifications", "List & optional filter", "Select update"], "note": "Filter by All, Workspace Activity or Direct Messages."},
+        {"title": "Mentions, replies & files", "steps": ["Select notification", "Identify update type", "Open related message / channel / file"], "note": "Mentions open the referenced message or channel. Replies open the conversation; file updates open the related channel or file."},
+        {"title": "Meeting invite", "steps": ["Open invite", "Accept or decline?"], "outcomes": ["Accept → Meeting / Calendar", "Decline → Update notification"], "note": "The invite leads to a meeting or calendar on acceptance, or records the declined invitation."}
+      ]
+    },
+    {
+      "id": "settings", "label": "Settings", "title": "Keep personal controls together.",
+      "description": "Settings groups account details, everyday preferences, security and support into predictable routes.",
+      "routes": [
+        {"title": "Profile & preferences", "steps": ["Settings", "Profile / App Preferences", "Edit profile / Adjust preferences"], "note": "Preferences include theme, language and data usage."},
+        {"title": "Security & support", "steps": ["Settings", "Privacy & Security / Help & Support", "Choose a control / Get help"], "note": "Security: two-factor authentication, discoverability and session history. Support: FAQs, contact support and report a problem."},
+        {"title": "Log out", "steps": ["Settings → Logout", "Confirm?"], "outcomes": ["Yes → Login", "No → Settings"], "note": "Confirmation gives the user a way to cancel and remain in the app."}
+      ]
+    }
+  ],
+  "sourceNotes": [
+    "Research method, participant count and question areas come from the user-supplied research image. No response percentages or measured findings are asserted.",
+    "Architecture and journeys translate the user-supplied IA and flow. Related paths and recovery loops are grouped for readability; the underlying actions and outcomes are preserved."
+  ]
+}

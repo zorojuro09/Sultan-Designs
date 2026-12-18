@@ -1,0 +1,137 @@
+{
+  "slug": "autopulse",
+  "name": "AutoPulse",
+  "category": "Mobility",
+  "tagline": "Keeping everyday car care in view.",
+  "summary": "A vehicle maintenance app concept that helps car owners understand their vehicle, track past servicing and find the next useful action.",
+  "role": "UI/UX Designer",
+  "scope": "Mobile app concept · 3 weeks",
+  "tools": [
+    "Figma"
+  ],
+  "overview": [
+    "AutoPulse brings vehicle health, maintenance history, service booking and fuel-station discovery into one mobile experience. The project aims to make car care easier to follow for people who depend on their vehicles every day.",
+    "The work moves from research and a user persona into navigation flows and final screens. A personal garage acts as the starting point, with routes into a selected car's details, available mechanics and nearby stations."
+  ],
+  "problem": {
+    "title": "Car care is easy to lose track of",
+    "paragraphs": [
+      "Car owners can struggle to remember service schedules, keep a maintenance history and understand repair costs. When these details are scattered or forgotten, it becomes harder to plan car care and respond to a repair need."
+    ],
+    "points": [
+      "Owners need a clearer picture of their vehicle's condition.",
+      "Maintenance records can be lost or left untracked.",
+      "Service schedules are easy to forget.",
+      "Finding help should connect naturally to the car that needs attention."
+    ]
+  },
+  "audience": [
+    "Everyday car owners who want to keep their vehicles in good condition.",
+    "Ride-hailing drivers who rely on their cars for work.",
+    "Professionals who use their vehicles daily."
+  ],
+  "goals": [
+    {
+      "title": "Make maintenance understandable",
+      "body": "Present vehicle information in a clear, manageable view, with enough detail to help owners decide what to check next."
+    },
+    {
+      "title": "Keep a useful service history",
+      "body": "Bring previous maintenance into the car's detail screen so users can review what has already been done."
+    },
+    {
+      "title": "Support the next action",
+      "body": "Connect the overview to service booking and station search. Reminders are also part of the stated goal for reducing missed servicing."
+    }
+  ],
+  "process": [
+    {
+      "title": "Explore existing experiences",
+      "body": "The research included competitive analysis, reviews of existing maintenance apps and informal interviews with car owners. The work highlighted poor understanding of vehicle condition and lost maintenance records as recurring pain points."
+    },
+    {
+      "title": "Define a practical user need",
+      "body": "The persona describes an owner who wants to keep his car in good condition but forgets service schedules and does not track past maintenance. This frames the product around clarity and continuity, rather than adding more technical information to remember."
+    },
+    {
+      "title": "Map ownership and everyday tasks",
+      "body": "New users move from signing up to adding their cars; returning users sign in and reach the home screen. The flow identifies Home, Car Details and Locate Stations as the main destinations. Separate task flows outline booking a service and finding directions to a fuel station."
+    },
+    {
+      "title": "Develop the interface",
+      "body": "The final designs show account access, adding a first car, a garage with multiple vehicles, vehicle details, mechanic selection and a map-based station search. These screens demonstrate how the concept connects an overview with more specific tasks."
+    }
+  ],
+  "decisions": [
+    {
+      "title": "Start with the user's own garage",
+      "body": "The home screen emphasizes the selected vehicle, with controls for moving between cars. This makes the relationship between a car and its information visible, particularly for someone managing more than one vehicle."
+    },
+    {
+      "title": "Pair a summary with the underlying details",
+      "body": "A vehicle-health card offers a quick overview; the detail screen separates battery, tyres, oil and brakes and lists past maintenance. The layout gives users a quick first read with a route to the details behind it."
+    },
+    {
+      "title": "Place history beside current condition",
+      "body": "Maintenance records appear below the vehicle's component information. Keeping past work near the current status helps the screen tell a more useful story than an isolated status indicator."
+    },
+    {
+      "title": "Give service and station search distinct routes",
+      "body": "The service flow leads from car details to mechanic selection and booking. The station flow leads from search to a map location and directions. Each route has its own clear sequence, making the next action easier to understand."
+    }
+  ],
+  "outcome": {
+    "title": "A connected car-care concept",
+    "paragraphs": [
+      "The result is a set of mobile interface designs covering the garage, vehicle details, maintenance history, service booking and fuel-station discovery. The experience connects understanding a car's status with taking action."
+    ]
+  },
+  "reflection": [
+    "The next validation step would be checking whether owners understand the status summary and can locate the relevant service record or booking route without help.",
+    "A further iteration could clarify how maintenance dates are entered, how reminders behave and where vehicle-health information comes from. Those details would be essential to making the concept trustworthy."
+  ],
+  "media": [
+    {
+      "id": "research-summary",
+      "title": "Research and user needs",
+      "description": "Import a readable research summary or persona export showing the documented car-owner needs. Include the basis for any percentages if retaining the charts.",
+      "filename": "assets/images/case-studies/autopulse/research-summary.webp",
+      "aspect": "16 / 9",
+      "caption": "Research themes and the needs of an everyday car owner."
+    },
+    {
+      "id": "task-flows",
+      "title": "Two everyday task flows",
+      "description": "Import high-resolution original diagrams for booking a service and finding a fuel station, placed side by side with readable step labels.",
+      "filename": "assets/images/case-studies/autopulse/task-flows.webp",
+      "aspect": "16 / 10",
+      "caption": "The service-booking and fuel-station tasks, step by step."
+    },
+    {
+      "id": "garage-details",
+      "title": "From garage to vehicle details",
+      "description": "Import final screen exports of the garage and car-details view, including the component summary and maintenance history.",
+      "filename": "assets/images/case-studies/autopulse/garage-details.webp",
+      "aspect": "16 / 10",
+      "caption": "The garage overview, component information and maintenance history."
+    },
+    {
+      "id": "service-stations",
+      "title": "Finding help and a nearby station",
+      "description": "Import final screen exports of the mechanic booking list and fuel-station map. Use original UI exports rather than the full case-study poster.",
+      "filename": "assets/images/case-studies/autopulse/service-stations.webp",
+      "aspect": "16 / 10",
+      "caption": "Mechanic selection and the map-based station search."
+    }
+  ],
+  "sourceNotes": [
+    "Source: user-supplied AutoPulse case-study image. Role, three-week duration, Figma, research methods, persona, task flows and screens are documented in that image.",
+    "The source reports 75% for poor understanding of vehicle condition and 40% for lost maintenance records, but does not state the research sample, question base or calculation. These are summarized qualitatively rather than published as substantiated statistics.",
+    "Some onboarding copy refers to Motocura. The narrative consistently uses the project name AutoPulse.",
+    "The source states reminders as a goal, but the supplied screens do not establish a completed reminder interaction. The copy presents reminders as an intention.",
+    "The decision explanations add rationale for visible interface choices. They do not assert new user research, proven behavior change or implemented integrations.",
+    "Vehicle-health percentages, costs and mechanic details shown in mockups are illustrative interface content. No diagnostic accuracy or live service availability is claimed."
+  ],
+  "approachTitle": "Map the next useful action.",
+  "designTitle": "Make car care easier to follow."
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "hikaru",
+  "name": "Hikaru",
+  "category": "Skincare · E-commerce",
+  "tagline": "A calmer way to discover everyday skincare.",
+  "summary": "A skincare storefront concept that brings product discovery, simple routines and reassurance together on one approachable homepage.",
+  "role": "UI/UX Designer",
+  "scope": "E-commerce homepage concept · 1 week",
+  "tools": [],
+  "overview": [
+    "Hikaru explores the homepage of a skincare e-commerce platform. The brief was to help people confidently discover, understand and choose products suited to their needs, while balancing education, trust and visual appeal.",
+    "The design moves from a clear introduction into featured products, everyday categories, a focused product story and guidance by skin concern. That sequence gives visitors several useful starting points instead of presenting a catalogue without context."
+  ],
+  "problem": {
+    "title": "Make the first choice feel manageable.",
+    "paragraphs": [
+      "Skincare browsing involves more than finding an attractive product. People need to understand where a product fits in a routine and whether it relates to their concern. A homepage has to introduce the store while helping visitors decide what to explore next."
+    ],
+    "points": [
+      "Explain the store's promise before asking visitors to shop.",
+      "Offer clear routes through product types and skin concerns.",
+      "Keep product information readable alongside expressive photography."
+    ]
+  },
+  "audience": [
+    "People building a simple everyday skincare routine.",
+    "Shoppers looking for a specific product type or skin concern."
+  ],
+  "goals": [
+    {
+      "title": "Useful discovery",
+      "body": "Introduce featured products and familiar categories so visitors can browse with a purpose."
+    },
+    {
+      "title": "An approachable tone",
+      "body": "Use calm colours, generous space and clear language to make the store feel welcoming."
+    },
+    {
+      "title": "Visible reassurance",
+      "body": "Give product context, customer-story space and guidance a place in the shopping journey."
+    }
+  ],
+  "process": [
+    {
+      "title": "Frame the experience",
+      "body": "The brief connects product discovery with education and trust. That combination set the direction for the homepage: introduce the brand, help visitors find relevant products, and offer guidance when they are unsure where to start."
+    },
+    {
+      "title": "Shape the page",
+      "body": "The final layout introduces the brand first, then alternates browsing sections with focused stories and guidance."
+    },
+    {
+      "title": "Build a consistent visual language",
+      "body": "Repeated product cards, rounded image frames and a restrained rose palette connect the different sections without making them identical."
+    }
+  ],
+  "decisions": [
+    {
+      "title": "An invitation before a catalogue",
+      "body": "The hero pairs an everyday-skincare message with product imagery and one clear action. It establishes the store's direction before introducing more choices."
+    },
+    {
+      "title": "Browse by the language of a routine",
+      "body": "Cleanser, moisturiser, serum and sunscreen categories create recognisable entry points. This structure supports visitors who know the type of product they want."
+    },
+    {
+      "title": "Keep the product card predictable",
+      "body": "A consistent arrangement of product image, name, size, price and Add to Cart action makes neighbouring items easier to compare."
+    },
+    {
+      "title": "A route for uncertain shoppers",
+      "body": "The skin-concern prompt gives visitors another way to begin when a product category alone is not enough. Its placement follows the catalogue and customer-story sections."
+    }
+  ],
+  "outcome": {
+    "title": "A complete homepage direction.",
+    "paragraphs": [
+      "The result is a desktop homepage concept with featured products, category browsing, editorial imagery, a customer-story area and a skin-concern entry point. Together, these sections establish a coherent direction for a welcoming skincare store."
+    ]
+  },
+  "reflection": [
+    "A useful next step would be to test whether shoppers understand the difference between category browsing and the skin-concern route.",
+    "A responsive version should preserve product-card readability and keep the primary browsing actions easy to reach."
+  ],
+  "palette": [
+    {
+      "label": "Dusty rose",
+      "value": "#C18484"
+    },
+    {
+      "label": "Deep rose",
+      "value": "#754C4C"
+    },
+    {
+      "label": "Warm neutral",
+      "value": "#F8F7F3"
+    }
+  ],
+  "typography": [
+    "Cormorant Garamond",
+    "Manrope"
+  ],
+  "media": [
+    {
+      "id": "desktop",
+      "title": "The full storefront",
+      "description": "Import the clean, full-length desktop homepage export, from navigation to footer, without the surrounding case-study presentation.",
+      "filename": "assets/images/case-studies/hikaru/desktop-homepage.webp",
+      "aspect": "portrait",
+      "caption": "The complete homepage, from the brand introduction to product discovery and guidance."
+    },
+    {
+      "id": "discovery",
+      "title": "Product discovery in detail",
+      "description": "Import a close-up export showing the product cards and the Cleanser, Moisturiser, Serum and Sunscreen category grid.",
+      "filename": "assets/images/case-studies/hikaru/product-discovery.webp",
+      "aspect": "landscape",
+      "caption": "A closer look at the browsing sections and product-card hierarchy."
+    },
+    {
+      "id": "style-guide",
+      "title": "The visual foundations",
+      "description": "Import a clean export of the project style guide showing its original colour palette and typography. Keep the labels readable.",
+      "filename": "assets/images/case-studies/hikaru/style-guide.webp",
+      "aspect": "16 / 10",
+      "caption": "The colour and typography direction behind the storefront."
+    }
+  ],
+  "sourceNotes": [
+    "Source: the supplied Hikaru case-study presentation, credited to Sultan Aleje.",
+    "The presentation states a one-week project duration but documents no research methods, participant data, usability testing or performance results.",
+    "Role is described at the level of the supplied UI/UX portfolio and the design scope; no collaborators are named.",
+    "The palette values are sampled from the supplied presentation, rather than an original token export.",
+    "Audience, design rationale and proposed next steps explain the visible concept; they are not claimed research findings.",
+    "Customer quotes, 1000+ Reviews and product reassurance badges appear as interface content. They are not presented as verified customer evidence or product certifications."
+  ],
+  "approachTitle": "A page that guides discovery.",
+  "designTitle": "Shopping through familiar routines."
+}

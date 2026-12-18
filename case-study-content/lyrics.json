@@ -1,0 +1,127 @@
+{
+  "slug": "lyrics",
+  "name": "Lyrics Experience",
+  "category": "Music",
+  "tagline": "Keeping the words close to the music.",
+  "summary": "A focused exploration of a mobile lyrics view, using typography, contrast, and restrained controls to make following a song feel natural.",
+  "role": "UI/UX Designer",
+  "scope": "Mobile lyrics view · Light and dark themes",
+  "tools": [
+    "Figma"
+  ],
+  "overview": [
+    "This project reimagines the lyrics view inside a music streaming app as an immersive reading experience. The focus is a single moment in the product: following the words while the song continues to play.",
+    "The concept uses a large lyrics card, an obvious current line, and a compact control row. It gives the words room to lead while keeping familiar playback actions close at hand."
+  ],
+  "problem": {
+    "title": "Reading and listening compete for attention.",
+    "paragraphs": [
+      "The brief identifies lyrics screens that feel secondary to the player: crowded layouts, weak contrast, and little distinction between the current line and surrounding text. A listener has to work harder to find their place when every element carries similar emphasis.",
+      "The design challenge is to create a clear reading rhythm while preserving access to playback. A stronger visual hierarchy should make those two activities feel connected."
+    ],
+    "points": [
+      "Low-contrast text can make sustained reading uncomfortable.",
+      "Playback controls can crowd the space needed for lyrics.",
+      "Current, previous, and upcoming lines need distinct emphasis.",
+      "A static lyrics panel can feel disconnected from the song."
+    ]
+  },
+  "audience": [
+    "Listeners who follow lyrics while a song plays",
+    "People who prefer a focused music view with accessible playback controls"
+  ],
+  "goals": [
+    {
+      "title": "Make lyrics comfortable to follow",
+      "body": "Use generous type, line spacing, and a contained reading area to give the words a clear place on the screen."
+    },
+    {
+      "title": "Keep the current line obvious",
+      "body": "Reserve the strongest contrast for the line being sung, while preserving nearby lines as context."
+    },
+    {
+      "title": "Maintain control without clutter",
+      "body": "Keep familiar playback actions available beneath the lyrics instead of mixing them into the reading area."
+    }
+  ],
+  "process": [
+    {
+      "title": "Define one primary task",
+      "body": "The screen prioritises following the song. Track information stays compact at the top, the lyrics occupy the largest area, and transport controls form a separate row below."
+    },
+    {
+      "title": "Build a reading hierarchy",
+      "body": "A bright current line anchors attention inside the card. Surrounding lines are muted to establish position without asking the listener to read everything at once."
+    },
+    {
+      "title": "Explore light and dark surfaces",
+      "body": "Both themes keep the same lyrics card and control arrangement. The surrounding surface and control contrast adapt while the reading structure remains familiar."
+    }
+  ],
+  "decisions": [
+    {
+      "title": "A dedicated lyrics card",
+      "body": "The rounded container separates lyrics from the player chrome. A dark gradient adds mood and depth while keeping the content within one consistent reading area."
+    },
+    {
+      "title": "Typography as the main interface",
+      "body": "Large rounded lettering and clear spacing create the screen's character. Minimal icon use keeps the words visually dominant."
+    },
+    {
+      "title": "Active and inactive lines",
+      "body": "Higher contrast marks the current line, while lower emphasis gives previous and upcoming lines a supporting role. As the active line changes, the hierarchy should stay stable so the listener can keep reading without reorienting."
+    },
+    {
+      "title": "A recognisable playback row",
+      "body": "Shuffle, previous, play/pause, next, and repeat remain together at the bottom. The central play/pause button carries extra weight, making the most immediate action easy to locate."
+    }
+  ],
+  "outcome": {
+    "title": "A focused view for following a song.",
+    "paragraphs": [
+      "The delivered UI exploration includes light and dark versions of the lyrics screen, with a consistent card treatment, active-line hierarchy, and playback controls. It establishes a clear visual direction for reading alongside music."
+    ]
+  },
+  "reflection": [
+    "A useful next step would be to examine line transitions during actual playback and test readability over longer sessions. Muted text still needs sufficient contrast, and an option to reduce motion would help people follow the song comfortably."
+  ],
+  "typography": [
+    "SF Compact Rounded"
+  ],
+  "media": [
+    {
+      "id": "themes",
+      "title": "Light and dark lyrics screens",
+      "description": "Import original, readable light and dark screen exports side by side, ideally without device frames or presentation captions.",
+      "filename": "assets/images/case-studies/lyrics/light-dark-screens.webp",
+      "aspect": "16 / 10",
+      "caption": "Light and dark treatments of the focused lyrics view."
+    },
+    {
+      "id": "hierarchy",
+      "title": "The reading hierarchy",
+      "description": "Import a close-up export of the lyrics card and playback row, showing the current line, muted surrounding lines, and control spacing.",
+      "filename": "assets/images/case-studies/lyrics/lyrics-detail.webp",
+      "aspect": "16 / 10",
+      "caption": "Current-line emphasis, surrounding text and the playback controls."
+    },
+    {
+      "id": "motion",
+      "title": "Following the current line",
+      "description": "Optional: import a short, silent prototype clip showing the active line advancing and the playback control responding.",
+      "filename": "assets/images/case-studies/lyrics/lyrics-progression.mp4",
+      "aspect": "16 / 10",
+      "caption": "A space for an optional prototype showing how the current line advances."
+    }
+  ],
+  "sourceNotes": [
+    "Content is based on the supplied Lyrics Experience presentation image, which explicitly identifies Sultan Aleje as the UI/UX Designer and Figma as the tool.",
+    "The source describes a focused lyrics-view exploration, active versus inactive lyric emphasis, a rounded gradient card, familiar bottom playback controls, and light/dark UI screens.",
+    "The source describes smooth progression as intended behaviour but supplies only still imagery, not a recording or working player.",
+    "No participant counts, research sessions, testing results, timeline, collaborators, or quantitative outcomes are supplied. Expanded rationale is presented as interpretation of the visible design rather than evidence of completed research.",
+    "The style guide names SF Compact Rounded but supplies no exact palette values. No hexadecimal colours have been inferred.",
+    "An existing project-lyrics.png preview is available for the hero; additional original exports are requested for the detailed media slots."
+  ],
+  "approachTitle": "Give the words a clear place.",
+  "designTitle": "A reading rhythm for the screen."
+}

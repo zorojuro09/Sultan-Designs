@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python (build script)
+__pycache__/
+*.pyc
+
+# Local scratch
+*.log
+*.tmp

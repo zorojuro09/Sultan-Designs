@@ -1,0 +1,129 @@
+{
+  "slug": "wvlk",
+  "name": "WVLK",
+  "category": "Fitness & wellness",
+  "tagline": "Making everyday movement feel achievable.",
+  "summary": "A fitness dashboard concept that turns daily steps, friendly competition, and small challenges into a clear picture of progress.",
+  "role": "UI/UX Designer",
+  "scope": "Mobile home screen · Light and dark themes",
+  "tools": [
+    "Figma"
+  ],
+  "overview": [
+    "WVLK explores how a walking app can encourage consistency without asking people to interpret a dense fitness dashboard. The concept brings goal tracking, social accountability, and gamified challenges together in one home screen.",
+    "The design centres on a simple question: how can someone understand their progress quickly, then find an achievable reason to keep moving?"
+  ],
+  "problem": {
+    "title": "Activity data needs a clearer purpose.",
+    "paragraphs": [
+      "Steps, distance, and calories can describe activity without making the next action obvious. The project brief identifies information overload and lost motivation as particular concerns for casual walkers and beginners.",
+      "A missed goal should not make the whole experience feel unsuccessful. The dashboard therefore needs several ways to recognise effort while keeping social comparison small and contextual."
+    ],
+    "points": [
+      "Daily progress can be difficult to understand at a glance.",
+      "Strong starts do not always become consistent walking routines.",
+      "Too many metrics compete for attention.",
+      "Social accountability should encourage participation without adding pressure."
+    ]
+  },
+  "audience": [
+    "Casual walkers",
+    "People beginning a walking routine",
+    "Users looking for manageable daily activity goals"
+  ],
+  "goals": [
+    {
+      "title": "Make progress immediate",
+      "body": "Give the daily step count the strongest position in the hierarchy, supported by a simple visual indicator rather than a wall of statistics."
+    },
+    {
+      "title": "Offer achievable challenges",
+      "body": "Use daily, seven-day, and weekend goals to offer different rhythms of participation."
+    },
+    {
+      "title": "Keep motivation friendly",
+      "body": "Use completion states, medals, and a compact friends leaderboard as encouragement rather than making competition the entire experience."
+    }
+  ],
+  "process": [
+    {
+      "title": "Focus the home screen",
+      "body": "The dashboard is organised into three principal areas: personal progress, friends, and active challenges. That order keeps the user's own activity ahead of comparison."
+    },
+    {
+      "title": "Connect goals to visible feedback",
+      "body": "Challenge names, short instructions, progress bars, and completion labels sit together, making the target and its current state easy to associate."
+    },
+    {
+      "title": "Carry the hierarchy across themes",
+      "body": "The light and dark designs retain the same layout and vivid accents. Changing the surface treatment preserves the familiar structure of the dashboard."
+    }
+  ],
+  "decisions": [
+    {
+      "title": "A prominent progress card",
+      "body": "A large step count gives the screen one clear starting point. The wave graphic adds a playful visual cue while the numerical count remains available for precision."
+    },
+    {
+      "title": "Several opportunities to succeed",
+      "body": "A daily step goal, a consistency challenge, and a weekend target make the challenge list varied. This offers a broader view of progress than a single daily threshold."
+    },
+    {
+      "title": "Contained social comparison",
+      "body": "The friends leaderboard occupies a small section beneath personal progress. It adds context without pushing the user's own goals out of view."
+    },
+    {
+      "title": "Colour with supporting labels",
+      "body": "Bright accents separate challenge rows, while names, numbers, and completion text communicate their meaning. Colour supports the hierarchy rather than carrying it alone."
+    }
+  ],
+  "outcome": {
+    "title": "A dashboard built around everyday consistency.",
+    "paragraphs": [
+      "The final concept presents personal progress, friends' activity, and active challenges in both light and dark themes. It demonstrates a visual direction for an approachable walking experience, with focused information and playful feedback."
+    ]
+  },
+  "reflection": [
+    "The next step would be to test whether people can identify their progress and choose a challenge without explanation. Missed-goal states, adjustable targets, and comfortable text contrast would also need attention before extending the concept into a full product."
+  ],
+  "typography": [
+    "Baloo Da",
+    "Baloo Da 2",
+    "SF Pro Rounded"
+  ],
+  "media": [
+    {
+      "id": "themes",
+      "title": "The home screen in two themes",
+      "description": "Import an original side-by-side export of the light and dark dashboard, with readable labels and no presentation-page text.",
+      "filename": "assets/images/case-studies/wvlk/light-dark-screens.webp",
+      "aspect": "16 / 10",
+      "caption": "The same progress hierarchy carried across light and dark surfaces."
+    },
+    {
+      "id": "details",
+      "title": "Progress, friends, and challenges",
+      "description": "Import a close-up board of the step card, friends leaderboard, and challenge rows so their hierarchy and completion states can be inspected.",
+      "filename": "assets/images/case-studies/wvlk/dashboard-details.webp",
+      "aspect": "16 / 10",
+      "caption": "A closer look at personal progress, friends and challenge feedback."
+    },
+    {
+      "id": "walkthrough",
+      "title": "A short dashboard walkthrough",
+      "description": "Optional: import a brief prototype recording showing the dashboard and any existing challenge interaction. If there is no prototype, a still export is sufficient.",
+      "filename": "assets/images/case-studies/wvlk/dashboard-walkthrough.mp4",
+      "aspect": "16 / 10",
+      "caption": "A space for an optional prototype walkthrough of the dashboard."
+    }
+  ],
+  "sourceNotes": [
+    "Content is based on the supplied WVLK presentation image. The original project is a fitness dashboard/home-screen exploration, not evidence of a shipped complete app.",
+    "The source states the problem, goals, visual-first tracking, layered goals, friendly social comparison, and light/dark themes. No participant counts, testing outcomes, dates, or measured impact are supplied.",
+    "Additional explanatory rationale is framed as design intent. Audience descriptions follow the source's mention of casual walkers and beginners.",
+    "The reference shows the three typography families listed here but does not supply exact colour values. Palette hex values have therefore not been invented.",
+    "An existing project-wvlk.png preview is already available for the hero. The requested media slots are additional original exports, not another copy of that preview."
+  ],
+  "approachTitle": "Build a clearer picture of progress.",
+  "designTitle": "A dashboard with room to breathe."
+}

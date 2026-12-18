@@ -1,0 +1,269 @@
+"""Build the six case-study pages from editable JSON and available media exports.
+
+Run from any directory: python scripts/build-case-studies.py
+Missing exports render as intentional placeholders. Original image files remain intact.
+"""
+from pathlib import Path
+from html import escape
+from urllib.parse import quote
+import json
+import re
+from nexa_sections import render_nexa_approach, render_nexa_screens
+
+ROOT = Path(__file__).resolve().parents[1]
+ORDER = ['nexa', 'autopulse', 'wvlk', 'lyrics', 'hikaru', 'voxpilot']
+PREVIEWS = {
+    'nexa': 'project-nexa-preview.webp',
+    'autopulse': 'project-autopulse-preview.webp',
+    'wvlk': 'project-wvlk-preview.webp',
+    'lyrics': 'project-lyrics-preview.webp',
+    'hikaru': 'project-hikaru-preview.webp',
+    'voxpilot': 'project-voxpilot-preview.webp',
+}
+COLORS = {
+    'nexa': ('#347ac3', '#eef2f6'),
+    'autopulse': ('#187bd2', '#f2f4f3'),
+    'wvlk': ('#09876c', '#edf3ee'),
+    'lyrics': ('#540e76', '#f0edf3'),
+    'hikaru': ('#8e5c5c', '#f5efec'),
+    'voxpilot': ('#7c18c2', '#f2edf7'),
+}
+
+
+def h(value):
+    return escape(str(value), quote=True)
+
+
+def paragraphs(items):
+    return ''.join(f'<p>{h(item)}</p>' for item in items)
+
+
+def slug_id(value):
+    return re.sub(r'[^a-z0-9-]+', '-', str(value).lower()).strip('-')
+
+
+def media_path(slug, media):
+    supplied = media['filename'].replace('\\', '/')
+    if supplied.startswith('assets/images/case-studies/'):
+        rel = Path(supplied)
+    else:
+        rel = Path('assets/images/case-studies') / slug / Path(supplied).name
+    path = (ROOT / rel).resolve()
+    allowed = (ROOT / 'assets/images/case-studies' / slug).resolve()
+    if not path.is_relative_to(allowed):
+        raise ValueError(f'Media path escapes its project folder: {supplied}')
+    return rel, path
+
+
+def render_media(slug, media):
+    if media.get('kind') == 'screen-gallery':
+        heading_id = 'nexa-' + slug_id(media['id']) + '-heading'
+        screens = []
+        for i, screen in enumerate(media['screens'], 1):
+            path = (ROOT / screen['filename']).resolve()
+            if not path.is_relative_to((ROOT / 'assets/images').resolve()) or not path.is_file():
+                raise ValueError(f'Missing or invalid screen export: {screen["filename"]}')
+            url = '../' + quote(path.relative_to(ROOT).as_posix(), safe='/')
+            screens.append(f'''<figure class="nexa-screen">
+              <a class="nexa-screen__image" href="{h(url)}" target="_blank" rel="noopener" aria-label="View {h(screen['title'])} screen at full size (opens in a new tab)">
+                <img src="{h(url)}" alt="{h(screen['alt'])}" width="{screen['width']}" height="{screen['height']}" loading="lazy" decoding="async">
+              </a>
+              <figcaption><h4><span aria-hidden="true">{i:02}</span>{h(screen['title'])}</h4><p>{h(screen['caption'])}</p></figcaption>
+            </figure>''')
+        return f'''<section class="nexa-screen-showcase" id="media-{h(slug_id(media['id']))}" data-media-slot="{h(slug_id(media['id']))}" aria-labelledby="{h(heading_id)}">
+          <header><h3 id="{h(heading_id)}">{h(media['title'])}</h3><p>{h(media['caption'])} Select a screen to view it at full size.</p></header>
+          <div class="nexa-screen-grid">{''.join(screens)}</div>
+        </section>'''
+    rel, expected = media_path(slug, media)
+    actual = expected if expected.is_file() else None
+    if actual is None:
+        for ext in ['.webp', '.png', '.jpg', '.jpeg', '.svg', '.avif', '.mp4', '.webm']:
+            candidate = expected.with_suffix(ext)
+            if candidate.is_file():
+                actual = candidate
+                break
+    media_id = slug_id(media['id'])
+    if actual is not None:
+        url = '../' + quote(actual.relative_to(ROOT).as_posix(), safe='/')
+        if actual.suffix.lower() in ['.mp4', '.webm']:
+            content = f'<video controls preload="metadata" playsinline aria-label="{h(media["title"])}"><source src="{h(url)}">Your browser does not support this video.</video>'
+        else:
+            content = f'<img src="{h(url)}" alt="{h(media.get("caption", media["title"]))}" loading="lazy" decoding="async">'
+    else:
+        kind = 'Video' if expected.suffix.lower() in ['.mp4', '.webm'] else 'Image'
+        icon = '<svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>'
+        content = f'<div class="case-media__placeholder">{icon}<span class="case-eyebrow">{kind} placeholder</span><strong>{h(media["title"])}</strong></div>'
+    return f'<figure class="case-media" id="media-{h(media_id)}" data-media-slot="{h(media_id)}">{content}<figcaption>{h(media.get("caption", media["title"]))}</figcaption></figure>'
+
+
+def list_details(items, css_class, numbered=False):
+    rows = []
+    for i, item in enumerate(items, 1):
+        number = f'<span class="{css_class}__number" aria-hidden="true">{i:02}</span>' if numbered else ''
+        if css_class == 'case-process':
+            rows.append(f'<li>{number}<div><h3>{h(item["title"])}</h3><p>{h(item["body"])}</p></div></li>')
+        else:
+            rows.append(f'<li>{number}<h3>{h(item["title"])}</h3><p>{h(item["body"])}</p></li>')
+    return f'<ol class="{css_class}">{"".join(rows)}</ol>'
+
+
+def foundations(data):
+    parts = []
+    if data.get('typography'):
+        parts.append('<div><h3>Typography</h3><p>' + h(' · '.join(data['typography'])) + '</p></div>')
+    # Show colour tokens only when confirmed from an original style guide.
+    colors = [c for c in data.get('palette', []) if data.get('paletteConfirmed') and re.fullmatch(r'#[0-9a-fA-F]{6}', c.get('value', ''))]
+    if colors:
+        swatches = ''.join(f'<li><i style="background:{h(c["value"])}" aria-hidden="true"></i><span>{h(c["label"])}</span></li>' for c in colors)
+        parts.append(f'<div><h3>Colour palette</h3><ul class="case-swatches">{swatches}</ul></div>')
+    return '<div class="case-foundations">' + ''.join(parts) + '</div>' if parts else ''
+
+
+def build_page(data, next_data, shell):
+    slug = data['slug']
+    accent, surface = COLORS[slug]
+    prefix, suffix = shell
+    prefix = prefix.replace('<title>Projects | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
+    prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
+    prefix = re.sub(r'  <link rel="stylesheet" href="css/projects.css\?v=\d+">', '  <link rel="stylesheet" href="css/case-study.css?v=2">', prefix)
+    prefix = prefix.replace('href="index.html"', 'href="../index.html"').replace('href="about.html"', 'href="../about.html"').replace('href="projects.html"', 'href="../projects.html"')
+    prefix = prefix.replace('href="css/', 'href="../css/').replace('src="js/', 'src="../js/').replace('src="assets/', 'src="../assets/').replace('href="assets/', 'href="../assets/')
+    prefix = prefix.replace('<body class="page" data-page="projects">', f'<body class="page page-case-study" data-page="projects" style="--case-accent:{accent};--case-surface:{surface}">')
+    prefix = prefix.replace('</head>', '  <script src="../js/case-study-outline.js?v=1" defer></script>\n</head>')
+    if slug == 'nexa':
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="../css/nexa-study.css?v=1">\n  <script src="../js/nexa-study.js?v=1" defer></script>\n</head>')
+    suffix = suffix.replace('href="index.html"', 'href="../index.html"').replace('href="about.html"', 'href="../about.html"').replace('href="projects.html"', 'href="../projects.html"')
+    overview_media = []
+    design_media = []
+    for media in data['media']:
+        key = (media['id'] + ' ' + media['title']).lower()
+        if any(word in key for word in ['flow', 'wireframe', 'architecture', 'research']):
+            overview_media.append(media)
+        else:
+            design_media.append(media)
+    audience = ''
+    if data.get('audience'):
+        audience = '<div class="case-audience"><h3>Who it\u2019s for</h3><ul>' + ''.join(f'<li>{h(a)}</li>' for a in data['audience']) + '</ul></div>'
+    problem = data['problem']
+    points = '<ul class="case-points">' + ''.join(f'<li>{h(p)}</li>' for p in problem.get('points', [])) + '</ul>' if problem.get('points') else ''
+    decisions = ''.join(f'<div class="case-decision"><h3>{h(d["title"])}</h3><p>{h(d["body"])}</p></div>' for d in data['decisions'])
+    web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot'] else ''
+    tools = ' · '.join(data['tools']) if data['tools'] else 'Desktop web'
+    tools_label = 'Tools' if data['tools'] else 'Format'
+    approach = render_nexa_approach() if slug == 'nexa' else list_details(data['process'], 'case-process', numbered=True)
+    approach_links = '<a class="nexa-toc-detail" href="#research">Research</a><a class="nexa-toc-detail" href="#architecture">Architecture</a><a class="nexa-toc-detail" href="#user-flows">User flows</a>' if slug == 'nexa' else ''
+    full_screens = render_nexa_screens(data['fullScreenGallery']) if slug == 'nexa' and data.get('fullScreenGallery') else ''
+    full_screens_link = '<a href="#all-screens"><span aria-hidden="true">06</span> All screens</a>' if full_screens else ''
+    main = f'''
+      <main id="main-content" class="page-main case-study-main">
+        <a class="case-breadcrumb" href="../projects.html" data-page-link><span aria-hidden="true">&larr;</span> All projects</a>
+        <header class="case-hero">
+          <div class="case-hero__intro">
+            <p class="case-eyebrow">{h(data['category'])}</p>
+            <h1>{h(data['name'])}</h1>
+            <p class="case-tagline">{h(data['tagline'])}</p>
+            <p class="case-summary">{h(data['summary'])}</p>
+          </div>
+          <figure class="case-hero__media{web_class}">
+            <img src="../assets/images/{PREVIEWS[slug]}" alt="{h(data['name'])} final interface preview" width="{1120 if web_class else 532}" height="{696 if web_class else 1100}" fetchpriority="high" decoding="async">
+          </figure>
+        </header>
+        <dl class="case-facts">
+          <div><dt>My role</dt><dd>{h(data['role'])}</dd></div>
+          <div><dt>Scope</dt><dd>{h(data['scope'])}</dd></div>
+          <div><dt>{tools_label}</dt><dd>{h(tools)}</dd></div>
+        </dl>
+        <div class="case-body">
+          <aside class="case-toc">
+            <p class="case-toc__label">In this case study</p>
+            <div class="case-toc__progress" data-reading-progress role="progressbar" aria-label="Case study reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+            <nav aria-label="Case study sections">
+              <a href="#overview"><span aria-hidden="true">01</span> Overview</a>
+              <a href="#challenge"><span aria-hidden="true">02</span> Challenge</a>
+              <a href="#approach"><span aria-hidden="true">03</span> Approach</a>
+              {approach_links}
+              <a href="#design"><span aria-hidden="true">04</span> Design</a>
+              <a href="#reflection"><span aria-hidden="true">05</span> Reflection</a>
+              {full_screens_link}
+            </nav>
+          </aside>
+          <div class="case-content">
+            <section class="case-section" id="overview" aria-labelledby="overview-heading">
+              <p class="case-section__label">01 / Overview</p>
+              <h2 id="overview-heading">The project.</h2>
+              <div class="case-prose">{paragraphs(data['overview'])}</div>
+              {audience}
+            </section>
+            <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
+              <p class="case-section__label">02 / The challenge</p>
+              <h2 id="challenge-heading">{h(problem['title'])}</h2>
+              <div class="case-prose">{paragraphs(problem['paragraphs'])}</div>
+              {points}
+              {list_details(data['goals'], 'case-goals', numbered=True)}
+            </section>
+            <section class="case-section" id="approach" aria-labelledby="approach-heading">
+              <p class="case-section__label">03 / The approach</p>
+              <h2 id="approach-heading">{h(data.get('approachTitle', 'From problem to direction.'))}</h2>
+              {approach}
+              {''.join(render_media(slug, m) for m in overview_media)}
+            </section>
+            <section class="case-section" id="design" aria-labelledby="design-heading">
+              <p class="case-section__label">04 / The design</p>
+              <h2 id="design-heading">{h(data.get('designTitle', 'The details that make it work.'))}</h2>
+              <div class="case-decisions">{decisions}</div>
+              {foundations(data)}
+              {''.join(render_media(slug, m) for m in design_media)}
+            </section>
+            <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
+              <p class="case-section__label">05 / Outcome &amp; reflection</p>
+              <h2 id="reflection-heading">{h(data['outcome']['title'])}</h2>
+              <div class="case-prose">{paragraphs(data['outcome']['paragraphs'])}{paragraphs(data['reflection'])}</div>
+            </section>
+            {full_screens}
+          </div>
+        </div>
+        <a class="case-next" href="{h(next_data['slug'])}.html" data-page-link>
+          <div><span class="case-next__label">Next case study</span><strong>{h(next_data['name'])}</strong></div><span aria-hidden="true">&rarr;</span>
+        </a>
+        <footer class="case-footer">
+          <a href="../projects.html" data-page-link>Back to all projects</a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer">Start a conversation &nearr;</a>
+        </footer>
+      </main>'''
+    return prefix + main + suffix
+
+
+def main():
+    source = (ROOT / 'projects.html').read_text(encoding='utf-8')
+    prefix, remainder = source.split('<main id="main-content" class="page-main">', 1)
+    suffix = remainder.split('</main>', 1)[1]
+    shell = (prefix, suffix)
+    pages = [json.loads((ROOT / 'case-study-content' / f'{slug}.json').read_text(encoding='utf-8')) for slug in ORDER]
+    folder = ROOT / 'case-studies'
+    folder.mkdir(exist_ok=True)
+    manifest = ['# Case-study media import list', '', 'The existing phone and laptop previews are already on the pages. The slots below are for original high-resolution exports, rather than the long reference boards.', '', 'Use 1600–2400 px-wide image exports or 2× exports of your frames. Keep full desktop-page exports at their natural height. SVG is useful for diagrams with small text. Optional walkthroughs can be short, silent MP4 or WebM recordings.', '', 'Save each export at the listed path. PNG, JPG, SVG and WebP images with the same filename stem are also accepted. MP4/WebM are accepted for walkthroughs. Then run `python scripts/build-case-studies.py` to replace the placeholders. The build leaves missing media as intentional placeholders.', '']
+    for i, data in enumerate(pages):
+        assert data['slug'] == ORDER[i]
+        output = build_page(data, pages[(i + 1) % len(pages)], shell)
+        (folder / f'{data["slug"]}.html').write_text(output, encoding='utf-8', newline='\n')
+        manifest += [f'## {data["name"]}', '', '| Import | File | Export guidance |', '| --- | --- | --- |']
+        if data['slug'] == 'nexa':
+            manifest[-2:-2] = ['Research, information architecture and user flows are authored in the page. No image exports are needed for these sections. To add survey-result charts later, provide the original response totals per question; the current visual records the study scope only.', '']
+        for media in data['media']:
+            if media.get('kind') == 'screen-gallery':
+                manifest.append(f'| {media["title"]} (already included) | ' + ', '.join(f'`{s["filename"]}`' for s in media['screens']) + ' | The four original screen exports are already displayed individually. No further import is needed. |')
+                continue
+            rel, path = media_path(data['slug'], media)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            guidance = media['description'] + (f' Suggested ratio: {media["aspect"]}.' if media.get('aspect') else '')
+            manifest.append(f'| {media["title"]} | `{rel.as_posix()}` | {guidance} |')
+        manifest.append('')
+        if data.get('fullScreenGallery'):
+            gallery = data['fullScreenGallery']
+            manifest += [f'The complete screen gallery is already included after Outcome & Reflection, using `{gallery["filenamePattern"].format(number=gallery["first"])}` through `{gallery["filenamePattern"].format(number=gallery["last"])}` in numerical order.', '']
+        print(f'Built case-studies/{data["slug"]}.html')
+    (ROOT / 'CASE_STUDY_MEDIA.md').write_text('\n'.join(manifest), encoding='utf-8', newline='\n')
+
+
+if __name__ == '__main__':
+    main()

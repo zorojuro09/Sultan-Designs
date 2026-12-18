@@ -1,0 +1,117 @@
+/* Authored research and product diagrams, scoped to NEXA. */
+.nexa-study-block { margin-top: 3.5rem; scroll-margin-top: 2.5rem; }
+.nexa-study-block + .nexa-study-block { padding-top: 3rem; border-top: 1px solid #dcdcd6; }
+.nexa-kicker { margin: 0 0 0.85rem; color: #23609e; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; }
+.nexa-study-block > h3 { max-width: 24ch; margin: 0 0 1.5rem; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 400; line-height: 1.12; letter-spacing: -0.04em; text-wrap: balance; }
+.nexa-intro { max-width: 44rem; margin: 0 0 2rem; color: #4f4f49; font-size: 0.9rem; line-height: 1.85; }
+.nexa-small-heading { margin: 0 0 1.2rem; font-size: 0.75rem; font-weight: 600; line-height: 1.6; }
+.nexa-index { color: #23609e; font-size: 0.65rem; font-weight: 600; line-height: 1.7; font-variant-numeric: tabular-nums; }
+.nexa-caption { margin: 1rem 0 0; max-width: 44rem; color: #62625c; font-size: 0.73rem; line-height: 1.8; }
+.nexa-study-overview { display: grid; grid-template-columns: 0.7fr 1.3fr; gap: 2rem; align-items: center; padding: 2rem 0; margin: 2rem 0; border-block: 1px solid #dcdcd6; }
+.nexa-study-count { display: grid; align-content: center; gap: 0.6rem; padding-left: 1.5rem; border-left: 3px solid #347ac3; }
+.nexa-study-count strong { font-size: clamp(4rem, 7vw, 6.25rem); line-height: 1; letter-spacing: -0.07em; font-weight: 500; }
+.nexa-study-count > span { color: #555550; font-size: 0.78rem; }
+.nexa-study-context > p { max-width: 27rem; margin: 0 0 1.25rem; font-size: 1rem; line-height: 1.65; }
+.nexa-study-context dl { display: grid; gap: 0.5rem; margin: 0; }
+.nexa-study-context dl > div { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 0.75rem; font-size: 0.75rem; line-height: 1.7; }
+.nexa-study-context dt { color: #62625c; }
+.nexa-study-context dd { margin: 0; }
+.nexa-research-topics { margin: 0; padding: 0; list-style: none; }
+.nexa-research-topics > li { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 1rem; padding: 1.1rem 0; border-top: 1px solid #e4e4df; }
+.nexa-research-topics > li:last-child { border-bottom: 1px solid #e4e4df; }
+.nexa-research-topics .nexa-index { padding-top: 0.15rem; }
+.nexa-research-topics h4 { margin: 0 0 0.3rem; font-size: 0.88rem; font-weight: 600; line-height: 1.5; }
+.nexa-research-topics p { margin: 0; color: #555550; font-size: 0.8rem; line-height: 1.75; }
+.nexa-map { padding: 1.5rem; background: #f5f7f9; border: 1px solid #dce2e8; }
+.nexa-map__entry .nexa-route { margin-bottom: 0; }
+.nexa-map__root { position: relative; display: grid; justify-items: center; gap: 0.3rem; width: fit-content; max-width: 100%; margin: 2.5rem auto; padding: 0.85rem 1.5rem; border: 1px solid #347ac3; background: #eaf1f8; text-align: center; }
+.nexa-map__root::before, .nexa-map__root::after { content: ""; position: absolute; left: 50%; width: 1px; height: 2.5rem; background: #9aafc3; }
+.nexa-map__root::before { bottom: 100%; }
+.nexa-map__root::after { top: 100%; }
+.nexa-map__root > span { color: #174d80; font-size: 0.88rem; font-weight: 600; }
+.nexa-map__root small { color: #53687a; font-size: 0.65rem; line-height: 1.65; }
+.nexa-map__branches { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.nexa-branch { position: relative; z-index: 1; border: 1px solid #d7dfe6; background: #fff; }
+.nexa-branch summary { display: flex; align-items: center; gap: 0.65rem; min-height: 3.5rem; padding: 0.9rem 1rem; font-size: 0.88rem; font-weight: 600; list-style: none; cursor: pointer; }
+.nexa-branch summary::-webkit-details-marker { display: none; }
+.nexa-branch__toggle { position: relative; margin-left: auto; width: 0.75rem; height: 0.75rem; flex-shrink: 0; }
+.nexa-branch__toggle::before, .nexa-branch__toggle::after { content: ""; position: absolute; background: #626e79; }
+.nexa-branch__toggle::before { left: 0; top: 50%; width: 0.75rem; height: 1px; }
+.nexa-branch__toggle::after { top: 0; left: 50%; width: 1px; height: 0.75rem; }
+.nexa-branch[open] .nexa-branch__toggle::after { display: none; }
+.nexa-branch__body { padding: 0 1rem 1.2rem; }
+.nexa-branch__body > p { margin: 0 0 1rem; padding-bottom: 0.85rem; border-bottom: 1px solid #e6eaee; color: #62625c; font-size: 0.73rem; line-height: 1.7; }
+.nexa-tree, .nexa-tree ul { list-style: none; margin: 0; padding: 0; }
+.nexa-tree > li + li { margin-top: 0.9rem; }
+.nexa-tree strong { font-size: 0.75rem; font-weight: 500; line-height: 1.7; }
+.nexa-tree ul { margin-top: 0.45rem; padding-left: 0.8rem; border-left: 1px solid #cad5df; }
+.nexa-tree ul li { margin: 0.25rem 0; color: #555f67; font-size: 0.7rem; line-height: 1.75; }
+.nexa-flows { border-top: 1px solid #dcdcd6; }
+.nexa-flow-tabs { display: none; }
+.nexa-flows.is-enhanced .nexa-flow-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid #dcdcd6; }
+.nexa-flow-tab { position: relative; min-height: 3.5rem; padding: 0.9rem 0.6rem; border: 0; border-radius: 0; background: transparent; color: #62625c; font-family: inherit; font-size: 0.73rem; line-height: 1.6; font-weight: 500; box-shadow: none; cursor: pointer; }
+.nexa-flow-tab[aria-selected="true"] { color: #174d80; background: #edf3f8; }
+.nexa-flow-tab[aria-selected="true"]::after { content: ""; position: absolute; height: 2px; bottom: -1px; left: 0; right: 0; background: #347ac3; }
+.nexa-flow-panel { padding: 1.75rem 0 0; }
+.nexa-flow-panel[hidden] { display: none; }
+.nexa-flow-panel__header { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 1rem; margin: 0 0 2rem; }
+.nexa-flow-panel__header .nexa-index { padding-top: 0.2rem; }
+.nexa-flow-panel h4 { margin: 0 0 0.6rem; font-size: 1.15rem; font-weight: 500; letter-spacing: -0.025em; line-height: 1.5; }
+.nexa-flow-panel__header p { margin: 0; max-width: 42rem; color: #555550; font-size: 0.83rem; line-height: 1.8; }
+.nexa-flow-track + .nexa-flow-track { margin-top: 1.65rem; padding-top: 1.65rem; border-top: 1px solid #e4e4df; }
+.nexa-flow-track h5 { margin: 0 0 1rem; font-size: 0.75rem; font-weight: 600; line-height: 1.65; }
+.nexa-route { display: grid; grid-template-columns: repeat(var(--route-steps, 4), minmax(0, 1fr)); gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.nexa-route > li { position: relative; display: flex; align-items: center; justify-content: center; min-height: 4rem; padding: 0.7rem; border: 1px solid #cdd8e2; background: #fff; text-align: center; font-size: 0.73rem; line-height: 1.65; overflow-wrap: anywhere; }
+.nexa-route > li:not(:last-child)::after { content: "→"; position: absolute; left: calc(100% + 1px); width: 1.25rem; color: #6b859c; font-size: 1rem; text-align: center; }
+.nexa-flow-track .nexa-route > li:last-child { color: #174d80; border-color: #9bb8d2; background: #edf3f8; }
+.nexa-flow-track .nexa-route > .nexa-route__decision { padding: 0; background: transparent; border: 0; }
+.nexa-route__decision ul { display: grid; gap: 0.5rem; width: 100%; margin: 0; padding: 0; list-style: none; }
+.nexa-route__decision ul > li { padding: 0.65rem; border: 1px solid #9bb8d2; background: #edf3f8; }
+.nexa-route-note { margin: 0.85rem 0 0; color: #62625c; font-size: 0.73rem; line-height: 1.85; }
+.nexa-route-note > span { color: #343f49; font-weight: 600; }
+.nexa-screen-showcase { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #dcdcd6; scroll-margin-top: 2.5rem; }
+.nexa-screen-showcase > header { margin-bottom: 2rem; }
+.nexa-screen-showcase h3 { margin: 0 0 0.75rem; font-size: 1.15rem; font-weight: 500; letter-spacing: -0.025em; line-height: 1.5; }
+.nexa-screen-showcase > header p { max-width: 40rem; margin: 0; color: #555550; font-size: 0.85rem; line-height: 1.8; }
+.nexa-screen-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: 1.25rem; }
+.nexa-screen { min-width: 0; margin: 0; }
+.nexa-screen__image { display: block; text-decoration: none; }
+.nexa-screen__image img { display: block; width: 100%; height: auto; }
+.nexa-screen figcaption { margin-top: 1.25rem; }
+.nexa-screen h4 { display: flex; align-items: baseline; gap: 0.5rem; margin: 0 0 0.6rem; font-size: 0.8rem; font-weight: 600; line-height: 1.6; }
+.nexa-screen h4 span { color: #23609e; font-size: 0.6rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.nexa-screen figcaption p { margin: 0; color: #62625c; font-size: 0.73rem; line-height: 1.8; }
+.nexa-full-screen-grid { margin: 2.5rem 0 0; padding: 0; list-style: none; gap: 2.5rem 1.25rem; }
+.nexa-full-screen-label { margin: 0.85rem 0 0; color: #62625c; font-size: 0.7rem; line-height: 1.7; font-variant-numeric: tabular-nums; }
+.case-toc .nexa-toc-detail { min-height: 2.3rem; padding: 0.5rem 0 0.5rem 1.55rem; font-size: 0.73rem; }
+.nexa-branch summary:focus-visible, .nexa-flow-tab:focus-visible { outline: 2px solid #23609e; outline-offset: -4px; }
+
+@media (max-width: 63.99rem) {
+  .nexa-screen-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+  .nexa-map { padding: 1rem; }
+  .nexa-route { gap: 1rem; }
+  .nexa-route > li:not(:last-child)::after { width: 1rem; }
+}
+@media (max-width: 48rem) {
+  .nexa-screen-showcase { scroll-margin-top: 5rem; }
+  .nexa-study-block { margin-top: 2.5rem; scroll-margin-top: 5rem; }
+  .nexa-study-block + .nexa-study-block { padding-top: 2.5rem; }
+  .nexa-study-block > h3 { font-size: 2rem; }
+  .nexa-study-overview { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 0; }
+  .nexa-study-count { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.5rem; padding-left: 1rem; }
+  .nexa-study-count strong { font-size: 4.5rem; }
+  .nexa-study-context > p { font-size: 0.9rem; }
+  .case-toc .nexa-toc-detail { min-height: 3.25rem; padding: 1rem 0; font-size: 0.75rem; }
+}
+@media (max-width: 37.5rem) {
+  .nexa-screen-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .nexa-screen { width: 100%; max-width: 22rem; margin-inline: auto; }
+  .nexa-map__branches { grid-template-columns: minmax(0, 1fr); }
+  .nexa-route { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .nexa-route > li { min-height: 3rem; padding: 0.75rem; font-size: 0.78rem; }
+  .nexa-route > li:not(:last-child)::after { content: "↓"; top: 100%; left: calc(50% - 0.5rem); height: 1.5rem; line-height: 1.5rem; }
+  .nexa-flow-panel__header { grid-template-columns: 1.5rem minmax(0, 1fr); gap: 0.6rem; }
+  .nexa-flows.is-enhanced .nexa-flow-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nexa-flow-tab { min-height: 3rem; padding-inline: 0.3rem; }
+  .nexa-intro { font-size: 0.85rem; }
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "nexa",
+  "name": "NEXA",
+  "category": "Collaboration",
+  "tagline": "A calmer place for teams to stay connected.",
+  "summary": "A mobile workspace concept that brings company structure, team conversations and everyday collaboration into one organized experience.",
+  "role": "UI/UX Designer",
+  "scope": "Mobile app concept · 6 weeks",
+  "tools": [
+    "Figma",
+    "Whimsical"
+  ],
+  "overview": [
+    "NEXA is a team management app concept designed to make workplace communication easier to navigate. It brings departments, workspaces, direct messages and company settings together, with a clearer home screen and a visible Focus control.",
+    "The project covers research, personas, information architecture, task flows, wireframes and final interface designs. Its central question is how to help people stay connected without making every conversation compete for their attention."
+  ],
+  "problem": {
+    "title": "When every message needs attention.",
+    "paragraphs": [
+      "Crowded channels, fragmented conversations and frequent notifications make workplace messaging harder to follow. People need to find the right conversation quickly, while team leads need a clear way to organise members and workspaces."
+    ],
+    "points": [
+      "Messages and threads become difficult to find in busy channels.",
+      "Deep menu structures make switching between conversations and teams harder.",
+      "Company, department and workspace relationships can feel unclear.",
+      "Notifications from multiple channels interrupt focused work."
+    ]
+  },
+  "audience": [
+    "Employees who move between team channels and direct conversations throughout the day.",
+    "Team leads who coordinate work, organize members and onboard new colleagues.",
+    "Students, interns and professionals working in small to mid-size teams."
+  ],
+  "goals": [
+    {
+      "title": "Make structure visible",
+      "body": "Separate company-wide conversations, departments, workspaces and direct messages so people can understand where a discussion belongs."
+    },
+    {
+      "title": "Protect attention",
+      "body": "Explore a calmer interface and a Focus feature that helps users manage interruptions without losing access to their team."
+    },
+    {
+      "title": "Keep common actions close",
+      "body": "Give messaging, meeting scheduling and workspace switching clear routes from the main experience."
+    }
+  ],
+  "process": [
+    {
+      "title": "Discover how teams communicate",
+      "body": "A Google Form survey included 25 students, interns and professionals. Questions covered current tools, communication frequency, messaging challenges, preferred productivity features and device habits."
+    },
+    {
+      "title": "Define two recurring needs",
+      "body": "The personas describe a team lead who needs straightforward onboarding and an employee who needs fewer distractions. These perspectives connect organizational needs with individual focus: a workspace should be easy to manage and comfortable to use every day."
+    },
+    {
+      "title": "Map the main routes",
+      "body": "The information architecture moves from onboarding and account access into creating or joining a workspace. Home, Direct Messages, Notifications and Settings form the main destinations. Task flows separately map sending a message and scheduling a meeting."
+    },
+    {
+      "title": "Move from structure to screens",
+      "body": "Wireframes establish onboarding, workspace organization, conversation layouts and scheduling before the final interface introduces color, profiles and detailed controls. The final screens cover both everyday communication and company administration."
+    }
+  ],
+  "decisions": [
+    {
+      "title": "A home screen organized around people and teams",
+      "body": "Direct contacts sit above department and workspace groups. This hierarchy gives frequent personal conversations a short route while keeping broader company structure visible."
+    },
+    {
+      "title": "Focus stays within reach",
+      "body": "The Focus control appears in the main headers rather than being buried in preferences. Its placement treats attention as an everyday need and makes the proposed feature easy to discover while working."
+    },
+    {
+      "title": "A stable set of main destinations",
+      "body": "Home, DMs, Notifications and Settings remain in the bottom navigation. Keeping these destinations consistent gives users a dependable way back from a conversation or administrative task."
+    },
+    {
+      "title": "Separate personal preferences from company management",
+      "body": "The designs distinguish account settings from departments, roles and workspace permissions. This separation supports different responsibilities without asking every employee to navigate company administration."
+    }
+  ],
+  "outcome": {
+    "title": "A complete interface direction",
+    "paragraphs": [
+      "The design output includes onboarding, workspace setup, direct and channel messaging, meeting scheduling, notifications and settings. Together, these screens show how a more structured communication experience could work."
+    ]
+  },
+  "reflection": [
+    "A useful next step would be testing whether new users can identify the right department or workspace and send a first message without guidance.",
+    "Focus behavior would also need validation: which interruptions should pause, which should remain visible, and how should users understand the difference?"
+  ],
+  "media": [
+    {
+      "id": "wireframe-sequence",
+      "title": "From wireframes to structure",
+      "kind": "screen-gallery",
+      "caption": "Wireframes establish the hierarchy and main routes before visual detail is added.",
+      "screens": [
+        {
+          "title": "Home",
+          "filename": "assets/images/NEXA HOME WIREFRAME.png",
+          "width": 548,
+          "height": 1134,
+          "alt": "NEXA Home wireframe showing direct message previews, department groups and a create action.",
+          "caption": "Direct contacts and department channels define the workspace hierarchy."
+        },
+        {
+          "title": "Direct Messages",
+          "filename": "assets/images/NEXA DM WIREFRAME.png",
+          "width": 560,
+          "height": 1134,
+          "alt": "NEXA Direct Messages wireframe showing a conversation list with message previews and timestamps.",
+          "caption": "A repeatable conversation row makes recent messages easy to scan."
+        },
+        {
+          "title": "Notifications",
+          "filename": "assets/images/NEXA NOTIFICATIONS WIREFRAME.png",
+          "width": 557,
+          "height": 1139,
+          "alt": "NEXA Notifications wireframe with filters, mentions, replies, file updates and meeting invitation actions.",
+          "caption": "Filters organise updates while contextual actions keep the next step close."
+        },
+        {
+          "title": "Settings",
+          "filename": "assets/images/NEXA SETTINGS WIREFRAMES.png",
+          "width": 560,
+          "height": 1392,
+          "alt": "NEXA Settings wireframe showing profile editing, preferences, security, support, app version and logout.",
+          "caption": "Related controls sit in clear groups, with account actions at the end."
+        }
+      ]
+    },
+    {
+      "id": "key-screens",
+      "title": "The main experience",
+      "kind": "screen-gallery",
+      "caption": "Four main destinations, connected by a consistent bottom navigation.",
+      "screens": [
+        {
+          "title": "Home",
+          "filename": "assets/images/NEXA HOME.png",
+          "width": 498,
+          "height": 1031,
+          "alt": "NEXA Home screen with direct message previews, team channels, integrations and a create action.",
+          "caption": "People, team channels and integrations in one workspace overview."
+        },
+        {
+          "title": "Direct Messages",
+          "filename": "assets/images/NEXA DM.png",
+          "width": 498,
+          "height": 1031,
+          "alt": "NEXA Direct Messages screen with contacts, message previews, timestamps and a Focus control.",
+          "caption": "Recent conversations with message previews and a visible Focus control."
+        },
+        {
+          "title": "Notifications",
+          "filename": "assets/images/NEXA NOTIFICATIONS.png",
+          "width": 498,
+          "height": 1030,
+          "alt": "NEXA Notifications screen with activity filters, mentions, replies, shared files and meeting invite actions.",
+          "caption": "Filtered updates with context and actions for meeting invitations."
+        },
+        {
+          "title": "Settings",
+          "filename": "assets/images/NEXA SETTINGS.png",
+          "width": 498,
+          "height": 1029,
+          "alt": "NEXA Settings screen with profile editing, app preferences, privacy and security, and help and support.",
+          "caption": "Profile, preferences, security and support in a single destination."
+        }
+      ]
+    }
+  ],
+  "fullScreenGallery": {
+    "first": 1,
+    "last": 42,
+    "filenamePattern": "assets/images/NEXA {number}.png",
+    "width": 303,
+    "height": 658
+  },
+  "sourceNotes": [
+    "Source: user-supplied NEXA case-study image. Role, six-week duration, tools, survey size, personas, flows and screens are documented in that image.",
+    "The source alternates between NEXA and Nexus, and contains a persona-name mismatch. Copy consistently uses NEXA and omits the conflicting names and personal demographics.",
+    "The survey charts report rounded percentages, some of which do not correspond to whole respondents out of 25. This narrative preserves the research themes without presenting those figures as precise counts.",
+    "The decision explanations expand on visible interface choices. They are design rationale, not additional research findings or evidence of measured outcomes.",
+    "No usability testing, launch results or collaborators are asserted. Reflection describes future validation work."
+  ],
+  "approachTitle": "Organising the conversations.",
+  "designTitle": "A workspace with clearer routes."
+}

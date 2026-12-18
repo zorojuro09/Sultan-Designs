@@ -1,0 +1,144 @@
+{
+  "slug": "voxpilot",
+  "name": "VoxPilot",
+  "category": "AI · SaaS",
+  "tagline": "Explain the meeting assistant before the meeting starts.",
+  "summary": "A landing-page concept that turns an AI meeting assistant's feature set into a clear story about conversations, summaries and follow-up.",
+  "role": "UI/UX Designer",
+  "scope": "SaaS landing-page concept · 1 week",
+  "tools": [],
+  "overview": [
+    "VoxPilot is presented as an AI meeting assistant that helps teams stay focused on conversations instead of note-taking. The concept describes joining meetings, producing transcripts, summarising discussions and identifying actionable follow-up.",
+    "The landing page translates that proposition into a sequence visitors can understand: a product introduction, a meeting example, a three-part explanation, key capabilities, pricing and frequently asked questions."
+  ],
+  "problem": {
+    "title": "Make a complex service easy to assess.",
+    "paragraphs": [
+      "An AI feature list does not automatically explain how a product fits into someone's working day. The page needs to connect the technology to a familiar meeting workflow, make its value understandable and provide enough detail for a visitor to consider the next step."
+    ],
+    "points": [
+      "Show what happens before, during and after a meeting.",
+      "Distinguish transcription, summaries and action detection.",
+      "Keep pricing and practical questions within the same narrative."
+    ]
+  },
+  "audience": [
+    "Teams looking for clearer meeting notes and follow-up.",
+    "Individuals comparing a meeting assistant for their workflow."
+  ],
+  "goals": [
+    {
+      "title": "A concrete value proposition",
+      "body": "Lead with the benefit of staying engaged in a conversation and make the product's role visible."
+    },
+    {
+      "title": "A legible workflow",
+      "body": "Explain joining, transcribing and delivering action items as related stages rather than isolated features."
+    },
+    {
+      "title": "An informed next step",
+      "body": "Provide plan comparisons and common questions alongside a consistent free-trial action."
+    }
+  ],
+  "process": [
+    {
+      "title": "Define the story",
+      "body": "The brief centres on helping teams stay engaged in conversations. The page translates that goal into a product story, beginning with a recognisable meeting and then explaining the assistant's role in the workflow."
+    },
+    {
+      "title": "Order the information",
+      "body": "The final page moves from a recognisable meeting example to workflow, features and buying questions, building detail as the visitor scrolls."
+    },
+    {
+      "title": "Create a visual system",
+      "body": "A purple brand accent, rounded feature panels and consistent typography give the page continuity while separating its different content types."
+    }
+  ],
+  "decisions": [
+    {
+      "title": "Demonstrate the product in context",
+      "body": "The meeting image includes a transcription overlay. This makes the assistant's intended presence easier to understand than an abstract AI illustration alone."
+    },
+    {
+      "title": "Use a three-part explanation",
+      "body": "Join meetings, transcribe in real time and receive action items form a simple progression. Each panel connects a capability to a stage of the workflow."
+    },
+    {
+      "title": "Separate the capabilities",
+      "body": "Transcription, summaries and action detection each receive a distinct feature card. Visitors can scan the scope without reading a dense paragraph."
+    },
+    {
+      "title": "Keep the plan comparison consistent",
+      "body": "Starter, Pro and Team plans use aligned cards with a price, action and feature list. Repeating that structure makes differences easier to locate."
+    },
+    {
+      "title": "Answer practical concerns",
+      "body": "The FAQ includes meeting-platform support, automatic joining, privacy and collaboration. These topics give visitors places to resolve questions before starting a trial."
+    }
+  ],
+  "outcome": {
+    "title": "A landing page with a clear product narrative.",
+    "paragraphs": [
+      "The result is a desktop landing-page concept that brings product explanation, features, pricing and support questions into one coherent flow. It gives the meeting assistant a clear visual identity and an understandable introduction."
+    ]
+  },
+  "reflection": [
+    "A useful next step would be to test whether visitors can explain the difference between transcripts, summaries and action items after viewing the page.",
+    "A responsive version should keep feature cards, plan details and FAQ controls readable without weakening the order of the story."
+  ],
+  "palette": [
+    {
+      "label": "Electric purple",
+      "value": "#9D00FF"
+    },
+    {
+      "label": "Deep purple",
+      "value": "#5B0392"
+    },
+    {
+      "label": "Bright blue",
+      "value": "#0095FF"
+    }
+  ],
+  "typography": [
+    "Poppins",
+    "Moon Walk"
+  ],
+  "media": [
+    {
+      "id": "desktop",
+      "title": "The complete landing page",
+      "description": "Import the clean, full-length desktop page export, including hero, workflow, features, pricing and FAQ, without the surrounding presentation.",
+      "filename": "assets/images/case-studies/voxpilot/desktop-landing-page.webp",
+      "aspect": "portrait",
+      "caption": "The full landing page: introduction, workflow, capabilities, pricing and common questions."
+    },
+    {
+      "id": "workflow",
+      "title": "From conversation to follow-up",
+      "description": "Import a readable close-up of the meeting transcription overlay and the three How It Works panels. A short prototype video can replace this still later.",
+      "filename": "assets/images/case-studies/voxpilot/meeting-workflow.webp",
+      "aspect": "landscape",
+      "caption": "How the meeting example connects to the product workflow."
+    },
+    {
+      "id": "style-guide",
+      "title": "The visual foundations",
+      "description": "Import a clean export of the project style guide showing its original colour palette and typography. Keep the labels readable.",
+      "filename": "assets/images/case-studies/voxpilot/style-guide.webp",
+      "aspect": "16 / 10",
+      "caption": "The colour and typography direction behind the landing page."
+    }
+  ],
+  "sourceNotes": [
+    "Source: the supplied VoxPilot case-study presentation, credited to Sultan Aleje.",
+    "The presentation states a one-week project duration but gives no research methods, participant data, usability testing or performance results.",
+    "Role is described at the level of the supplied UI/UX portfolio and the design scope; no collaborators are named.",
+    "The palette values are sampled from the supplied presentation, rather than an original token export.",
+    "Audience, design rationale and proposed next steps explain the visible concept; they are not claimed research findings.",
+    "The UI includes accuracy, language-support, integration and pricing claims. These are treated as product-concept copy, not verified service capabilities or measured design outcomes.",
+    "No design tool is named in this presentation, so none has been attributed."
+  ],
+  "approachTitle": "Tell the story of a meeting.",
+  "designTitle": "An understandable introduction to AI."
+}
