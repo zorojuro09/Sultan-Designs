@@ -574,8 +574,6 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
 .footer__col { display: grid; gap: 0.35rem; align-content: start; }
 .footer__col--nav { grid-column: 1 / span 3; }
 .footer__col--social { grid-column: 4 / span 3; }
-.footer__col--about { grid-column: 8 / span 5; gap: 1.6rem; }
-.footer__col--about p { max-width: 42ch; }
 .footer__logo {
   margin-top: clamp(4rem, 8vw, 6rem);
   height: var(--logo-h, 30vw);
@@ -639,7 +637,6 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   .cta__thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .footer__col--nav { grid-column: 1 / span 4; }
   .footer__col--social { grid-column: 5 / span 4; }
-  .footer__col--about { grid-column: 1 / -1; }
 }
 
 @media (max-width: 767px) {
