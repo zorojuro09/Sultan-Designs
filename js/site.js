@@ -76,48 +76,6 @@
   }
 
   /* -------------------------------------------------------------------
-     Lagos clock
-     ------------------------------------------------------------------- */
-  function initClock() {
-    const el = document.querySelector("[data-clock]");
-    if (!el) return;
-    const format = new Intl.DateTimeFormat("en-GB", {
-      timeZone: "Africa/Lagos",
-      hour: "2-digit",
-      minute: "2-digit",
-      second: "2-digit",
-      hour12: false,
-    });
-    const tick = () => { el.textContent = format.format(new Date()); };
-    tick();
-    setInterval(tick, 1000);
-  }
-
-  /* -------------------------------------------------------------------
-     Dark mode
-     ------------------------------------------------------------------- */
-  function initTheme() {
-    const buttons = document.querySelectorAll("[data-theme-toggle]");
-    const sync = () => {
-      const dark = root.classList.contains("is-dark");
-      buttons.forEach((btn) => {
-        btn.setAttribute("aria-pressed", String(dark));
-        setRollText(btn, dark ? "Light mode" : "Dark mode");
-      });
-    };
-    buttons.forEach((btn) =>
-      btn.addEventListener("click", () => {
-        root.classList.add("theme-toggling");
-        root.classList.toggle("is-dark");
-        try { localStorage.setItem("theme", root.classList.contains("is-dark") ? "dark" : "light"); } catch (_) {}
-        sync();
-        setTimeout(() => root.classList.remove("theme-toggling"), 450);
-      })
-    );
-    sync();
-  }
-
-  /* -------------------------------------------------------------------
      Custom cursor (follows with a little lag, shows labels)
      ------------------------------------------------------------------- */
   function initCursor() {
@@ -494,10 +452,10 @@
 
     const fit = () => {
       text.style.fontSize = "100px";
-      const ratio = box.clientWidth / text.scrollWidth;
+      const ratio = (box.clientWidth * 0.94) / text.scrollWidth;
       const size = 100 * ratio;
       box.style.setProperty("--logo-fs", `${size}px`);
-      box.style.setProperty("--logo-h", `${size * 0.74}px`);
+      box.style.setProperty("--logo-h", `${size * 1.1}px`);
       text.style.fontSize = "";
       if (window.ScrollTrigger) ScrollTrigger.refresh();
     };
@@ -591,8 +549,6 @@
      ------------------------------------------------------------------- */
   const start = () => {
     initRolls();
-    initClock();
-    initTheme();
     initLenis();
     initCursor();
     initPreview();

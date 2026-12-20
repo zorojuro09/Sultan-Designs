@@ -5,14 +5,15 @@
    ===================================================================== */
 
 :root {
-  --bg: #e4e4e4;
-  --ink: #111111;
-  --surface: #fafafa;
-  --muted: rgba(17, 17, 17, 0.56);
-  --rule: rgba(17, 17, 17, 0.16);
+  --bg: #111111;
+  --ink: #e4e4e4;
+  --surface: #1c1c1c;
+  --muted: rgba(228, 228, 228, 0.56);
+  --rule: rgba(228, 228, 228, 0.16);
   --blue: #0000ff;
   --yellow: #f9fe02;
   --on-blue: #e4e4e4;
+  --font-script: "Priestacy", "Mrs Saint Delafield", cursive;
 
   --font-display: "Archivo", "Arial Narrow", Impact, sans-serif;
   --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -31,16 +32,15 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.18, 1);
 
-  color-scheme: light;
+  color-scheme: dark;
 }
 
-html.is-dark {
-  --bg: #111111;
-  --ink: #e4e4e4;
-  --surface: #1c1c1c;
-  --muted: rgba(228, 228, 228, 0.56);
-  --rule: rgba(228, 228, 228, 0.16);
-  color-scheme: dark;
+/* Priestacy is a licensed font: drop the files in assets/fonts/ and they are picked up.
+   Until then the free "Mrs Saint Delafield" (Google Fonts) stands in. */
+@font-face {
+  font-family: "Priestacy";
+  src: url("../assets/fonts/Priestacy.woff2") format("woff2"), url("../assets/fonts/Priestacy.otf") format("opentype"), url("../assets/fonts/Priestacy.ttf") format("truetype");
+  font-display: swap;
 }
 
 *,
@@ -66,10 +66,6 @@ body {
   overflow-x: hidden;
 }
 
-html.theme-toggling body,
-html.theme-toggling .menu,
-html.theme-toggling .nav { transition: background-color 0.4s ease, color 0.4s ease; }
-
 img, video, svg { display: block; max-width: 100%; }
 img { height: auto; }
 a { color: inherit; text-decoration: none; }
@@ -78,7 +74,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
 ::selection { background: var(--blue); color: var(--on-blue); }
 
-:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .skip-link {
   position: fixed;
@@ -195,7 +191,7 @@ a:focus-visible > .roll .roll__b, button:focus-visible > .roll .roll__b,
 .arrow-link:hover .arrow { transform: translateX(0.35em); }
 
 /* ---------------------------------------------------------------------
-   Fixed navigation (top bar + bottom clock)
+   Fixed navigation
    --------------------------------------------------------------------- */
 
 .nav {
@@ -216,19 +212,17 @@ a:focus-visible > .roll .roll__b, button:focus-visible > .roll .roll__b,
 .nav--bottom { bottom: 0; padding-block: 1.1rem; }
 
 .nav__brand { grid-column: 1 / span 2; justify-self: start; }
-.nav__theme { grid-column: 3 / span 2; justify-self: start; }
+.script {
+  font-family: var(--font-script);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.nav__brand.script { font-size: 2.8rem; line-height: 0.8; margin-block: -0.8rem; }
 .nav__menu  { grid-column: 8 / span 2; justify-self: start; }
 .nav__talk  { grid-column: 11 / span 2; justify-self: end; }
-.nav__clock {
-  grid-column: 8 / span 5;
-  justify-self: end;
-  display: flex;
-  gap: 1.6rem;
-  font-variant-numeric: tabular-nums;
-}
 
 html.js .nav--top { transform: translateY(-140%); }
-html.js .nav--bottom { transform: translateY(140%); }
 html.js.is-loaded .nav { transform: none; transition: transform 1s cubic-bezier(0.82, 0.08, 0, 1); }
 
 /* ---------------------------------------------------------------------
@@ -595,8 +589,8 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   display: block;
   white-space: nowrap;
   font-size: var(--logo-fs, 30vw);
-  line-height: 0.74;
-  letter-spacing: -0.03em;
+  line-height: 1;
+  padding-top: 0.08em;
   transform-origin: 50% 0;
 }
 .footer__bottom { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0 4.5rem; }
@@ -638,7 +632,6 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
 
 @media (max-width: 991px) {
   :root { --pad: 1rem; }
-  .nav__theme { grid-column: 4 / span 3; }
   .nav__menu { grid-column: 8 / span 2; }
   .menu__primary, .menu__secondary { grid-column: 1 / -1; }
   .menu__secondary { margin-top: 3rem; grid-template-columns: 1fr 1fr; align-items: end; }
@@ -654,24 +647,12 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   :root { --fs-mono: 0.72rem; --pad: 0.85rem; }
   .nav { grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 1.1rem; }
   .nav__brand { grid-column: 1 / span 2; }
-  .nav__theme { display: none; }
   .nav__menu { grid-column: 3 / span 1; }
   .nav__talk { grid-column: 4 / span 1; }
-  .nav__clock { grid-column: 1 / -1; }
-  .work-grid { grid-template-columns: 1fr; }
-  .work-card__media { aspect-ratio: 4 / 4.4; }
-  .services__tag { display: none; }
-  .hero__visual { display: none; }
-  .cta__copy { grid-column: 1 / -1; }
-  .cta__thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .footer__col--nav, .footer__col--social { grid-column: span 2; }
-  .menu__secondary { grid-template-columns: 1fr; }
-  .names-row { justify-content: center; }
-}
-
+  
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
-  html.js .nav--top, html.js .nav--bottom { transform: none; }
+  html.js .nav--top { transform: none; }
   .cta__inline-visual { width: 1.4em; }
 }
 

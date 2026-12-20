@@ -66,8 +66,8 @@
 /* Traits */
 .traits { row-gap: 3rem; }
 .trait { grid-column: span 4; display: grid; gap: 1rem; align-content: start; font-size: 1rem; line-height: 1.45; }
-.trait__num { color: var(--blue); }
-html.is-dark .trait__num { color: var(--ink); }
+.trait__num { color: var(--ink); }
+
 
 /* Beyond */
 .beyond { align-items: center; row-gap: 3rem; }
