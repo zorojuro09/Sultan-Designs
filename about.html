@@ -4,255 +4,177 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Sultan Aleje</title>
-  <meta name="description" content="Meet Sultan Aleje, a UI/UX designer and software engineering student in Lagos. Explore his experience, design approach, and tools.">
+  <meta name="description" content="Meet Sultan Aleje, a UI/UX designer and software engineering student in Lagos. His story, experience, process and tools.">
+  <meta name="theme-color" content="#e4e4e4">
   <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
-  <link rel="stylesheet" href="css/styles.css?v=3">
-  <link rel="stylesheet" href="css/about.css?v=9">
-  <script defer src="js/script.js"></script>
-  <script defer src="js/design-process.js?v=2"></script>
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("is-dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="css/site.css?v=1">
+  <link rel="stylesheet" href="css/about.css?v=10">
+  <link rel="stylesheet" href="css/process.css?v=1">
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="js/vendor/SplitText.min.js"></script>
+  <script defer src="js/vendor/CustomEase.min.js"></script>
+  <script defer src="js/vendor/lenis.min.js"></script>
+  <script defer src="js/site.js?v=1"></script>
+  <script defer src="js/design-process.js?v=3"></script>
 </head>
-<body class="page" data-page="about">
+<body class="page-about">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="mobile-nav-wrapper">
-    <div class="main-site-container">
-      <header class="site-header">
-        <a class="site-brand" href="index.html" aria-label="Sultan Aleje home">
-          <img class="site-brand__avatar" src="assets/images/avatar.png" alt="Portrait of Sultan Aleje" width="40" height="40">
-          <span class="site-brand__name">Sultan Aleje</span>
-        </a>
+  <header class="nav nav--top mono">
+    <a class="nav__brand" href="index.html" data-roll aria-label="Sultan Aleje, home">Sultan Aleje</a>
+    <button class="nav__theme" type="button" data-theme-toggle data-roll aria-pressed="false">Dark mode</button>
+    <button class="nav__menu" type="button" data-menu-toggle data-roll aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <a class="nav__talk" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a>
+  </header>
 
-        <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="index.html" data-page-link>Home</a>
-          <a class="site-nav__link is-active" href="about.html" data-page-link>About</a>
-          <a class="site-nav__link" href="projects.html" data-page-link>Projects</a>
-        </nav>
+  <div class="nav nav--bottom mono" aria-hidden="true">
+    <p class="nav__clock"><span>Lagos, Nigeria</span><span data-clock>--:--:--</span></p>
+  </div>
 
-        <button class="site-header__hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-sidebar">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-        <div class="site-header__spacer" aria-hidden="true"></div>
-      </header>
-
-      <main id="main-content" class="page-main">
-    <section class="panel story-panel" aria-labelledby="about-heading" data-reveal>
-      <div class="section-intro">
-        <p class="about-eyebrow">A little about me</p>
-        <h1 class="section-title" id="about-heading">It started<br>with <em>curiosity.</em></h1>
-      </div>
-      <div class="story-copy about-body">
-        <p class="story-copy__intro">I&rsquo;m Sultan, a UI/UX designer in Lagos, turning complex ideas into clear, useful experiences across web and mobile.</p>
-        <p>While studying software engineering at Caleb University, I became curious about how digital products feel to use: where people get stuck, what makes an interface intuitive, and why some experiences feel effortless.</p>
-        <p>That curiosity led me to design. I started learning independently, exploring interfaces and redesigning flows. Today, I work from research and wireframes through to prototypes and developer handoff, combining a design perspective with an understanding of how products are built.</p>
-        <div class="about-actions">
-          <a class="editorial-text-link" href="#experience">Explore my experience <span aria-hidden="true">&darr;</span></a>
-          <a class="editorial-text-link" href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">View resume <span aria-hidden="true">&nearr;</span></a>
+  <nav class="menu" id="site-menu" aria-label="Site menu">
+    <div class="menu__inner">
+      <ul class="menu__primary">
+        <li><a class="menu__link h1" href="index.html"><span>Home</span></a></li><li><a class="menu__link h1" href="projects.html"><span>Work</span></a></li><li><a class="menu__link h1" href="about.html" aria-current="page"><span>About</span></a></li><li><a class="menu__link h1" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer"><span>Contact</span></a></li>
+      </ul>
+      <div class="menu__secondary">
+        <ul class="menu__socials h4">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer"><span>LinkedIn</span></a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer"><span>Behance</span></a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer"><span>X</span></a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer"><span>Instagram</span></a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer"><span>TikTok</span></a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer"><span>WhatsApp</span></a></li>
+        </ul>
+        <div class="menu__note mono">
+          <p>UI/UX designer in Lagos, designing web and mobile products.</p>
+          <p style="margin-top:1rem"><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Download resume</a></p>
         </div>
       </div>
+    </div>
+  </nav>
+
+  <div class="transition" aria-hidden="true"><div class="transition__overlay"></div></div>
+
+  <div class="page">
+    <main id="main-content">
+    <header class="page-head about-head">
+      <p class="mono section__label" data-mono>A little about me</p>
+      <h1 class="h1" data-split data-immediate>It started with curiosity</h1>
+    </header>
+
+    <section class="section section--tight about-intro grid-12" aria-label="My story">
+      <figure class="about-intro__portrait visual">
+        <span class="visual__curtain" aria-hidden="true"></span>
+        <img src="assets/images/avatar.png" alt="Portrait of Sultan Aleje" width="160" height="244" decoding="async">
+      </figure>
+      <div class="about-intro__copy">
+        <p class="lead about-intro__lead" data-lines>I&rsquo;m Sultan, a UI/UX designer in Lagos, turning complex ideas into clear, useful experiences across web and mobile.</p>
+        <p data-lines>While studying software engineering at Caleb University, I became curious about how digital products feel to use: where people get stuck, what makes an interface intuitive, and why some experiences feel effortless.</p>
+        <p data-lines>That curiosity led me to design. I started learning on my own, exploring interfaces and redesigning flows. Today I work from research and wireframes through to prototypes and developer handoff, with a designer&rsquo;s eye and an understanding of how products are built.</p>
+        <p class="mono about-intro__links"><a href="#experience" class="arrow-link"><span data-roll>My experience</span> <span class="arrow" aria-hidden="true">&darr;</span></a> <a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" class="arrow-link"><span data-roll>View resume</span> <span class="arrow" aria-hidden="true">&nearr;</span></a></p>
+      </div>
     </section>
 
-    <dl class="about-facts" aria-label="At a glance" data-reveal>
-      <div><dt>Based in</dt><dd>Lagos, Nigeria</dd></div>
-      <div><dt>Designing for</dt><dd>Web &amp; mobile</dd></div>
-      <div><dt>Studying</dt><dd>Software engineering</dd></div>
-    </dl>
+    <section class="section section--tight" aria-label="At a glance">
+      <dl class="facts grid-12">
+        <div class="facts__item"><dt class="mono muted">Based in</dt><dd class="h3" data-split>Lagos, Nigeria</dd></div>
+        <div class="facts__item"><dt class="mono muted">Designing for</dt><dd class="h3" data-split>Web &amp; mobile</dd></div>
+        <div class="facts__item"><dt class="mono muted">Studying</dt><dd class="h3" data-split>Software engineering</dd></div>
+      </dl>
+    </section>
 
-    <section class="panel experience-panel" id="experience" aria-labelledby="experience-heading">
-      <div class="section-intro">
-        <h2 class="section-title" id="experience-heading">Experience</h2>
-        <p class="section-lead">From independent projects to internal platforms, I help turn real user needs into usable products.</p>
+    <section class="section section--tight" id="experience" aria-labelledby="experience-heading">
+      <div class="section-head">
+        <h2 class="h2" id="experience-heading" data-split>Experience</h2>
+        <p class="mono muted" data-mono>From internal platforms to independent projects</p>
       </div>
-
-      <div class="experience-list">
-        <article class="experience-card" data-reveal>
-          <header class="experience-card__header">
-            <p class="experience-card__date"><time datetime="2026-06">Jun 2026</time> &ndash; <time datetime="2026-08">Aug 2026</time></p>
-            <h3 class="experience-card__title">LAPO Microfinance Bank</h3>
-            <p class="experience-card__role">UI/UX Design Intern</p>
-            <p class="experience-card__location">Lagos, Nigeria</p>
-          </header>
-          <div class="experience-card__body">
-            <p class="experience-card__copy">Selected by the Head of Engineering for the internship&rsquo;s product design track, applying UX research and UI design to internal software projects.</p>
-            <ul class="experience-card__highlights">
-              <li>Designed an interdepartmental survey portal, covering staff submissions and admin management, tracking, and analytics under a shared design system.</li>
-              <li>Designed a loan application landing page, a multi-step flow based on the bank&rsquo;s physical form, role-based admin dashboards, and a public balance-check flow for a team hackathon.</li>
-              <li>Led a confidential internal digitization project from requirements to high-fidelity prototypes, defining user roles, information architecture, and role-based access.</li>
-            </ul>
-            <ul class="experience-tags" aria-label="LAPO skills">
-              <li class="experience-tag">UX research</li>
-              <li class="experience-tag">Product design</li>
-              <li class="experience-tag">Prototyping</li>
-            </ul>
+      <div class="exp-list">
+        <article class="exp" data-fade>
+          <p class="exp__date mono">Jun 2026 – Aug 2026</p>
+          <div class="exp__head">
+            <h3 class="exp__title h3">LAPO Microfinance Bank</h3>
+            <p class="exp__role mono muted">UI/UX design intern &middot; Lagos</p>
+          </div>
+          <div class="exp__body">
+            <p>Selected by the Head of Engineering for the internship’s product design track, applying UX research and UI design to internal software projects.</p>
+            <ul class="exp__list"><li>Designed an interdepartmental survey portal, covering staff submissions and admin management, tracking and analytics under a shared design system.</li><li>Designed a loan application landing page, a multi-step flow based on the bank’s physical form, role-based admin dashboards and a public balance-check flow for a team hackathon.</li><li>Led a confidential internal digitisation project from requirements to high-fidelity prototypes, defining user roles, information architecture and role-based access.</li></ul>
+            <ul class="exp__tags mono"><li>UX research</li><li>Product design</li><li>Prototyping</li></ul>
           </div>
         </article>
-
-        <article class="experience-card" data-reveal>
-          <header class="experience-card__header">
-            <p class="experience-card__date"><time datetime="2024-12">Dec 2024</time> &ndash; Present</p>
-            <h3 class="experience-card__title">Freelance</h3>
-            <p class="experience-card__role">UI/UX Designer</p>
-            <p class="experience-card__location">Lagos, Nigeria</p>
-          </header>
-          <div class="experience-card__body">
-            <p class="experience-card__copy">Designing user-centered web and mobile interfaces for e-commerce, fitness, and vehicle-maintenance products.</p>
-            <ul class="experience-card__highlights">
-              <li>Conduct UX research and translate user flows into wireframes and high-fidelity designs in Figma.</li>
-              <li>Build and maintain reusable UI components and design systems for consistency and scalability.</li>
-              <li>Deliver developer handoffs with component specifications and interaction guidelines.</li>
-            </ul>
-            <ul class="experience-tags" aria-label="Freelance skills">
-              <li class="experience-tag">Figma</li>
-              <li class="experience-tag">Design systems</li>
-              <li class="experience-tag">Developer handoff</li>
-            </ul>
+        <article class="exp" data-fade>
+          <p class="exp__date mono">Dec 2024 – Present</p>
+          <div class="exp__head">
+            <h3 class="exp__title h3">Freelance</h3>
+            <p class="exp__role mono muted">UI/UX designer &middot; Lagos</p>
+          </div>
+          <div class="exp__body">
+            <p>Designing user-centred web and mobile interfaces for e-commerce, fitness and vehicle-maintenance products.</p>
+            <ul class="exp__list"><li>Conduct UX research and translate user flows into wireframes and high-fidelity designs in Figma.</li><li>Build and maintain reusable UI components and design systems for consistency and scale.</li><li>Deliver developer handoffs with component specifications and interaction guidelines.</li></ul>
+            <ul class="exp__tags mono"><li>Figma</li><li>Design systems</li><li>Developer handoff</li></ul>
           </div>
         </article>
-
-        <article class="experience-card" data-reveal>
-          <header class="experience-card__header">
-            <p class="experience-card__date"><time datetime="2025-07">Jul 2025</time> &ndash; Present</p>
-            <h3 class="experience-card__title">Motocura</h3>
-            <p class="experience-card__role">UI/UX Designer</p>
-            <p class="experience-card__location">Lagos, Nigeria</p>
-          </header>
-          <div class="experience-card__body">
-            <p class="experience-card__copy">Designing responsive website layouts and reusable components for an automotive service platform.</p>
-            <ul class="experience-card__highlights">
-              <li>Create interactive UI elements, micro-interactions, and clear navigation structures.</li>
-              <li>Design around accessibility, brand tone, and real-world user needs, documenting decisions as case studies.</li>
-            </ul>
-            <ul class="experience-tags" aria-label="Motocura skills">
-              <li class="experience-tag">Responsive UI</li>
-              <li class="experience-tag">Interaction design</li>
-              <li class="experience-tag">Accessibility</li>
-            </ul>
+        <article class="exp" data-fade>
+          <p class="exp__date mono">Jul 2025 – Present</p>
+          <div class="exp__head">
+            <h3 class="exp__title h3">Motocura</h3>
+            <p class="exp__role mono muted">UI/UX designer &middot; Lagos</p>
+          </div>
+          <div class="exp__body">
+            <p>Designing responsive website layouts and reusable components for an automotive service platform.</p>
+            <ul class="exp__list"><li>Create interactive UI elements, micro-interactions and clear navigation structures.</li><li>Design around accessibility, brand tone and real-world user needs, documenting decisions as case studies.</li></ul>
+            <ul class="exp__tags mono"><li>Responsive UI</li><li>Interaction design</li><li>Accessibility</li></ul>
           </div>
         </article>
-
-        <article class="experience-card" data-reveal>
-          <header class="experience-card__header">
-            <p class="experience-card__date"><time datetime="2025-11">Nov 2025</time> &ndash; <time datetime="2025-12">Dec 2025</time></p>
-            <h3 class="experience-card__title">PlastiBuild Creative Solutions</h3>
-            <p class="experience-card__role">UI/UX Design Intern</p>
-            <p class="experience-card__location">Lagos, Nigeria</p>
-          </header>
-          <div class="experience-card__body">
-            <p class="experience-card__copy">Contributed to internal and external waste-management products, with project details confidential under NDA.</p>
-            <ul class="experience-card__highlights">
-              <li>Developed user flows, wireframes, and interface designs to improve usability and clarity.</li>
-              <li>Applied user-centered design and design-thinking principles to real-world sustainability challenges.</li>
-            </ul>
-            <ul class="experience-tags" aria-label="PlastiBuild skills">
-              <li class="experience-tag">User flows</li>
-              <li class="experience-tag">Wireframing</li>
-              <li class="experience-tag">Design thinking</li>
-            </ul>
+        <article class="exp" data-fade>
+          <p class="exp__date mono">Nov 2025 – Dec 2025</p>
+          <div class="exp__head">
+            <h3 class="exp__title h3">PlastiBuild Creative Solutions</h3>
+            <p class="exp__role mono muted">UI/UX design intern &middot; Lagos</p>
+          </div>
+          <div class="exp__body">
+            <p>Contributed to internal and external waste-management products, with project details confidential under NDA.</p>
+            <ul class="exp__list"><li>Developed user flows, wireframes and interface designs to improve usability and clarity.</li><li>Applied user-centred design and design-thinking principles to real-world sustainability challenges.</li></ul>
+            <ul class="exp__tags mono"><li>User flows</li><li>Wireframing</li><li>Design thinking</li></ul>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="panel stack-panel" data-reveal>
-      <div class="section-intro">
-        <h2 class="section-title">My Stack</h2>
-        <p class="section-lead">A mix of tools I use to explore ideas, design products, and build experiences.</p>
-      </div>
-
-      <div class="stack-marquee">
-        <div class="stack-strip" data-marquee="horizontal">
-          <div class="stack-item">
-            <img src="assets/icons/tool-framer.png" alt="Framer" width="101" height="136" loading="lazy" decoding="async">
-            <span>Framer</span>
-          </div>
-          <div class="stack-item">
-            <img src="assets/icons/tool-figma.png" alt="Figma" width="136" height="136" loading="lazy" decoding="async">
-            <span>Figma</span>
-          </div>
-          <div class="stack-item">
-            <img src="assets/icons/tool-whimsical.png" alt="Whimsical" width="276" height="136" loading="lazy" decoding="async">
-            <span>Whimsical</span>
-          </div>
-          <div class="stack-item">
-            <img src="assets/images/icons8-html-5-48.png" alt="HTML5" width="101" height="136" loading="lazy" decoding="async">
-            <span>HTML5</span>
-          </div>
-          <div class="stack-item">
-            <img src="assets/images/icons8-css-logo-48.png" alt="CSS3" width="101" height="136" loading="lazy" decoding="async">
-            <span>CSS3</span>
-          </div>
-          <div class="stack-item">
-            <img src="assets/images/icons8-javascript-48.png" alt="JavaScript" width="116" height="136" loading="lazy" decoding="async">
-            <span>JavaScript</span>
-          </div>
-        </div>
+    <section class="section section--tight" aria-labelledby="stack-heading">
+      <h2 class="mono section__label center" id="stack-heading" data-mono>My stack</h2>
+      <div class="marquee stack" style="--marquee-duration:28s">
+        <div class="marquee__track"><ul class="marquee__group"><li class="stack__item"><img src="assets/icons/tool-figma.png" alt="" width="136" height="136" loading="lazy"><span class="h4">Figma</span></li><li class="stack__item"><img src="assets/icons/tool-framer.png" alt="" width="101" height="136" loading="lazy"><span class="h4">Framer</span></li><li class="stack__item"><img src="assets/icons/tool-whimsical.png" alt="" width="276" height="136" loading="lazy"><span class="h4">Whimsical</span></li><li class="stack__item"><img src="assets/images/icons8-html-5-48.png" alt="" width="48" height="48" loading="lazy"><span class="h4">HTML5</span></li><li class="stack__item"><img src="assets/images/icons8-css-logo-48.png" alt="" width="48" height="48" loading="lazy"><span class="h4">CSS3</span></li><li class="stack__item"><img src="assets/images/icons8-javascript-48.png" alt="" width="48" height="48" loading="lazy"><span class="h4">JavaScript</span></li></ul><ul class="marquee__group" aria-hidden="true"><li class="stack__item"><img src="assets/icons/tool-figma.png" alt="" width="136" height="136" loading="lazy"><span class="h4">Figma</span></li><li class="stack__item"><img src="assets/icons/tool-framer.png" alt="" width="101" height="136" loading="lazy"><span class="h4">Framer</span></li><li class="stack__item"><img src="assets/icons/tool-whimsical.png" alt="" width="276" height="136" loading="lazy"><span class="h4">Whimsical</span></li><li class="stack__item"><img src="assets/images/icons8-html-5-48.png" alt="" width="48" height="48" loading="lazy"><span class="h4">HTML5</span></li><li class="stack__item"><img src="assets/images/icons8-css-logo-48.png" alt="" width="48" height="48" loading="lazy"><span class="h4">CSS3</span></li><li class="stack__item"><img src="assets/images/icons8-javascript-48.png" alt="" width="48" height="48" loading="lazy"><span class="h4">JavaScript</span></li></ul></div>
       </div>
     </section>
 
-    <section class="panel focus-panel" aria-labelledby="focus-heading" data-reveal>
-      <div class="section-intro">
-        <h2 class="section-title" id="focus-heading">What I focus on</h2>
-        <p class="section-lead">Clear, thoughtful digital experiences, from the first idea to the final interface.</p>
-      </div>
-
-      <div class="focus-grid">
-        <article class="focus-card">
-          <h3 class="focus-card__title">App Design</h3>
-          <p class="focus-card__copy">Intuitive mobile interfaces and user flows that make everyday tasks feel effortless.</p>
-        </article>
-
-        <article class="focus-card">
-          <h3 class="focus-card__title">Web Design</h3>
-          <p class="focus-card__copy">Responsive websites with clear navigation and a consistent experience on every screen.</p>
-        </article>
-
-        <article class="focus-card">
-          <h3 class="focus-card__title">Design Systems</h3>
-          <p class="focus-card__copy">Reusable components and clear guidelines for consistent, scalable products.</p>
-        </article>
-
-        <article class="focus-card">
-          <h3 class="focus-card__title">UI/UX for Startups</h3>
-          <p class="focus-card__copy">Turning early product ideas into usable interfaces, ready to test, refine, and build.</p>
-        </article>
-      </div>
+    <section class="section services" aria-labelledby="focus-heading">
+      <h2 class="mono section__label" id="focus-heading" data-mono>What I focus on</h2>
+      <ul class="services__list">
+        <li class="services__item h2" data-fade><span>App design</span><span class="services__tag">Intuitive mobile interfaces and user flows that make everyday tasks feel effortless.</span></li><li class="services__item h2" data-fade><span>Web design</span><span class="services__tag">Responsive websites with clear navigation and a consistent experience on every screen.</span></li><li class="services__item h2" data-fade><span>Design systems</span><span class="services__tag">Reusable components and clear guidelines for consistent, scalable products.</span></li><li class="services__item h2" data-fade><span>UI/UX for startups</span><span class="services__tag">Turning early product ideas into usable interfaces, ready to test, refine and build.</span></li>
+      </ul>
+      <ul class="focus-notes grid-12">
+        <li><p class="mono">01 / App design</p><p class="muted">Intuitive mobile interfaces and user flows that make everyday tasks feel effortless.</p></li><li><p class="mono">02 / Web design</p><p class="muted">Responsive websites with clear navigation and a consistent experience on every screen.</p></li><li><p class="mono">03 / Design systems</p><p class="muted">Reusable components and clear guidelines for consistent, scalable products.</p></li><li><p class="mono">04 / UI/UX for startups</p><p class="muted">Turning early product ideas into usable interfaces, ready to test, refine and build.</p></li>
+      </ul>
     </section>
 
-    <section class="panel traits-panel" data-reveal>
-      <div class="section-intro">
-        <h2 class="section-title">Working together</h2>
-        <p class="section-lead">A blend of design instinct, clear communication, and collaborative momentum.</p>
+    <section class="section section--tight" aria-labelledby="together-heading">
+      <div class="section-head">
+        <h2 class="h2" id="together-heading" data-split>Working together</h2>
+        <p class="mono muted" data-mono>Design instinct, clear communication, momentum</p>
       </div>
-
-      <div class="trait-list">
-        <article class="trait-card trait-card--blue">
-          <span class="trait-card__number">01</span>
-          <h3 class="trait-card__title">I think out loud.</h3>
-          <p class="trait-card__copy">I like sharing ideas early instead of waiting for things to feel perfect. It helps move faster and opens up better conversations.</p>
-        </article>
-
-        <article class="trait-card trait-card--mint">
-          <span class="trait-card__number">02</span>
-          <h3 class="trait-card__title">Clarity over complexity.</h3>
-          <p class="trait-card__copy">I focus on making things simple and easy to understand, both in design and communication.</p>
-        </article>
-
-        <article class="trait-card trait-card--peach">
-          <span class="trait-card__number">03</span>
-          <h3 class="trait-card__title">Collaborative by default.</h3>
-          <p class="trait-card__copy">I work best when ideas are shared. Feedback, iteration, and teamwork are a big part of how I design.</p>
-        </article>
-      </div>
+      <ol class="traits grid-12">
+        <li class="trait" data-fade="0.0"><span class="trait__num h1">01</span><h3 class="h4">I think out loud.</h3><p class="muted">I like sharing ideas early instead of waiting for things to feel perfect. It helps move faster and opens up better conversations.</p></li><li class="trait" data-fade="0.1"><span class="trait__num h1">02</span><h3 class="h4">Clarity over complexity.</h3><p class="muted">I focus on making things simple and easy to understand, both in design and in communication.</p></li><li class="trait" data-fade="0.2"><span class="trait__num h1">03</span><h3 class="h4">Collaborative by default.</h3><p class="muted">I work best when ideas are shared. Feedback, iteration and teamwork are a big part of how I design.</p></li>
+      </ol>
     </section>
 
-    <section class="panel design-process-panel" aria-labelledby="design-process-heading" data-reveal>
-      <div class="section-intro">
-        <h2 class="section-title" id="design-process-heading">How I design</h2>
-        <p class="section-lead">Good design starts with a question. Here&rsquo;s how I turn it into something people can use.</p>
+    <section class="section section--tight" id="process" aria-labelledby="design-process-heading">
+      <div class="section-head">
+        <h2 class="h2" id="design-process-heading" data-split>How I design</h2>
+        <p class="mono muted" data-mono>Good design starts with a question</p>
       </div>
-
       <div class="process-studio" data-process-studio>
         <ol class="process-menu" aria-label="Explore my design process">
           <li>
@@ -362,108 +284,72 @@
       </div>
     </section>
 
-    <section class="panel beyond-panel" id="beyond" aria-labelledby="beyond-heading" data-reveal>
-      <div class="beyond-collage">
-        <figure class="beyond-photo beyond-photo--photography">
-          <span class="beyond-photo__tape" aria-hidden="true"></span>
-          <img src="assets/images/beyond-photography.webp" alt="Green trees and a quiet path under an overcast sky." width="1054" height="1400" loading="lazy" decoding="async">
-          <figcaption>Chasing light.</figcaption>
+    <section class="section section--tight beyond grid-12" id="beyond" aria-labelledby="beyond-heading">
+      <div class="beyond__photos">
+        <figure class="beyond__photo beyond__photo--a">
+          <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/beyond-photography.webp" alt="Green trees and a quiet path under an overcast sky." width="1054" height="1400" loading="lazy" decoding="async"></div>
+          <figcaption class="mono">Chasing light</figcaption>
         </figure>
-        <figure class="beyond-photo beyond-photo--editing">
-          <span class="beyond-photo__tape" aria-hidden="true"></span>
-          <img src="assets/images/beyond-editing.webp" alt="A video editing project open on a laptop screen." width="1100" height="828" loading="lazy" decoding="async">
-          <figcaption>Making the cut.</figcaption>
+        <figure class="beyond__photo beyond__photo--b">
+          <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/beyond-editing.webp" alt="A video editing project open on a laptop screen." width="1100" height="828" loading="lazy" decoding="async"></div>
+          <figcaption class="mono">Making the cut</figcaption>
         </figure>
       </div>
-
-      <div class="beyond-story">
-        <h2 class="section-title" id="beyond-heading">Beyond the screens</h2>
-        <p>Outside of product design, you&rsquo;ll usually find me taking pictures or putting a video edit together. I like noticing everyday scenes, experimenting with cuts, and finding a story in the footage.</p>
-        <p>These side projects keep me curious. They give me another way to explore composition, timing, and how something makes people feel.</p>
-        <a class="editorial-text-link beyond-connect" href="#connect">Let&rsquo;s connect <span aria-hidden="true">&nearr;</span></a>
+      <div class="beyond__story">
+        <h2 class="h2" id="beyond-heading" data-split>Beyond the screens</h2>
+        <p data-lines>Outside of product design, you&rsquo;ll usually find me taking pictures or putting a video edit together. I like noticing everyday scenes, experimenting with cuts and finding a story in the footage.</p>
+        <p data-lines>These side projects keep me curious. They give me another way to explore composition, timing and how something makes people feel.</p>
       </div>
     </section>
 
-    <footer class="panel collaboration-panel" id="connect" data-reveal>
-      <div class="collaboration-panel__header">
-        <h2 class="section-title">Let&rsquo;s build something useful.</h2>
-        <a class="editorial-text-link about-contact" href="https://mail.google.com/mail/?view=cm&fs=1&to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer">Start a conversation <span aria-hidden="true">&nearr;</span></a>
-      </div>
-
-      <div class="collaboration-panel__body">
-        <article class="music-card">
-          <div class="music-card__cover">
-            <img src="assets/images/album-captain.png" alt="Captain by BNXN album artwork" width="244" height="304" loading="lazy" decoding="async">
-            <button class="music-card__play-button" aria-label="Play Captain album on Spotify">
-              <img src="assets/images/playbutton.png" alt="" width="64" height="64" loading="lazy" decoding="async">
-            </button>
-          </div>
-          <div class="music-card__meta">
-            <span class="music-card__eyebrow">Album</span>
-            <h3 class="music-card__title">CAPTAIN</h3>
-            <p class="music-card__artist">BNXN</p>
-            <a class="music-card__link" href="https://open.spotify.com/album/5jqvO2VFTZ4n5MlE393wwT?si=YwLcP05wTmKbeqcH-MQVzQ" target="_blank" rel="noreferrer">Save on Spotify</a>
-          </div>
-        </article>
-
-        <div class="link-columns">
-          <div>
-            <h3 class="link-columns__title">Navigation</h3>
-            <ul class="link-list">
-              <li><a href="index.html" data-page-link>Home</a></li>
-              <li><a href="about.html" data-page-link>About Me</a></li>
-              <li><a href="projects.html" data-page-link>Projects</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="link-columns__title">Links</h3>
-            <ul class="link-list">
-              <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noreferrer">LinkedIn</a></li>
-              <li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer">Behance</a></li>
-              <li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer">X</a></li>
-              <li><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">Resume</a></li>
-            </ul>
-          </div>
+    <section class="section cta" aria-labelledby="cta-heading">
+      <div class="grid-12 cta__grid">
+        <h2 class="cta__title" id="cta-heading"><span class="h2" data-split>Let&rsquo;s work</span><br><span class="h2"><span class="cta__inline-visual"><img src="assets/images/avatar.png" alt="" width="160" height="244" loading="lazy"></span><span data-split>together</span></span></h2>
+        <div class="cta__copy">
+          <p class="lead" data-lines>Got a product idea, a messy flow or a brave redesign? Let&rsquo;s make it simple, useful and good to use.</p>
+          <a class="mono arrow-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-cursor="Say hi"><span data-roll>Say hello</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-
-      <p class="icon-attribution">
-        HTML5, CSS3, JavaScript, and X logo icons by <a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a>. <a href="https://icons8.com/icon/16712/whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp logo</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a>.
-      </p>
+      <div class="cta__thumbs">
+        <a class="visual grow-in hover-shrink" href="case-studies/nexa.html" data-cursor="NEXA" style="background:#cfdeee">
+          <img src="assets/images/project-nexa-preview.webp" alt="NEXA case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/autopulse.html" data-cursor="AutoPulse" style="background:#d4e2ef">
+          <img src="assets/images/project-autopulse-preview.webp" alt="AutoPulse case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/hikaru.html" data-cursor="Hikaru" style="background:#ead9d3">
+          <img src="assets/images/project-hikaru-preview.webp" alt="Hikaru case study" width="1120" height="696" loading="lazy" decoding="async" style="object-fit:cover;padding:0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/voxpilot.html" data-cursor="VoxPilot" style="background:#ddd2ec">
+          <img src="assets/images/project-voxpilot-preview.webp" alt="VoxPilot case study" width="1120" height="696" loading="lazy" decoding="async" style="object-fit:cover;padding:0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/wvlk.html" data-cursor="WVLK" style="background:#cfe4d8">
+          <img src="assets/images/project-wvlk-preview.webp" alt="WVLK case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/lyrics.html" data-cursor="Lyrics" style="background:#ddd0e6">
+          <img src="assets/images/project-lyrics-preview.webp" alt="Lyrics case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+      </div>
+    </section>
+    </main>
+    <footer class="footer">
+      <div class="grid-12 footer__cols mono">
+        <ul class="footer__col footer__col--nav">
+          <li><a href="index.html" data-roll>Home</a></li><li><a href="projects.html" data-roll>Work</a></li><li><a href="about.html" data-roll>About</a></li>
+          <li><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Resume</a></li>
+        </ul>
+        <ul class="footer__col footer__col--social">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer" data-roll>LinkedIn</a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer" data-roll>Behance</a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer" data-roll>X</a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer" data-roll>Instagram</a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer" data-roll>TikTok</a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer" data-roll>WhatsApp</a></li>
+        </ul>
+        <div class="footer__col footer__col--about">
+          <p>UI/UX designer based in Lagos, Nigeria. Designing web and mobile products people enjoy using.</p>
+          <p>Big project? Small fix? Or just want to chat?</p>
+          <p><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a><br><a href="mailto:omotolanialeje@gmail.com" data-roll>omotolanialeje@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer__logo" aria-hidden="true"><span class="footer__logo-text h1">Sultan</span></div>
+      <div class="footer__bottom mono muted"><p>&copy; 2026 Sultan Aleje</p><p class="footer__attribution">HTML5, CSS3, JavaScript and X icons by <a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a></p></div>
     </footer>
-      </main>
-    </div>
-
-    <aside class="sidebar-container" id="mobile-sidebar" aria-hidden="true">
-      <div class="sidebar-container__inner">
-        <p class="sidebar-container__eyebrow">Menu</p>
-        <div class="sidebar-container__intro">
-          <p class="sidebar-container__title">Sultan Aleje</p>
-          <p class="sidebar-container__subtitle">UI/UX designer building clear, modern product experiences.</p>
-        </div>
-
-        <nav class="sidebar-nav" aria-label="Mobile navigation">
-          <a class="sidebar-nav__link" href="index.html" data-page-link>
-            <span class="sidebar-nav__label">Home</span>
-            <span class="sidebar-nav__meta">Overview and contact</span>
-          </a>
-          <a class="sidebar-nav__link is-active" href="about.html" data-page-link>
-            <span class="sidebar-nav__label">About</span>
-            <span class="sidebar-nav__meta">Story, stack, and process</span>
-          </a>
-          <a class="sidebar-nav__link" href="projects.html" data-page-link>
-            <span class="sidebar-nav__label">Projects</span>
-            <span class="sidebar-nav__meta">Selected case studies</span>
-          </a>
-        </nav>
-
-        <div class="sidebar-container__footer">
-          <a class="sidebar-utility" href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">Download Resume</a>
-        </div>
-      </div>
-    </aside>
-
-    <button class="mobile-nav-overlay" type="button" aria-label="Close navigation menu" tabindex="-1"></button>
   </div>
 </body>
 </html>

@@ -16,22 +16,23 @@ python -m http.server 8000
 ```
 .
 ├── index.html              # Home
+├── projects.html           # Work (with All / Mobile / Web / Live filters; also the shell for case-study pages)
 ├── about.html              # About
-├── projects.html           # All projects (also the template for case-study pages)
-├── mobile-apps.html        # Projects filtered: mobile apps
-├── web-designs.html        # Projects filtered: web designs
-├── live-projects.html      # Projects filtered: live projects
+├── mobile-apps.html        # Redirects to projects.html?filter=mobile (old links keep working)
+├── web-designs.html        # Redirects to projects.html?filter=web
+├── live-projects.html      # Redirects to projects.html?filter=live
 ├── case-studies/           # Generated case-study pages (do not edit by hand)
 ├── case-study-content/     # Editable JSON content for each case study
 ├── scripts/                # Python build script for the case studies
 ├── css/
-│   ├── styles.css          # Global styles (all pages)
+│   ├── site.css            # Design system and shared components (all pages)
 │   ├── about.css           # About page
-│   ├── projects.css        # Project listing pages
+│   ├── process.css         # About page "How I design" diagrams
 │   ├── case-study.css      # Case-study pages
 │   └── nexa-study.css      # Extra styles for the NEXA case study
 ├── js/
-│   ├── script.js           # Shared behaviour (nav, reveals, marquee, etc.)
+│   ├── site.js             # Motion and interactions (menu, page transitions, cursor, reveals, filters)
+│   ├── vendor/             # GSAP (+ ScrollTrigger, SplitText, CustomEase) and Lenis, served locally
 │   ├── design-process.js   # About page "How I design" section
 │   ├── case-study-outline.js
 │   └── nexa-study.js
@@ -41,6 +42,14 @@ python -m http.server 8000
 │       └── case-studies/<project>/   # Drop high-res case-study exports here
 └── CASE_STUDY_MEDIA.md     # List of media each case study expects
 ```
+
+## Design system
+
+The look takes its cues from studionamma.com: a flat grey canvas, huge condensed uppercase headings, small letter-spaced mono labels and a blue cursor dot.
+
+- **Type:** Archivo at 62% width, weight 800 for display (`.h1`–`.h4`), Archivo for body text and IBM Plex Mono for labels (`.mono`). All from Google Fonts.
+- **Colour:** `#e4e4e4` background, `#111` ink, `#fafafa` surfaces, `#0000ff` accent. Dark mode swaps the tokens and is remembered per visitor.
+- **Motion hooks** (handled by `js/site.js`): `data-split` (letters rise in), `data-lines` (lines rise in), `data-mono` (mono label slides up), `data-fade`, `.visual__curtain` (image reveal), `.grow-in` (pop in), `data-roll` (hover text roll), `data-cursor="Label"` (cursor label), `data-preview="image"` (image follows the pointer). Everything stays readable with reduced motion or without JavaScript.
 
 ## Editing case studies
 

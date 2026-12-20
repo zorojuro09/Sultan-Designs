@@ -5,64 +5,86 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NEXA case study | Sultan Aleje</title>
   <meta name="description" content="A mobile workspace concept that brings company structure, team conversations and everyday collaboration into one organized experience.">
+  <meta name="theme-color" content="#e4e4e4">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png?v=2">
-  <link rel="stylesheet" href="../css/styles.css?v=3">
-  <link rel="stylesheet" href="../css/case-study.css?v=2">
-  <script defer src="../js/script.js"></script>
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("is-dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="../css/site.css?v=1">
+  <link rel="stylesheet" href="../css/case-study.css?v=3">
+  <script defer src="../js/vendor/gsap.min.js"></script>
+  <script defer src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../js/vendor/SplitText.min.js"></script>
+  <script defer src="../js/vendor/CustomEase.min.js"></script>
+  <script defer src="../js/vendor/lenis.min.js"></script>
+  <script defer src="../js/site.js?v=1"></script>
   <script src="../js/case-study-outline.js?v=1" defer></script>
-  <link rel="stylesheet" href="../css/nexa-study.css?v=1">
+  <link rel="stylesheet" href="../css/nexa-study.css?v=2">
   <script src="../js/nexa-study.js?v=1" defer></script>
 </head>
-<body class="page page-case-study" data-page="projects" style="--case-accent:#347ac3;--case-surface:#eef2f6">
+<body class="page-case" style="--case-accent:#347ac3;--case-surface:#eef2f6">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="mobile-nav-wrapper">
-    <div class="main-site-container">
-      <header class="site-header">
-        <a class="site-brand" href="../index.html" aria-label="Sultan Aleje home">
-          <img class="site-brand__avatar" src="../assets/images/avatar.png" alt="Portrait of Sultan Aleje" width="40" height="40">
-          <span class="site-brand__name">Sultan Aleje</span>
-        </a>
+  <header class="nav nav--top mono">
+    <a class="nav__brand" href="../index.html" data-roll aria-label="Sultan Aleje, home">Sultan Aleje</a>
+    <button class="nav__theme" type="button" data-theme-toggle data-roll aria-pressed="false">Dark mode</button>
+    <button class="nav__menu" type="button" data-menu-toggle data-roll aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <a class="nav__talk" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a>
+  </header>
 
-        <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="../index.html" data-page-link>Home</a>
-          <a class="site-nav__link" href="../about.html" data-page-link>About</a>
-          <a class="site-nav__link is-active" href="../projects.html" data-page-link>Projects</a>
-        </nav>
+  <div class="nav nav--bottom mono" aria-hidden="true">
+    <p class="nav__clock"><span>Lagos, Nigeria</span><span data-clock>--:--:--</span></p>
+  </div>
 
-        <button class="site-header__hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-sidebar">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+  <nav class="menu" id="site-menu" aria-label="Site menu">
+    <div class="menu__inner">
+      <ul class="menu__primary">
+        <li><a class="menu__link h1" href="../index.html"><span>Home</span></a></li><li><a class="menu__link h1" href="../projects.html" aria-current="page"><span>Work</span></a></li><li><a class="menu__link h1" href="../about.html"><span>About</span></a></li><li><a class="menu__link h1" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer"><span>Contact</span></a></li>
+      </ul>
+      <div class="menu__secondary">
+        <ul class="menu__socials h4">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer"><span>LinkedIn</span></a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer"><span>Behance</span></a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer"><span>X</span></a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer"><span>Instagram</span></a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer"><span>TikTok</span></a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer"><span>WhatsApp</span></a></li>
+        </ul>
+        <div class="menu__note mono">
+          <p>UI/UX designer in Lagos, designing web and mobile products.</p>
+          <p style="margin-top:1rem"><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Download resume</a></p>
+        </div>
+      </div>
+    </div>
+  </nav>
 
-        <div class="site-header__spacer" aria-hidden="true"></div>
-      </header>
+  <div class="transition" aria-hidden="true"><div class="transition__overlay"></div></div>
 
-      
-      <main id="main-content" class="page-main case-study-main">
-        <a class="case-breadcrumb" href="../projects.html" data-page-link><span aria-hidden="true">&larr;</span> All projects</a>
+  <div class="page">
+    
+      <main id="main-content" class="case-study-main">
+        <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
         <header class="case-hero">
           <div class="case-hero__intro">
-            <p class="case-eyebrow">Collaboration</p>
-            <h1>NEXA</h1>
-            <p class="case-tagline">A calmer place for teams to stay connected.</p>
-            <p class="case-summary">A mobile workspace concept that brings company structure, team conversations and everyday collaboration into one organized experience.</p>
+            <p class="case-eyebrow mono" data-mono>Collaboration &mdash; Mobile app concept · 6 weeks</p>
+            <h1 class="h1" data-split data-immediate>NEXA</h1>
+            <p class="case-tagline lead" data-lines>A calmer place for teams to stay connected.</p>
+            <p class="case-summary" data-lines>A mobile workspace concept that brings company structure, team conversations and everyday collaboration into one organized experience.</p>
           </div>
-          <figure class="case-hero__media">
+          <figure class="case-hero__media visual">
+            <span class="visual__curtain" aria-hidden="true"></span>
             <img src="../assets/images/project-nexa-preview.webp" alt="NEXA final interface preview" width="532" height="1100" fetchpriority="high" decoding="async">
           </figure>
         </header>
-        <dl class="case-facts">
+        <dl class="case-facts mono">
           <div><dt>My role</dt><dd>UI/UX Designer</dd></div>
           <div><dt>Scope</dt><dd>Mobile app concept · 6 weeks</dd></div>
           <div><dt>Tools</dt><dd>Figma · Whimsical</dd></div>
         </dl>
         <div class="case-body">
           <aside class="case-toc">
-            <p class="case-toc__label">In this case study</p>
+            <p class="case-toc__label mono">In this case study</p>
             <div class="case-toc__progress" data-reading-progress role="progressbar" aria-label="Case study reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-            <nav aria-label="Case study sections">
+            <nav class="mono" aria-label="Case study sections">
               <a href="#overview"><span aria-hidden="true">01</span> Overview</a>
               <a href="#challenge"><span aria-hidden="true">02</span> Challenge</a>
               <a href="#approach"><span aria-hidden="true">03</span> Approach</a>
@@ -74,21 +96,21 @@
           </aside>
           <div class="case-content">
             <section class="case-section" id="overview" aria-labelledby="overview-heading">
-              <p class="case-section__label">01 / Overview</p>
-              <h2 id="overview-heading">The project.</h2>
+              <p class="case-section__label mono" data-mono>01 / Overview</p>
+              <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
               <div class="case-prose"><p>NEXA is a team management app concept designed to make workplace communication easier to navigate. It brings departments, workspaces, direct messages and company settings together, with a clearer home screen and a visible Focus control.</p><p>The project covers research, personas, information architecture, task flows, wireframes and final interface designs. Its central question is how to help people stay connected without making every conversation compete for their attention.</p></div>
               <div class="case-audience"><h3>Who it’s for</h3><ul><li>Employees who move between team channels and direct conversations throughout the day.</li><li>Team leads who coordinate work, organize members and onboard new colleagues.</li><li>Students, interns and professionals working in small to mid-size teams.</li></ul></div>
             </section>
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
-              <p class="case-section__label">02 / The challenge</p>
-              <h2 id="challenge-heading">When every message needs attention.</h2>
+              <p class="case-section__label mono" data-mono>02 / The challenge</p>
+              <h2 class="h3" id="challenge-heading" data-lines>When every message needs attention.</h2>
               <div class="case-prose"><p>Crowded channels, fragmented conversations and frequent notifications make workplace messaging harder to follow. People need to find the right conversation quickly, while team leads need a clear way to organise members and workspaces.</p></div>
               <ul class="case-points"><li>Messages and threads become difficult to find in busy channels.</li><li>Deep menu structures make switching between conversations and teams harder.</li><li>Company, department and workspace relationships can feel unclear.</li><li>Notifications from multiple channels interrupt focused work.</li></ul>
               <ol class="case-goals"><li><span class="case-goals__number" aria-hidden="true">01</span><h3>Make structure visible</h3><p>Separate company-wide conversations, departments, workspaces and direct messages so people can understand where a discussion belongs.</p></li><li><span class="case-goals__number" aria-hidden="true">02</span><h3>Protect attention</h3><p>Explore a calmer interface and a Focus feature that helps users manage interruptions without losing access to their team.</p></li><li><span class="case-goals__number" aria-hidden="true">03</span><h3>Keep common actions close</h3><p>Give messaging, meeting scheduling and workspace switching clear routes from the main experience.</p></li></ol>
             </section>
             <section class="case-section" id="approach" aria-labelledby="approach-heading">
-              <p class="case-section__label">03 / The approach</p>
-              <h2 id="approach-heading">Organising the conversations.</h2>
+              <p class="case-section__label mono" data-mono>03 / The approach</p>
+              <h2 class="h3" id="approach-heading" data-lines>Organising the conversations.</h2>
               
       <div class="case-prose"><p>The process moves from understanding communication habits to organising the app and mapping the routes people take through it.</p></div>
       <section class="nexa-study-block" id="research" aria-labelledby="research-heading">
@@ -174,8 +196,8 @@
         </section>
             </section>
             <section class="case-section" id="design" aria-labelledby="design-heading">
-              <p class="case-section__label">04 / The design</p>
-              <h2 id="design-heading">A workspace with clearer routes.</h2>
+              <p class="case-section__label mono" data-mono>04 / The design</p>
+              <h2 class="h3" id="design-heading" data-lines>A workspace with clearer routes.</h2>
               <div class="case-decisions"><div class="case-decision"><h3>A home screen organized around people and teams</h3><p>Direct contacts sit above department and workspace groups. This hierarchy gives frequent personal conversations a short route while keeping broader company structure visible.</p></div><div class="case-decision"><h3>Focus stays within reach</h3><p>The Focus control appears in the main headers rather than being buried in preferences. Its placement treats attention as an everyday need and makes the proposed feature easy to discover while working.</p></div><div class="case-decision"><h3>A stable set of main destinations</h3><p>Home, DMs, Notifications and Settings remain in the bottom navigation. Keeping these destinations consistent gives users a dependable way back from a conversation or administrative task.</p></div><div class="case-decision"><h3>Separate personal preferences from company management</h3><p>The designs distinguish account settings from departments, roles and workspace permissions. This separation supports different responsibilities without asking every employee to navigate company administration.</p></div></div>
               
               <section class="nexa-screen-showcase" id="media-key-screens" data-media-slot="key-screens" aria-labelledby="nexa-key-screens-heading">
@@ -204,8 +226,8 @@
         </section>
             </section>
             <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
-              <p class="case-section__label">05 / Outcome &amp; reflection</p>
-              <h2 id="reflection-heading">A complete interface direction</h2>
+              <p class="case-section__label mono" data-mono>05 / Outcome &amp; reflection</p>
+              <h2 class="h3" id="reflection-heading" data-lines>A complete interface direction</h2>
               <div class="case-prose"><p>The design output includes onboarding, workspace setup, direct and channel messaging, meeting scheduling, notifications and settings. Together, these screens show how a more structured communication experience could work.</p><p>A useful next step would be testing whether new users can identify the right department or workspace and send a first message without guidance.</p><p>Focus behavior would also need validation: which interruptions should pause, which should remain visible, and how should users understand the difference?</p></div>
             </section>
             <section class="case-section nexa-full-showcase" id="all-screens" aria-labelledby="all-screens-heading">
@@ -426,46 +448,33 @@
     </section>
           </div>
         </div>
-        <a class="case-next" href="autopulse.html" data-page-link>
-          <div><span class="case-next__label">Next case study</span><strong>AutoPulse</strong></div><span aria-hidden="true">&rarr;</span>
+        <a class="case-next" href="autopulse.html" data-cursor="Next">
+          <span class="case-next__label mono">Next case study</span>
+          <strong class="h1" data-split>AutoPulse</strong>
         </a>
-        <footer class="case-footer">
-          <a href="../projects.html" data-page-link>Back to all projects</a>
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer">Start a conversation &nearr;</a>
-        </footer>
-      </main>
-    </div>
-
-    <aside class="sidebar-container" id="mobile-sidebar" aria-hidden="true">
-      <div class="sidebar-container__inner">
-        <p class="sidebar-container__eyebrow">Menu</p>
-        <div class="sidebar-container__intro">
-          <p class="sidebar-container__title">Sultan Aleje</p>
-          <p class="sidebar-container__subtitle">UI/UX designer building clear, modern product experiences.</p>
+        <div class="case-footer mono">
+          <a href="../projects.html" class="arrow-link"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" class="arrow-link"><span data-roll>Start a conversation</span> <span class="arrow" aria-hidden="true">&nearr;</span></a>
         </div>
-
-        <nav class="sidebar-nav" aria-label="Mobile navigation">
-          <a class="sidebar-nav__link" href="../index.html" data-page-link>
-            <span class="sidebar-nav__label">Home</span>
-            <span class="sidebar-nav__meta">Overview and contact</span>
-          </a>
-          <a class="sidebar-nav__link" href="../about.html" data-page-link>
-            <span class="sidebar-nav__label">About</span>
-            <span class="sidebar-nav__meta">Story, stack, and process</span>
-          </a>
-          <a class="sidebar-nav__link is-active" href="../projects.html" data-page-link>
-            <span class="sidebar-nav__label">Projects</span>
-            <span class="sidebar-nav__meta">Selected case studies</span>
-          </a>
-        </nav>
-
-        <div class="sidebar-container__footer">
-          <a class="sidebar-utility" href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">Download Resume</a>
+      </main>
+    <footer class="footer">
+      <div class="grid-12 footer__cols mono">
+        <ul class="footer__col footer__col--nav">
+          <li><a href="../index.html" data-roll>Home</a></li><li><a href="../projects.html" data-roll>Work</a></li><li><a href="../about.html" data-roll>About</a></li>
+          <li><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Resume</a></li>
+        </ul>
+        <ul class="footer__col footer__col--social">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer" data-roll>LinkedIn</a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer" data-roll>Behance</a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer" data-roll>X</a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer" data-roll>Instagram</a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer" data-roll>TikTok</a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer" data-roll>WhatsApp</a></li>
+        </ul>
+        <div class="footer__col footer__col--about">
+          <p>UI/UX designer based in Lagos, Nigeria. Designing web and mobile products people enjoy using.</p>
+          <p>Big project? Small fix? Or just want to chat?</p>
+          <p><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a><br><a href="mailto:omotolanialeje@gmail.com" data-roll>omotolanialeje@gmail.com</a></p>
         </div>
       </div>
-    </aside>
-
-    <button class="mobile-nav-overlay" type="button" aria-label="Close navigation menu" tabindex="-1"></button>
+      <div class="footer__logo" aria-hidden="true"><span class="footer__logo-text h1">Sultan</span></div>
+      <div class="footer__bottom mono muted"><p>&copy; 2026 Sultan Aleje</p></div>
+    </footer>
   </div>
 </body>
 </html>

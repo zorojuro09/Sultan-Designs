@@ -5,62 +5,84 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AutoPulse case study | Sultan Aleje</title>
   <meta name="description" content="A vehicle maintenance app concept that helps car owners understand their vehicle, track past servicing and find the next useful action.">
+  <meta name="theme-color" content="#e4e4e4">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png?v=2">
-  <link rel="stylesheet" href="../css/styles.css?v=3">
-  <link rel="stylesheet" href="../css/case-study.css?v=2">
-  <script defer src="../js/script.js"></script>
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("is-dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="../css/site.css?v=1">
+  <link rel="stylesheet" href="../css/case-study.css?v=3">
+  <script defer src="../js/vendor/gsap.min.js"></script>
+  <script defer src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../js/vendor/SplitText.min.js"></script>
+  <script defer src="../js/vendor/CustomEase.min.js"></script>
+  <script defer src="../js/vendor/lenis.min.js"></script>
+  <script defer src="../js/site.js?v=1"></script>
   <script src="../js/case-study-outline.js?v=1" defer></script>
 </head>
-<body class="page page-case-study" data-page="projects" style="--case-accent:#187bd2;--case-surface:#f2f4f3">
+<body class="page-case" style="--case-accent:#187bd2;--case-surface:#f2f4f3">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="mobile-nav-wrapper">
-    <div class="main-site-container">
-      <header class="site-header">
-        <a class="site-brand" href="../index.html" aria-label="Sultan Aleje home">
-          <img class="site-brand__avatar" src="../assets/images/avatar.png" alt="Portrait of Sultan Aleje" width="40" height="40">
-          <span class="site-brand__name">Sultan Aleje</span>
-        </a>
+  <header class="nav nav--top mono">
+    <a class="nav__brand" href="../index.html" data-roll aria-label="Sultan Aleje, home">Sultan Aleje</a>
+    <button class="nav__theme" type="button" data-theme-toggle data-roll aria-pressed="false">Dark mode</button>
+    <button class="nav__menu" type="button" data-menu-toggle data-roll aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <a class="nav__talk" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a>
+  </header>
 
-        <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="../index.html" data-page-link>Home</a>
-          <a class="site-nav__link" href="../about.html" data-page-link>About</a>
-          <a class="site-nav__link is-active" href="../projects.html" data-page-link>Projects</a>
-        </nav>
+  <div class="nav nav--bottom mono" aria-hidden="true">
+    <p class="nav__clock"><span>Lagos, Nigeria</span><span data-clock>--:--:--</span></p>
+  </div>
 
-        <button class="site-header__hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-sidebar">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+  <nav class="menu" id="site-menu" aria-label="Site menu">
+    <div class="menu__inner">
+      <ul class="menu__primary">
+        <li><a class="menu__link h1" href="../index.html"><span>Home</span></a></li><li><a class="menu__link h1" href="../projects.html" aria-current="page"><span>Work</span></a></li><li><a class="menu__link h1" href="../about.html"><span>About</span></a></li><li><a class="menu__link h1" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer"><span>Contact</span></a></li>
+      </ul>
+      <div class="menu__secondary">
+        <ul class="menu__socials h4">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer"><span>LinkedIn</span></a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer"><span>Behance</span></a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer"><span>X</span></a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer"><span>Instagram</span></a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer"><span>TikTok</span></a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer"><span>WhatsApp</span></a></li>
+        </ul>
+        <div class="menu__note mono">
+          <p>UI/UX designer in Lagos, designing web and mobile products.</p>
+          <p style="margin-top:1rem"><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Download resume</a></p>
+        </div>
+      </div>
+    </div>
+  </nav>
 
-        <div class="site-header__spacer" aria-hidden="true"></div>
-      </header>
+  <div class="transition" aria-hidden="true"><div class="transition__overlay"></div></div>
 
-      
-      <main id="main-content" class="page-main case-study-main">
-        <a class="case-breadcrumb" href="../projects.html" data-page-link><span aria-hidden="true">&larr;</span> All projects</a>
+  <div class="page">
+    
+      <main id="main-content" class="case-study-main">
+        <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
         <header class="case-hero">
           <div class="case-hero__intro">
-            <p class="case-eyebrow">Mobility</p>
-            <h1>AutoPulse</h1>
-            <p class="case-tagline">Keeping everyday car care in view.</p>
-            <p class="case-summary">A vehicle maintenance app concept that helps car owners understand their vehicle, track past servicing and find the next useful action.</p>
+            <p class="case-eyebrow mono" data-mono>Mobility &mdash; Mobile app concept · 3 weeks</p>
+            <h1 class="h1" data-split data-immediate>AutoPulse</h1>
+            <p class="case-tagline lead" data-lines>Keeping everyday car care in view.</p>
+            <p class="case-summary" data-lines>A vehicle maintenance app concept that helps car owners understand their vehicle, track past servicing and find the next useful action.</p>
           </div>
-          <figure class="case-hero__media">
+          <figure class="case-hero__media visual">
+            <span class="visual__curtain" aria-hidden="true"></span>
             <img src="../assets/images/project-autopulse-preview.webp" alt="AutoPulse final interface preview" width="532" height="1100" fetchpriority="high" decoding="async">
           </figure>
         </header>
-        <dl class="case-facts">
+        <dl class="case-facts mono">
           <div><dt>My role</dt><dd>UI/UX Designer</dd></div>
           <div><dt>Scope</dt><dd>Mobile app concept · 3 weeks</dd></div>
           <div><dt>Tools</dt><dd>Figma</dd></div>
         </dl>
         <div class="case-body">
           <aside class="case-toc">
-            <p class="case-toc__label">In this case study</p>
+            <p class="case-toc__label mono">In this case study</p>
             <div class="case-toc__progress" data-reading-progress role="progressbar" aria-label="Case study reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-            <nav aria-label="Case study sections">
+            <nav class="mono" aria-label="Case study sections">
               <a href="#overview"><span aria-hidden="true">01</span> Overview</a>
               <a href="#challenge"><span aria-hidden="true">02</span> Challenge</a>
               <a href="#approach"><span aria-hidden="true">03</span> Approach</a>
@@ -72,79 +94,66 @@
           </aside>
           <div class="case-content">
             <section class="case-section" id="overview" aria-labelledby="overview-heading">
-              <p class="case-section__label">01 / Overview</p>
-              <h2 id="overview-heading">The project.</h2>
+              <p class="case-section__label mono" data-mono>01 / Overview</p>
+              <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
               <div class="case-prose"><p>AutoPulse brings vehicle health, maintenance history, service booking and fuel-station discovery into one mobile experience. The project aims to make car care easier to follow for people who depend on their vehicles every day.</p><p>The work moves from research and a user persona into navigation flows and final screens. A personal garage acts as the starting point, with routes into a selected car&#x27;s details, available mechanics and nearby stations.</p></div>
               <div class="case-audience"><h3>Who it’s for</h3><ul><li>Everyday car owners who want to keep their vehicles in good condition.</li><li>Ride-hailing drivers who rely on their cars for work.</li><li>Professionals who use their vehicles daily.</li></ul></div>
             </section>
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
-              <p class="case-section__label">02 / The challenge</p>
-              <h2 id="challenge-heading">Car care is easy to lose track of</h2>
+              <p class="case-section__label mono" data-mono>02 / The challenge</p>
+              <h2 class="h3" id="challenge-heading" data-lines>Car care is easy to lose track of</h2>
               <div class="case-prose"><p>Car owners can struggle to remember service schedules, keep a maintenance history and understand repair costs. When these details are scattered or forgotten, it becomes harder to plan car care and respond to a repair need.</p></div>
               <ul class="case-points"><li>Owners need a clearer picture of their vehicle&#x27;s condition.</li><li>Maintenance records can be lost or left untracked.</li><li>Service schedules are easy to forget.</li><li>Finding help should connect naturally to the car that needs attention.</li></ul>
               <ol class="case-goals"><li><span class="case-goals__number" aria-hidden="true">01</span><h3>Make maintenance understandable</h3><p>Present vehicle information in a clear, manageable view, with enough detail to help owners decide what to check next.</p></li><li><span class="case-goals__number" aria-hidden="true">02</span><h3>Keep a useful service history</h3><p>Bring previous maintenance into the car&#x27;s detail screen so users can review what has already been done.</p></li><li><span class="case-goals__number" aria-hidden="true">03</span><h3>Support the next action</h3><p>Connect the overview to service booking and station search. Reminders are also part of the stated goal for reducing missed servicing.</p></li></ol>
             </section>
             <section class="case-section" id="approach" aria-labelledby="approach-heading">
-              <p class="case-section__label">03 / The approach</p>
-              <h2 id="approach-heading">Map the next useful action.</h2>
+              <p class="case-section__label mono" data-mono>03 / The approach</p>
+              <h2 class="h3" id="approach-heading" data-lines>Map the next useful action.</h2>
               <ol class="case-process"><li><span class="case-process__number" aria-hidden="true">01</span><div><h3>Explore existing experiences</h3><p>The research included competitive analysis, reviews of existing maintenance apps and informal interviews with car owners. The work highlighted poor understanding of vehicle condition and lost maintenance records as recurring pain points.</p></div></li><li><span class="case-process__number" aria-hidden="true">02</span><div><h3>Define a practical user need</h3><p>The persona describes an owner who wants to keep his car in good condition but forgets service schedules and does not track past maintenance. This frames the product around clarity and continuity, rather than adding more technical information to remember.</p></div></li><li><span class="case-process__number" aria-hidden="true">03</span><div><h3>Map ownership and everyday tasks</h3><p>New users move from signing up to adding their cars; returning users sign in and reach the home screen. The flow identifies Home, Car Details and Locate Stations as the main destinations. Separate task flows outline booking a service and finding directions to a fuel station.</p></div></li><li><span class="case-process__number" aria-hidden="true">04</span><div><h3>Develop the interface</h3><p>The final designs show account access, adding a first car, a garage with multiple vehicles, vehicle details, mechanic selection and a map-based station search. These screens demonstrate how the concept connects an overview with more specific tasks.</p></div></li></ol>
               <figure class="case-media" id="media-research-summary" data-media-slot="research-summary"><div class="case-media__placeholder"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="case-eyebrow">Image placeholder</span><strong>Research and user needs</strong></div><figcaption>Research themes and the needs of an everyday car owner.</figcaption></figure><figure class="case-media" id="media-task-flows" data-media-slot="task-flows"><div class="case-media__placeholder"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="case-eyebrow">Image placeholder</span><strong>Two everyday task flows</strong></div><figcaption>The service-booking and fuel-station tasks, step by step.</figcaption></figure>
             </section>
             <section class="case-section" id="design" aria-labelledby="design-heading">
-              <p class="case-section__label">04 / The design</p>
-              <h2 id="design-heading">Make car care easier to follow.</h2>
+              <p class="case-section__label mono" data-mono>04 / The design</p>
+              <h2 class="h3" id="design-heading" data-lines>Make car care easier to follow.</h2>
               <div class="case-decisions"><div class="case-decision"><h3>Start with the user&#x27;s own garage</h3><p>The home screen emphasizes the selected vehicle, with controls for moving between cars. This makes the relationship between a car and its information visible, particularly for someone managing more than one vehicle.</p></div><div class="case-decision"><h3>Pair a summary with the underlying details</h3><p>A vehicle-health card offers a quick overview; the detail screen separates battery, tyres, oil and brakes and lists past maintenance. The layout gives users a quick first read with a route to the details behind it.</p></div><div class="case-decision"><h3>Place history beside current condition</h3><p>Maintenance records appear below the vehicle&#x27;s component information. Keeping past work near the current status helps the screen tell a more useful story than an isolated status indicator.</p></div><div class="case-decision"><h3>Give service and station search distinct routes</h3><p>The service flow leads from car details to mechanic selection and booking. The station flow leads from search to a map location and directions. Each route has its own clear sequence, making the next action easier to understand.</p></div></div>
               
               <figure class="case-media" id="media-garage-details" data-media-slot="garage-details"><div class="case-media__placeholder"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="case-eyebrow">Image placeholder</span><strong>From garage to vehicle details</strong></div><figcaption>The garage overview, component information and maintenance history.</figcaption></figure><figure class="case-media" id="media-service-stations" data-media-slot="service-stations"><div class="case-media__placeholder"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="case-eyebrow">Image placeholder</span><strong>Finding help and a nearby station</strong></div><figcaption>Mechanic selection and the map-based station search.</figcaption></figure>
             </section>
             <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
-              <p class="case-section__label">05 / Outcome &amp; reflection</p>
-              <h2 id="reflection-heading">A connected car-care concept</h2>
+              <p class="case-section__label mono" data-mono>05 / Outcome &amp; reflection</p>
+              <h2 class="h3" id="reflection-heading" data-lines>A connected car-care concept</h2>
               <div class="case-prose"><p>The result is a set of mobile interface designs covering the garage, vehicle details, maintenance history, service booking and fuel-station discovery. The experience connects understanding a car&#x27;s status with taking action.</p><p>The next validation step would be checking whether owners understand the status summary and can locate the relevant service record or booking route without help.</p><p>A further iteration could clarify how maintenance dates are entered, how reminders behave and where vehicle-health information comes from. Those details would be essential to making the concept trustworthy.</p></div>
             </section>
             
           </div>
         </div>
-        <a class="case-next" href="wvlk.html" data-page-link>
-          <div><span class="case-next__label">Next case study</span><strong>WVLK</strong></div><span aria-hidden="true">&rarr;</span>
+        <a class="case-next" href="wvlk.html" data-cursor="Next">
+          <span class="case-next__label mono">Next case study</span>
+          <strong class="h1" data-split>WVLK</strong>
         </a>
-        <footer class="case-footer">
-          <a href="../projects.html" data-page-link>Back to all projects</a>
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer">Start a conversation &nearr;</a>
-        </footer>
-      </main>
-    </div>
-
-    <aside class="sidebar-container" id="mobile-sidebar" aria-hidden="true">
-      <div class="sidebar-container__inner">
-        <p class="sidebar-container__eyebrow">Menu</p>
-        <div class="sidebar-container__intro">
-          <p class="sidebar-container__title">Sultan Aleje</p>
-          <p class="sidebar-container__subtitle">UI/UX designer building clear, modern product experiences.</p>
+        <div class="case-footer mono">
+          <a href="../projects.html" class="arrow-link"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" class="arrow-link"><span data-roll>Start a conversation</span> <span class="arrow" aria-hidden="true">&nearr;</span></a>
         </div>
-
-        <nav class="sidebar-nav" aria-label="Mobile navigation">
-          <a class="sidebar-nav__link" href="../index.html" data-page-link>
-            <span class="sidebar-nav__label">Home</span>
-            <span class="sidebar-nav__meta">Overview and contact</span>
-          </a>
-          <a class="sidebar-nav__link" href="../about.html" data-page-link>
-            <span class="sidebar-nav__label">About</span>
-            <span class="sidebar-nav__meta">Story, stack, and process</span>
-          </a>
-          <a class="sidebar-nav__link is-active" href="../projects.html" data-page-link>
-            <span class="sidebar-nav__label">Projects</span>
-            <span class="sidebar-nav__meta">Selected case studies</span>
-          </a>
-        </nav>
-
-        <div class="sidebar-container__footer">
-          <a class="sidebar-utility" href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">Download Resume</a>
+      </main>
+    <footer class="footer">
+      <div class="grid-12 footer__cols mono">
+        <ul class="footer__col footer__col--nav">
+          <li><a href="../index.html" data-roll>Home</a></li><li><a href="../projects.html" data-roll>Work</a></li><li><a href="../about.html" data-roll>About</a></li>
+          <li><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Resume</a></li>
+        </ul>
+        <ul class="footer__col footer__col--social">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer" data-roll>LinkedIn</a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer" data-roll>Behance</a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer" data-roll>X</a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer" data-roll>Instagram</a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer" data-roll>TikTok</a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer" data-roll>WhatsApp</a></li>
+        </ul>
+        <div class="footer__col footer__col--about">
+          <p>UI/UX designer based in Lagos, Nigeria. Designing web and mobile products people enjoy using.</p>
+          <p>Big project? Small fix? Or just want to chat?</p>
+          <p><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a><br><a href="mailto:omotolanialeje@gmail.com" data-roll>omotolanialeje@gmail.com</a></p>
         </div>
       </div>
-    </aside>
-
-    <button class="mobile-nav-overlay" type="button" aria-label="Close navigation menu" tabindex="-1"></button>
+      <div class="footer__logo" aria-hidden="true"><span class="footer__logo-text h1">Sultan</span></div>
+      <div class="footer__bottom mono muted"><p>&copy; 2026 Sultan Aleje</p></div>
+    </footer>
   </div>
 </body>
 </html>
