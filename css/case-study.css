@@ -138,7 +138,7 @@
 .case-goals li { padding-top: 1rem; border-top: 1px solid var(--rule); }
 .case-goals__number,
 .case-process__number { font-family: var(--font-mono); font-size: var(--fs-mono); letter-spacing: 0.12em; color: var(--blue); }
-html.is-dark .case-goals__number, html.is-dark .case-process__number { color: var(--ink); }
+.case-goals__number, .case-process__number { color: var(--ink); }
 .case-goals h3,
 .case-process h3,
 .case-decision h3 {
