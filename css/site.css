@@ -393,11 +393,6 @@ html:not(.js) .visual__curtain { display: none; }
 }
 .hero__title { max-width: 14ch; }
 .hero__kicker { margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
-.hero__scroll {
-  position: absolute;
-  left: var(--pad);
-  bottom: 1.1rem;
-}
 .hero__visual {
   position: fixed;
   left: var(--pad);
