@@ -455,7 +455,7 @@
       const ratio = (box.clientWidth * 0.94) / text.scrollWidth;
       const size = 100 * ratio;
       box.style.setProperty("--logo-fs", `${size}px`);
-      box.style.setProperty("--logo-h", `${size * 1.95}px`);
+      box.style.setProperty("--logo-h", `${size * 0.98}px`);
       text.style.fontSize = "";
       if (window.ScrollTrigger) ScrollTrigger.refresh();
     };

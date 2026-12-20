@@ -13,7 +13,7 @@
   --blue: #0000ff;
   --yellow: #f9fe02;
   --on-blue: #e4e4e4;
-  --font-script: "Priestacy", cursive;
+  --font-script: "Alex Brush", cursive;
 
   --font-display: "Archivo", "Arial Narrow", Impact, sans-serif;
   --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -35,10 +35,10 @@
   color-scheme: dark;
 }
 
-/* Priestacy (Sronstudio, licensed) for the "Sultan" wordmark */
+/* Alex Brush (TypeSETit, SIL Open Font License) for the "Sultan" wordmark */
 @font-face {
-  font-family: "Priestacy";
-  src: url("../assets/fonts/Priestacy.woff2") format("woff2"), url("../assets/fonts/Priestacy.otf") format("opentype");
+  font-family: "Alex Brush";
+  src: url("../assets/fonts/AlexBrush-Regular.woff2") format("woff2"), url("../assets/fonts/AlexBrush-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
@@ -588,8 +588,8 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   display: block;
   white-space: nowrap;
   font-size: var(--logo-fs, 30vw);
-  line-height: 1.45;
-  padding-top: 0.12em;
+  line-height: 1;
+  padding-top: 0.04em;
   transform-origin: 50% 0;
 }
 .footer__bottom { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0 4.5rem; }
