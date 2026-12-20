@@ -33,18 +33,15 @@
   display: grid;
   gap: 0.9rem;
   padding-top: 1rem;
-  border-top: 1px solid var(--rule);
 }
 
 /* Experience */
-.exp-list { border-top: 1px solid var(--rule); }
 .exp {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--pad);
   row-gap: 1rem;
   padding: clamp(1.6rem, 3vw, 2.4rem) 0;
-  border-bottom: 1px solid var(--rule);
 }
 .exp__date { grid-column: 1 / span 3; padding-top: 0.5rem; font-variant-numeric: tabular-nums; }
 .exp__head { grid-column: 4 / span 4; display: grid; gap: 0.7rem; align-content: start; }
@@ -98,20 +95,14 @@
   .beyond__photos { min-height: 22rem; }
 }
 
-/* How I design: four steps in ruled rows */
-.steps { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); }
-.step { align-items: start; row-gap: 1rem; padding-block: clamp(1.6rem, 3vw, 2.6rem); border-top: 1px solid var(--rule); }
-.step__num { grid-column: 1 / span 2; line-height: 0.85; }
-.step__title { grid-column: 3 / span 5; line-height: 0.95; }
-.step__body { grid-column: 9 / -1; display: grid; gap: 0.6rem; }
-.step__copy { color: var(--muted); font-size: 1rem; line-height: 1.45; max-width: 38ch; }
-@media (max-width: 991px) {
-  .step__num { grid-column: 1 / span 2; }
-  .step__title { grid-column: 3 / -1; }
-  .step__body { grid-column: 3 / -1; }
-}
+/* How I design: four steps as rows */
+.steps { list-style: none; margin: 0; padding: 0; }
+.step { align-items: baseline; row-gap: 0.75rem; padding-block: clamp(1.25rem, 2.4vw, 2rem); }
+.step__title { grid-column: 1 / span 7; font-size: clamp(2rem, 3.6vw, 3.4rem); line-height: 0.95; }
+.step__copy { grid-column: 9 / -1; color: var(--muted); font-size: 1rem; line-height: 1.5; max-width: 36ch; }
 @media (max-width: 767px) {
-  .step { row-gap: 0.8rem; }
-  .step__num, .step__title, .step__body { grid-column: 1 / -1; }
-  .step__num { font-size: 2.6rem; color: var(--muted); }
+  .step { row-gap: 0.6rem; padding-block: 1.25rem; }
+  .step__title, .step__copy { grid-column: 1 / -1; }
+  .step__title { font-size: clamp(1.8rem, 8vw, 2.2rem); }
+  .step__copy { max-width: none; }
 }
