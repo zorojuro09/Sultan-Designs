@@ -217,7 +217,7 @@ a:focus-visible > .roll .roll__b, button:focus-visible > .roll .roll__b,
   text-transform: none;
   letter-spacing: 0;
 }
-.nav__brand.script { font-size: 2.4rem; line-height: 1; margin-block: -0.5rem -0.7rem; }
+.nav__brand.script { font-size: 1.7rem; line-height: 1; margin-block: -0.35rem -0.45rem; }
 .nav__menu  { grid-column: 8 / span 2; justify-self: start; }
 .nav__talk  { grid-column: 11 / span 2; justify-self: end; }
 
