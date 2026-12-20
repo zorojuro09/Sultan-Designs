@@ -60,8 +60,6 @@
 .stack__item img { width: auto; height: clamp(2rem, 3vw, 2.8rem); object-fit: contain; }
 
 /* Focus */
-.focus-notes { margin-top: clamp(3rem, 6vw, 5rem); text-align: left; row-gap: 1.5rem; }
-.focus-notes li { grid-column: span 3; display: grid; gap: 0.6rem; align-content: start; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 1rem; line-height: 1.45; }
 
 /* Traits */
 .traits { row-gap: 3rem; }
@@ -88,7 +86,6 @@
   .exp__date { grid-column: 1 / -1; padding-top: 0; }
   .exp__head { grid-column: 1 / span 5; }
   .exp__body { grid-column: 6 / -1; }
-  .focus-notes li { grid-column: span 6; }
   .beyond__photos, .beyond__story { grid-column: 1 / -1; }
 }
 
@@ -97,6 +94,6 @@
   .about-intro__copy { grid-column: 1 / -1; }
   .facts__item { grid-column: 1 / -1; }
   .exp__head, .exp__body { grid-column: 1 / -1; }
-  .focus-notes li, .trait { grid-column: 1 / -1; }
+  .trait { grid-column: 1 / -1; }
   .beyond__photos { min-height: 22rem; }
 }
