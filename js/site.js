@@ -547,6 +547,25 @@
   /* -------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------- */
+  /* -------------------------------------------------------------------
+     Playground videos: play only while on screen, never with reduced motion
+     ------------------------------------------------------------------- */
+  function initVideos() {
+    const videos = document.querySelectorAll("video[data-autoplay]");
+    if (!videos.length || reduceMotion || !("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (isIntersecting) {
+          const p = target.play();
+          if (p && p.catch) p.catch(() => {});
+        } else {
+          target.pause();
+        }
+      });
+    }, { rootMargin: "200px 0px" });
+    videos.forEach((v) => io.observe(v));
+  }
+
   const start = () => {
     initRolls();
     initLenis();
@@ -556,6 +575,7 @@
     initPageTransition();
     initFilters();
     initStrips();
+    initVideos();
     initHeroVisual();
     initSplitHeadings();
     initLines();
