@@ -47,7 +47,7 @@ python -m http.server 8000
 
 The look takes its cues from studionamma.com: a flat grey canvas, huge condensed uppercase headings, small letter-spaced mono labels and a blue cursor dot.
 
-- **Type:** Archivo at 62% width, weight 800 for display (`.h1`–`.h4`), Archivo for body text and IBM Plex Mono for labels (`.mono`), from Google Fonts. The "Sultan" wordmark (nav and footer, `.script`) uses Priestacy, a licensed font: put `Priestacy.woff2` (or `.otf` / `.ttf`) in `assets/fonts/` and it is picked up. Until then the free Mrs Saint Delafield stands in.
+- **Type:** Archivo at 62% width, weight 800 for display (`.h1`–`.h4`), Archivo for body text and IBM Plex Mono for labels (`.mono`), from Google Fonts. The "Sultan" wordmark (nav and footer, `.script`) uses Priestacy (Sronstudio, licensed), served from `assets/fonts/`.
 - **Colour:** dark only. `#111` background, `#e4e4e4` ink, `#1c1c1c` surfaces, `#0000ff` cursor accent.
 - **Motion hooks** (handled by `js/site.js`): `data-split` (letters rise in), `data-lines` (lines rise in), `data-mono` (mono label slides up), `data-fade`, `.visual__curtain` (image reveal), `.grow-in` (pop in), `data-roll` (hover text roll), `data-cursor="Label"` (cursor label), `data-preview="image"` (image follows the pointer). Everything stays readable with reduced motion or without JavaScript.
 
