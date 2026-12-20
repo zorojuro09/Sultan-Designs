@@ -13,7 +13,7 @@
   --blue: #0000ff;
   --yellow: #f9fe02;
   --on-blue: #e4e4e4;
-  --font-script: "Priestacy", "Mrs Saint Delafield", cursive;
+  --font-script: "Alex Brush", cursive;
 
   --font-display: "Archivo", "Arial Narrow", Impact, sans-serif;
   --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -35,11 +35,10 @@
   color-scheme: dark;
 }
 
-/* Priestacy is a licensed font: drop the files in assets/fonts/ and they are picked up.
-   Until then the free "Mrs Saint Delafield" (Google Fonts) stands in. */
+/* Alex Brush (TypeSETit, SIL Open Font License) for the "Sultan" wordmark */
 @font-face {
-  font-family: "Priestacy";
-  src: url("../assets/fonts/Priestacy.woff2") format("woff2"), url("../assets/fonts/Priestacy.otf") format("opentype"), url("../assets/fonts/Priestacy.ttf") format("truetype");
+  font-family: "Alex Brush";
+  src: url("../assets/fonts/AlexBrush-Regular.woff2") format("woff2"), url("../assets/fonts/AlexBrush-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
@@ -218,7 +217,7 @@ a:focus-visible > .roll .roll__b, button:focus-visible > .roll .roll__b,
   text-transform: none;
   letter-spacing: 0;
 }
-.nav__brand.script { font-size: 2.8rem; line-height: 0.8; margin-block: -0.8rem; }
+.nav__brand.script { font-size: 2.4rem; line-height: 1; margin-block: -0.5rem -0.7rem; }
 .nav__menu  { grid-column: 8 / span 2; justify-self: start; }
 .nav__talk  { grid-column: 11 / span 2; justify-self: end; }
 
@@ -590,7 +589,7 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   white-space: nowrap;
   font-size: var(--logo-fs, 30vw);
   line-height: 1;
-  padding-top: 0.08em;
+  padding-top: 0.04em;
   transform-origin: 50% 0;
 }
 .footer__bottom { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0 4.5rem; }
