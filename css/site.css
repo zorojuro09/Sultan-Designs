@@ -645,7 +645,16 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   .nav__brand { grid-column: 1 / span 2; }
   .nav__menu { grid-column: 3 / span 1; }
   .nav__talk { grid-column: 4 / span 1; }
-  
+  .work-grid { grid-template-columns: 1fr; }
+  .work-card__media { aspect-ratio: 4 / 4.4; }
+  .services__tag { display: none; }
+  .cta__copy { grid-column: 1 / -1; }
+  .cta__thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer__col--nav, .footer__col--social { grid-column: span 2; }
+  .menu__secondary { grid-template-columns: 1fr; }
+  .names-row { justify-content: center; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
   html.js .nav--top { transform: none; }
