@@ -14,14 +14,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
   <link rel="stylesheet" href="css/site.css?v=1">
   <link rel="stylesheet" href="css/about.css?v=10">
-  <link rel="stylesheet" href="css/process.css?v=1">
   <script defer src="js/vendor/gsap.min.js"></script>
   <script defer src="js/vendor/ScrollTrigger.min.js"></script>
   <script defer src="js/vendor/SplitText.min.js"></script>
   <script defer src="js/vendor/CustomEase.min.js"></script>
   <script defer src="js/vendor/lenis.min.js"></script>
   <script defer src="js/site.js?v=1"></script>
-  <script defer src="js/design-process.js?v=3"></script>
 </head>
 <body class="page-about">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -160,115 +158,29 @@
     <section class="section section--tight" id="process" aria-labelledby="design-process-heading">
       <div class="section-head">
         <h2 class="h2" id="design-process-heading" data-split>How I design</h2>
-        <p class="mono muted" data-mono>Good design starts with a question</p>
       </div>
-      <div class="process-studio" data-process-studio>
-        <ol class="process-menu" aria-label="Explore my design process">
-          <li>
-            <button class="process-choice is-active" type="button" data-process-step="0" aria-pressed="true" aria-controls="process-preview">
-              <span class="process-choice__number">01</span>
-              <span class="process-choice__text"><span class="process-choice__title">Understand the problem</span><span class="process-choice__copy">I listen to users, map their journeys, and find the friction worth solving.</span><span class="process-choice__meta">Research &amp; discovery</span></span>
-              <span class="process-choice__arrow" aria-hidden="true">&nearr;</span>
-            </button>
-          </li>
-          <li>
-            <button class="process-choice" type="button" data-process-step="1" aria-pressed="false" aria-controls="process-preview">
-              <span class="process-choice__number">02</span>
-              <span class="process-choice__text"><span class="process-choice__title">Make the idea tangible</span><span class="process-choice__copy">I explore flows and wireframes, then shape a clear interface and a working prototype.</span><span class="process-choice__meta">Design &amp; prototyping</span></span>
-              <span class="process-choice__arrow" aria-hidden="true">&nearr;</span>
-            </button>
-          </li>
-          <li>
-            <button class="process-choice" type="button" data-process-step="2" aria-pressed="false" aria-controls="process-preview">
-              <span class="process-choice__number">03</span>
-              <span class="process-choice__text"><span class="process-choice__title">Test, learn, refine</span><span class="process-choice__copy">I watch how people use the prototype and use their feedback to improve the details.</span><span class="process-choice__meta">Usability testing</span></span>
-              <span class="process-choice__arrow" aria-hidden="true">&nearr;</span>
-            </button>
-          </li>
-          <li>
-            <button class="process-choice" type="button" data-process-step="3" aria-pressed="false" aria-controls="process-preview">
-              <span class="process-choice__number">04</span>
-              <span class="process-choice__text"><span class="process-choice__title">Build it together</span><span class="process-choice__copy">I share components, states, and specs with developers, then keep improving after launch.</span><span class="process-choice__meta">Handoff &amp; iteration</span></span>
-              <span class="process-choice__arrow" aria-hidden="true">&nearr;</span>
-            </button>
-          </li>
-        </ol>
-
-        <figure class="process-preview" id="process-preview">
-          <div class="process-preview__toolbar">
-            <span class="process-preview__eyebrow">A closer look at the process</span>
-            <button class="process-playback" type="button" data-process-playback hidden aria-label="Pause design process animation"><span class="process-playback__icon" aria-hidden="true"></span><span data-playback-label>Pause</span></button>
-          </div>
-
-          <div class="process-artboard" aria-hidden="true">
-            <div class="process-scene process-scene--research" data-process-scene="0">
-              <svg class="process-graphic" viewBox="0 0 600 360" fill="none">
-                <text class="graphic-label" x="64" y="51">Listen</text><text class="graphic-label" x="279" y="51">Connect</text><text class="graphic-label" x="463" y="51">Define</text>
-                <g class="research-input research-input--one"><rect class="graphic-surface" x="64" y="85" width="133" height="44" rx="4"/><path class="graphic-mark" d="M80 102h48m-48 10h81"/><circle class="graphic-accent-fill" cx="180" cy="107" r="3"/></g>
-                <g class="research-input research-input--two"><rect class="graphic-surface" x="64" y="159" width="133" height="44" rx="4"/><path class="graphic-mark" d="M80 176h72m-72 10h47"/><circle class="graphic-accent-fill" cx="180" cy="181" r="3"/></g>
-                <g class="research-input research-input--three"><rect class="graphic-surface" x="64" y="233" width="133" height="44" rx="4"/><path class="graphic-mark" d="M80 250h54m-54 10h80"/><circle class="graphic-accent-fill" cx="180" cy="255" r="3"/></g>
-                <path class="graphic-line" d="M197 107h36q24 0 24 24v26q0 24 24 24m-84 0h84m-84 74h36q24 0 24-24v-26q0-24 24-24"/>
-                <path class="graphic-trace research-trace" pathLength="1" d="M197 107h36q24 0 24 24v26q0 24 24 24m-84 0h84m-84 74h36q24 0 24-24v-26q0-24 24-24"/>
-                <g class="research-focus"><rect class="graphic-accent-stroke" x="281" y="141" width="80" height="80" rx="4"/><path class="graphic-accent-stroke" d="M301 165v-6h6m28 0h6v6m0 32v6h-6m-28 0h-6v-6"/><circle class="graphic-accent-fill research-core" cx="321" cy="181" r="10"/></g>
-                <path class="graphic-line" d="M361 181h62"/><path class="graphic-trace research-output-line" pathLength="1" d="M361 181h62"/>
-                <g class="research-output"><rect class="graphic-ink-fill" x="423" y="151" width="113" height="60" rx="4"/><text class="graphic-light-text" x="479.5" y="186" text-anchor="middle">A clear problem</text></g>
-                <text class="graphic-footnote" x="64" y="312">User needs. Context. The right question.</text>
-              </svg>
-            </div>
-
-            <div class="process-scene process-scene--design" data-process-scene="1" hidden>
-              <svg class="process-graphic" viewBox="0 0 600 360" fill="none">
-                <text class="graphic-label" x="64" y="51">Explore</text><text class="graphic-label" x="240" y="51">Give it structure</text><text class="graphic-label" x="465" y="51">Refine</text>
-                <path class="graphic-guide" d="M175 67v225m250-225v225M156 89h288m-288 188h288"/>
-                <rect class="graphic-surface" x="175" y="69" width="250" height="222" rx="4"/>
-                <path class="graphic-line" d="M175 101h250"/><circle class="graphic-ink-fill" cx="190" cy="85" r="2"/><circle class="graphic-muted-fill" cx="200" cy="85" r="2"/><path class="graphic-mark" d="M367 85h42"/>
-                <g class="design-layout"><path class="graphic-ink-stroke" d="M194 119h75m-75 9h46"/><rect class="graphic-muted-fill" x="194" y="145" width="104" height="88" rx="2"/><path class="graphic-line" d="m194 145 104 88m-104 0 104-88"/></g>
-                <g class="design-details"><path class="graphic-mark" d="M315 147h89m-89 11h89m-89 11h62"/><rect class="graphic-accent-fill" x="315" y="190" width="89" height="32" rx="3"/><path stroke="white" stroke-width="1.5" d="M373 206h15m-5-5 5 5-5 5"/></g>
-                <g class="design-footer"><path class="graphic-line" d="M194 251h210"/><rect class="graphic-muted-fill" x="194" y="264" width="61" height="10" rx="2"/><rect class="graphic-muted-fill" x="268" y="264" width="61" height="10" rx="2"/><rect class="graphic-muted-fill" x="343" y="264" width="61" height="10" rx="2"/></g>
-                <g class="design-selection"><rect class="graphic-accent-stroke" x="310" y="185" width="99" height="42"/><rect class="graphic-handle" x="307" y="182" width="6" height="6"/><rect class="graphic-handle" x="406" y="182" width="6" height="6"/><rect class="graphic-handle" x="307" y="224" width="6" height="6"/><rect class="graphic-handle" x="406" y="224" width="6" height="6"/><path class="graphic-accent-stroke" d="M440 206h28"/><text class="graphic-blue-text" x="478" y="210">One clear action</text></g>
-                <g class="design-exploration"><rect class="graphic-line" x="64" y="116" width="66" height="52" rx="2"/><path class="graphic-line" d="M76 129h42m-42 9h29m-29 17h42"/><rect class="graphic-line" x="64" y="185" width="66" height="52" rx="2"/><path class="graphic-line" d="M76 198h19m6 0h17m-42 12h42m-42 13h42"/></g>
-                <text class="graphic-footnote" x="64" y="326">Flow first. Hierarchy next. Details last.</text>
-              </svg>
-            </div>
-
-            <div class="process-scene process-scene--testing" data-process-scene="2" hidden>
-              <svg class="process-graphic" viewBox="0 0 600 360" fill="none">
-                <text class="graphic-label" x="64" y="51">Try a task</text><text class="graphic-label" x="243" y="51">Watch the details</text><text class="graphic-label" x="465" y="51">Improve</text>
-                <path class="graphic-line" d="M120 181h116m128 0h116"/><path class="graphic-trace testing-route" pathLength="1" d="M120 181h116m128 0h116"/>
-                <circle class="graphic-surface" cx="104" cy="181" r="16"/><path class="graphic-ink-stroke" d="M99 181h10m-4-4 4 4-4 4"/>
-                <rect class="graphic-surface" x="236" y="99" width="128" height="164" rx="4"/><path class="graphic-ink-stroke" d="M254 120h56"/><path class="graphic-mark" d="M254 133h90"/><rect class="graphic-line" x="254" y="151" width="92" height="30" rx="2"/><path class="graphic-mark" d="M265 166h48"/>
-                <rect class="graphic-ink-fill testing-button" x="254" y="205" width="92" height="34" rx="3"/><text class="graphic-light-text testing-label-before" x="300" y="226" text-anchor="middle">Submit</text><text class="graphic-light-text testing-label-after" x="300" y="226" text-anchor="middle">Confirm booking</text>
-                <g class="testing-observation"><path class="graphic-accent-stroke" d="M300 263v28h-79"/><circle class="graphic-accent-fill" cx="300" cy="263" r="3"/><text class="graphic-blue-text" x="64" y="295">Is the next step clear?</text></g>
-                <circle class="graphic-surface" cx="496" cy="181" r="16"/><path class="graphic-ink-stroke" d="m490 181 4 4 8-8"/>
-                <circle class="graphic-accent-fill testing-traveler" cx="139" cy="181" r="5"/>
-                <text class="graphic-footnote" x="64" y="326">Observe hesitation. Make a change. Try again.</text>
-              </svg>
-            </div>
-
-            <div class="process-scene process-scene--handoff" data-process-scene="3" hidden>
-              <svg class="process-graphic" viewBox="0 0 600 360" fill="none">
-                <text class="graphic-label" x="64" y="51">A shared system</text><text class="graphic-label" x="324" y="51">Ready to build</text>
-                <g class="handoff-library"><rect class="graphic-surface" x="64" y="85" width="139" height="45" rx="3"/><rect class="graphic-ink-fill" x="80" y="98" width="107" height="19" rx="2"/><path stroke="white" stroke-width="1.5" d="M93 107.5h28"/><rect class="graphic-surface" x="64" y="153" width="139" height="45" rx="3"/><rect class="graphic-line" x="80" y="166" width="107" height="19" rx="2"/><path class="graphic-mark" d="M93 175.5h55"/><rect class="graphic-surface" x="64" y="221" width="139" height="45" rx="3"/><circle class="graphic-accent-stroke" cx="88" cy="243.5" r="6"/><circle class="graphic-accent-fill" cx="88" cy="243.5" r="2"/><path class="graphic-mark" d="M103 239h64m-64 9h46"/></g>
-                <path class="graphic-line" d="M203 107.5h38q18 0 18 18V157q0 18 18 18h47m-121 .5h121m-121 68h38q18 0 18-18V193q0-18 18-18"/>
-                <path class="graphic-trace handoff-connection" pathLength="1" d="M203 107.5h38q18 0 18 18V157q0 18 18 18h47m-121 .5h121m-121 68h38q18 0 18-18V193q0-18 18-18"/>
-                <rect class="graphic-surface" x="324" y="85" width="212" height="181" rx="4"/><path class="graphic-line" d="M324 115h212"/><path class="graphic-mark" d="M340 100h56m98 0h26"/>
-                <g class="handoff-field"><rect class="graphic-line" x="343" y="133" width="174" height="30" rx="2"/><path class="graphic-mark" d="M355 148h65"/></g>
-                <g class="handoff-option"><circle class="graphic-accent-stroke" cx="350" cy="185" r="6"/><circle class="graphic-accent-fill" cx="350" cy="185" r="2"/><path class="graphic-mark" d="M366 180h111m-111 10h76"/></g>
-                <g class="handoff-action"><rect class="graphic-ink-fill" x="343" y="212" width="174" height="34" rx="3"/><path stroke="white" stroke-width="1.5" d="M355 229h44m88 0h15m-5-5 5 5-5 5"/></g>
-                <path class="graphic-guide handoff-feedback-line" pathLength="1" d="M430 278v20q0 15-15 15H148q-15 0-15-15v-20m-4 5 4-5 4 5"/>
-                <text class="graphic-footnote" x="246" y="340">Build. Learn. Iterate.</text>
-              </svg>
-            </div>
-          </div>
-
-          <figcaption class="process-captions">
-            <div class="process-caption" data-process-caption="0"><span class="process-caption__index">01 / Research</span><strong>Find the right problem.</strong><p>A clear problem statement and a user journey give the design a useful starting point.</p></div>
-            <div class="process-caption" data-process-caption="1" hidden><span class="process-caption__index">02 / Design</span><strong>From rough idea to real interface.</strong><p>Flows, wireframes, and an interactive prototype make the solution visible and testable.</p></div>
-            <div class="process-caption" data-process-caption="2" hidden><span class="process-caption__index">03 / Testing</span><strong>Let real use guide the details.</strong><p>Testing reveals unclear choices and missed steps, so I can refine the experience before it&rsquo;s built.</p></div>
-            <div class="process-caption" data-process-caption="3" hidden><span class="process-caption__index">04 / Handoff</span><strong>A shared plan, ready to build.</strong><p>Documented components and interactions help the team build consistently. Feedback keeps the process moving.</p></div>
-          </figcaption>
-        </figure>
-      </div>
+      <ol class="steps">
+        <li class="step grid-12" data-fade>
+          <span class="step__num h2">01</span>
+          <h3 class="step__title h3">Understand the problem</h3>
+          <div class="step__body"><p class="step__meta mono muted">Research &amp; discovery</p><p class="step__copy">I listen to users, map their journeys, and find the friction worth solving.</p></div>
+        </li>
+        <li class="step grid-12" data-fade>
+          <span class="step__num h2">02</span>
+          <h3 class="step__title h3">Make the idea tangible</h3>
+          <div class="step__body"><p class="step__meta mono muted">Design &amp; prototyping</p><p class="step__copy">I explore flows and wireframes, then shape a clear interface and a working prototype.</p></div>
+        </li>
+        <li class="step grid-12" data-fade>
+          <span class="step__num h2">03</span>
+          <h3 class="step__title h3">Test, learn, refine</h3>
+          <div class="step__body"><p class="step__meta mono muted">Usability testing</p><p class="step__copy">I watch how people use the prototype and use their feedback to improve the details.</p></div>
+        </li>
+        <li class="step grid-12" data-fade>
+          <span class="step__num h2">04</span>
+          <h3 class="step__title h3">Build it together</h3>
+          <div class="step__body"><p class="step__meta mono muted">Handoff &amp; iteration</p><p class="step__copy">I share components, states, and specs with developers, then keep improving after launch.</p></div>
+        </li>
+      </ol>
     </section>
 
     <section class="section section--tight beyond grid-12" id="beyond" aria-labelledby="beyond-heading">
