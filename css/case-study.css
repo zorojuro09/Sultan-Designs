@@ -43,7 +43,6 @@
   gap: 2rem var(--pad);
   margin-top: clamp(3rem, 6vw, 5rem);
   padding-top: 1rem;
-  border-top: 1px solid var(--rule);
 }
 .case-facts dt { color: var(--muted); }
 .case-facts dd { margin-top: 0.6rem; }
@@ -94,7 +93,7 @@
 
 /* Sections */
 .case-section { padding-bottom: clamp(3.5rem, 7vw, 6rem); scroll-margin-top: 5rem; }
-.case-section + .case-section { padding-top: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--rule); }
+.case-section + .case-section { padding-top: clamp(2rem, 4vw, 3rem); }
 .case-section__label { margin-bottom: 1.4rem; color: var(--muted); }
 .case-section h2 { max-width: 18ch; margin-bottom: 2rem; text-wrap: balance; }
 
@@ -120,7 +119,6 @@
   max-width: 44rem;
   margin-top: 2.5rem;
   padding-top: 1rem;
-  border-top: 1px solid var(--rule);
 }
 .case-audience h3 { font-family: var(--font-mono); font-size: var(--fs-mono); font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .case-audience li { margin-bottom: 0.4rem; }
@@ -135,7 +133,7 @@
   gap: 2rem var(--pad);
   margin-top: 3rem;
 }
-.case-goals li { padding-top: 1rem; border-top: 1px solid var(--rule); }
+.case-goals li { padding-top: 1rem; }
 .case-goals__number,
 .case-process__number { font-family: var(--font-mono); font-size: var(--fs-mono); letter-spacing: 0.12em; color: var(--blue); }
 .case-goals__number, .case-process__number { color: var(--ink); }
@@ -158,7 +156,7 @@
 .case-process p { max-width: 44rem; margin-bottom: 0; }
 
 .case-decisions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem var(--pad); }
-.case-decision { padding-top: 1rem; border-top: 1px solid var(--rule); }
+.case-decision { padding-top: 1rem; }
 .case-decision p { margin: 0; }
 
 .case-foundations {
@@ -167,7 +165,6 @@
   gap: 2rem;
   margin-top: 3rem;
   padding-top: 1rem;
-  border-top: 1px solid var(--rule);
 }
 .case-foundations h3 { margin-bottom: 1rem; font-family: var(--font-mono); font-size: var(--fs-mono); font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .case-foundations p { color: var(--ink); font-size: 1.05rem; line-height: 1.5; }
@@ -202,14 +199,13 @@
   display: block;
   margin-top: clamp(3rem, 6vw, 5rem);
   padding: clamp(3rem, 6vw, 5rem) 0;
-  border-top: 1px solid var(--rule);
   text-align: center;
 }
 .case-next__label { display: block; margin-bottom: 1.5rem; color: var(--muted); }
 .case-next strong { display: inline-block; transition: transform 0.8s var(--ease-out); }
 .case-next:hover strong { transform: scale(0.97) rotate(-1.5deg); }
 
-.case-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.2rem 0; border-top: 1px solid var(--rule); }
+.case-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.2rem 0; }
 
 /* Older generated markup used Georgia headings in the NEXA blocks: bring them in line */
 .page-case .nexa-study-block > h3,
@@ -241,7 +237,6 @@
     z-index: 5;
     margin: 0 calc(var(--pad) * -1) 2rem;
     padding: 0 var(--pad);
-    border-bottom: 1px solid var(--rule);
     background: var(--bg);
   }
   .case-toc__label { display: none; }
