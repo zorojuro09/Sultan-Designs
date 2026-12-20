@@ -27,13 +27,11 @@ python -m http.server 8000
 ├── css/
 │   ├── site.css            # Design system and shared components (all pages)
 │   ├── about.css           # About page
-│   ├── process.css         # About page "How I design" diagrams
 │   ├── case-study.css      # Case-study pages
 │   └── nexa-study.css      # Extra styles for the NEXA case study
 ├── js/
 │   ├── site.js             # Motion and interactions (menu, page transitions, cursor, reveals, filters)
 │   ├── vendor/             # GSAP (+ ScrollTrigger, SplitText, CustomEase) and Lenis, served locally
-│   ├── design-process.js   # About page "How I design" section
 │   ├── case-study-outline.js
 │   └── nexa-study.js
 ├── assets/
