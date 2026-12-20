@@ -462,6 +462,7 @@ html:not(.js) .visual__curtain { display: none; }
   scrollbar-width: none;
   cursor: grab;
   padding-inline: var(--pad);
+  scroll-padding-inline: var(--pad);
   scroll-snap-type: x proximity;
 }
 .strip::-webkit-scrollbar { display: none; }
@@ -471,6 +472,9 @@ html:not(.js) .visual__curtain { display: none; }
 .strip__item { width: clamp(13rem, 22vw, 20rem); flex: none; scroll-snap-align: start; user-select: none; }
 .strip__item .visual { aspect-ratio: 9 / 19.5; }
 .strip__item .visual img { pointer-events: none; -webkit-user-drag: none; }
+.strip__item--video { width: clamp(17rem, 34vw, 32rem); }
+.strip__item--video .visual { aspect-ratio: 1200 / 1070; background: #e4e4e4; }
+.strip__item--video video { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .strip__item--wide { width: clamp(20rem, 40vw, 36rem); }
 .strip__item--wide .visual { aspect-ratio: auto; height: calc(clamp(13rem, 22vw, 20rem) * 19.5 / 9); display: flex; gap: 0.25rem; background: var(--surface); }
 .strip__item--wide .visual img { height: 100%; width: calc(100% / 3); object-fit: cover; object-position: top; }
