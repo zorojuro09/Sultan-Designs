@@ -3,236 +3,239 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects | Sultan Aleje</title>
-  <meta name="description" content="Selected UI/UX projects by Sultan Aleje across collaboration, mobility, fitness, and music experiences.">
+  <title>Work | Sultan Aleje</title>
+  <meta name="description" content="Selected UI/UX work by Sultan Aleje: mobile apps, web design and live projects.">
+  <meta name="theme-color" content="#e4e4e4">
   <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
-  <link rel="stylesheet" href="css/styles.css?v=3">
-  <link rel="stylesheet" href="css/projects.css?v=5">
-  <script defer src="js/script.js"></script>
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("is-dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="css/site.css?v=1">
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="js/vendor/SplitText.min.js"></script>
+  <script defer src="js/vendor/CustomEase.min.js"></script>
+  <script defer src="js/vendor/lenis.min.js"></script>
+  <script defer src="js/site.js?v=1"></script>
 </head>
-<body class="page" data-page="projects">
+<body class="page-work">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="mobile-nav-wrapper">
-    <div class="main-site-container">
-      <header class="site-header">
-        <a class="site-brand" href="index.html" aria-label="Sultan Aleje home">
-          <img class="site-brand__avatar" src="assets/images/avatar.png" alt="Portrait of Sultan Aleje" width="40" height="40">
-          <span class="site-brand__name">Sultan Aleje</span>
+  <header class="nav nav--top mono">
+    <a class="nav__brand" href="index.html" data-roll aria-label="Sultan Aleje, home">Sultan Aleje</a>
+    <button class="nav__theme" type="button" data-theme-toggle data-roll aria-pressed="false">Dark mode</button>
+    <button class="nav__menu" type="button" data-menu-toggle data-roll aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <a class="nav__talk" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a>
+  </header>
+
+  <div class="nav nav--bottom mono" aria-hidden="true">
+    <p class="nav__clock"><span>Lagos, Nigeria</span><span data-clock>--:--:--</span></p>
+  </div>
+
+  <nav class="menu" id="site-menu" aria-label="Site menu">
+    <div class="menu__inner">
+      <ul class="menu__primary">
+        <li><a class="menu__link h1" href="index.html"><span>Home</span></a></li><li><a class="menu__link h1" href="projects.html" aria-current="page"><span>Work</span></a></li><li><a class="menu__link h1" href="about.html"><span>About</span></a></li><li><a class="menu__link h1" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer"><span>Contact</span></a></li>
+      </ul>
+      <div class="menu__secondary">
+        <ul class="menu__socials h4">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer"><span>LinkedIn</span></a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer"><span>Behance</span></a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer"><span>X</span></a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer"><span>Instagram</span></a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer"><span>TikTok</span></a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer"><span>WhatsApp</span></a></li>
+        </ul>
+        <div class="menu__note mono">
+          <p>UI/UX designer in Lagos, designing web and mobile products.</p>
+          <p style="margin-top:1rem"><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Download resume</a></p>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="transition" aria-hidden="true"><div class="transition__overlay"></div></div>
+
+  <div class="page">
+    <main id="main-content">
+    <header class="page-head">
+      <h1 class="page-head__title"><span class="h1" data-split data-immediate>Work</span><span class="page-head__count" aria-label="7 projects">(07)</span></h1>
+      <div class="page-head__row">
+        <p class="lead" data-lines>Product interfaces, web experiences and ideas, each one designed to make something complicated feel easy.</p>
+        <div class="filters mono" role="group" aria-label="Filter projects">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All<sup>7</sup></button>
+          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile apps<sup>4</sup></button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web design<sup>3</sup></button>
+          <button class="filter" type="button" data-filter="live" aria-pressed="false">Live<sup>1</sup></button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section section--tight" style="padding-top:0" aria-label="Projects">
+      <div class="work-grid">
+        <a class="work-card" href="case-studies/nexa.html" data-tags="mobile" data-cursor="View NEXA">
+          <div class="visual work-card__media hover-shrink" style="--card-bg:#cfdeee">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/project-nexa-preview.webp" alt="NEXA interface preview" width="532" height="1100" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">NEXA</h2>
+            <p class="work-card__tags mono muted">Collaboration / Mobile app</p>
+            <p class="work-card__copy">A shared space for teams to manage roles, organise work and keep conversations connected.</p>
+          </div>
         </a>
-
-        <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="index.html" data-page-link>Home</a>
-          <a class="site-nav__link" href="about.html" data-page-link>About</a>
-          <a class="site-nav__link is-active" href="projects.html" data-page-link>Projects</a>
-        </nav>
-
-        <button class="site-header__hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-sidebar">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-        <div class="site-header__spacer" aria-hidden="true"></div>
-      </header>
-
-      <main id="main-content" class="page-main">
-    <section class="projects-hero" data-reveal>
-      <h1 class="section-title">Projects &amp;<br>exploration.</h1>
-      <p class="section-lead">A selection of product interfaces, web experiences, and ideas explored through design.</p>
-    </section>
-
-    <section class="projects-filters" data-reveal>
-      <div class="projects-filters__scroll">
-        <nav class="project-filters" aria-label="Project categories">
-          <a class="project-filter is-active" href="projects.html" data-page-link aria-current="page">All</a>
-          <a class="project-filter" href="mobile-apps.html" data-page-link>Mobile Apps</a>
-          <a class="project-filter" href="web-designs.html" data-page-link>Web Designs</a>
-          <a class="project-filter" href="live-projects.html" data-page-link>Live Projects</a>
-        </nav>
+        <a class="work-card" href="case-studies/autopulse.html" data-tags="mobile" data-cursor="View AutoPulse">
+          <div class="visual work-card__media hover-shrink" style="--card-bg:#d4e2ef">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/project-autopulse-preview.webp" alt="AutoPulse interface preview" width="532" height="1100" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">AutoPulse</h2>
+            <p class="work-card__tags mono muted">Mobility / Mobile app</p>
+            <p class="work-card__copy">An app that helps car owners track servicing, repairs and vehicle health.</p>
+          </div>
+        </a>
+        <a class="work-card" href="https://lochcreatives.com" target="_blank" rel="noopener noreferrer" data-tags="web live" data-cursor="Visit site">
+          <div class="visual work-card__media work-card__media--cover hover-shrink loch-media" style="--card-bg:#d9d9d9">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/loch%20section%203.png" alt="" width="774" height="1240" loading="lazy" decoding="async"><img src="assets/images/loch%20section%202.png" alt="" width="774" height="1240" loading="lazy" decoding="async"><img src="assets/images/loch%20section%201.png" alt="" width="774" height="1240" loading="lazy" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">Loch <span class="sr-only">(opens the live site)</span></h2>
+            <p class="work-card__tags mono muted">Creative studio / Live website &nearr;</p>
+            <p class="work-card__copy">A website for a creative studio, from the hero and story to the waitlist. Designed and shipped.</p>
+          </div>
+        </a>
+        <a class="work-card" href="case-studies/hikaru.html" data-tags="web" data-cursor="View Hikaru">
+          <div class="visual work-card__media hover-shrink work-card__media--web" style="--card-bg:#ead9d3">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/project-hikaru-preview.webp" alt="Hikaru interface preview" width="1120" height="696" loading="lazy" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">Hikaru</h2>
+            <p class="work-card__tags mono muted">Skincare / E-commerce</p>
+            <p class="work-card__copy">A skincare storefront that helps people explore products and find the right fit for their routine.</p>
+          </div>
+        </a>
+        <a class="work-card" href="case-studies/voxpilot.html" data-tags="web" data-cursor="View VoxPilot">
+          <div class="visual work-card__media hover-shrink work-card__media--web" style="--card-bg:#ddd2ec">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/project-voxpilot-preview.webp" alt="VoxPilot interface preview" width="1120" height="696" loading="lazy" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">VoxPilot</h2>
+            <p class="work-card__tags mono muted">AI / Landing page</p>
+            <p class="work-card__copy">A landing page for an AI meeting assistant that keeps teams focused on the conversation, not the notes.</p>
+          </div>
+        </a>
+        <a class="work-card" href="case-studies/wvlk.html" data-tags="mobile" data-cursor="View WVLK">
+          <div class="visual work-card__media hover-shrink" style="--card-bg:#cfe4d8">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/project-wvlk-preview.webp" alt="WVLK interface preview" width="532" height="1100" loading="lazy" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">WVLK</h2>
+            <p class="work-card__tags mono muted">Fitness / Home screen</p>
+            <p class="work-card__copy">A walking app concept that makes daily goals more motivating through progress and social challenges.</p>
+          </div>
+        </a>
+        <a class="work-card" href="case-studies/lyrics.html" data-tags="mobile" data-cursor="View Lyrics">
+          <div class="visual work-card__media hover-shrink" style="--card-bg:#ddd0e6">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="assets/images/project-lyrics-preview.webp" alt="Lyrics interface preview" width="532" height="1100" loading="lazy" decoding="async">
+          </div>
+          <div class="work-card__meta">
+            <h2 class="work-card__title h3">Lyrics</h2>
+            <p class="work-card__tags mono muted">Music / Mobile interface</p>
+            <p class="work-card__copy">A focused lyrics view that lets the words take centre stage without getting in the way of the music.</p>
+          </div>
+        </a>
+      </div>
+      <div class="empty-state" data-empty hidden>
+        <p class="h3">Nothing here yet.</p>
+        <button class="mono" type="button" data-filter="all" data-roll>Show all projects</button>
       </div>
     </section>
 
-    <div class="projects-collection">
-      <section class="project-section" aria-labelledby="project-nexa-title" id="project-nexa">
-        <article class="panel project-showcase">
-          <div class="project-showcase__content">
-            <p class="project-category">Collaboration / Mobile app</p>
-            <h2 class="project-showcase__title" id="project-nexa-title">NEXA</h2>
-            <p class="project-showcase__copy">A shared space for teams to manage roles, organise work, and keep conversations connected.</p>
-          </div>
-          <div class="project-showcase__mockup">
-            <img src="assets/images/project-nexa-preview.webp" alt="NEXA iPhone mockup" width="532" height="1100" loading="lazy" decoding="async">
-          </div>
-          <div class="project-showcase__actions">
-            <a class="project-link" aria-label="NEXA case study" href="case-studies/nexa.html" data-page-link>Case study <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </article>
-      </section>
-
-      <section class="project-section" aria-labelledby="project-autopulse-title" id="project-autopulse">
-        <article class="panel project-showcase">
-          <div class="project-showcase__content">
-            <p class="project-category">Mobility / Mobile app</p>
-            <h2 class="project-showcase__title" id="project-autopulse-title">AutoPulse</h2>
-            <p class="project-showcase__copy">An app that helps car owners track servicing, repairs, and vehicle health.</p>
-          </div>
-          <div class="project-showcase__mockup">
-            <img src="assets/images/project-autopulse-preview.webp" alt="AutoPulse iPhone mockup" width="532" height="1100" loading="lazy" decoding="async">
-          </div>
-          <div class="project-showcase__actions">
-            <a class="project-link" aria-label="AutoPulse case study" href="case-studies/autopulse.html" data-page-link>Case study <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </article>
-      </section>
-
-      <section class="project-section" aria-labelledby="project-wvlk-title" id="project-wvlk">
-        <article class="panel project-showcase">
-          <div class="project-showcase__content">
-            <p class="project-category">Fitness / Home screen</p>
-            <h2 class="project-showcase__title" id="project-wvlk-title">WVLK</h2>
-            <p class="project-showcase__copy">A walking app concept that makes daily goals more motivating through progress tracking and social challenges.</p>
-          </div>
-          <div class="project-showcase__mockup">
-            <img src="assets/images/project-wvlk-preview.webp" alt="WVLK iPhone mockup" width="532" height="1100" loading="lazy" decoding="async">
-          </div>
-          <div class="project-showcase__actions">
-            <a class="project-link" aria-label="WVLK case study" href="case-studies/wvlk.html" data-page-link>Case study <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </article>
-      </section>
-
-
-      <section class="project-section" aria-labelledby="project-lyrics-title" id="project-lyrics">
-        <article class="panel project-showcase">
-          <div class="project-showcase__content">
-            <p class="project-category">Music / Mobile interface</p>
-            <h2 class="project-showcase__title" id="project-lyrics-title">Lyrics experience</h2>
-            <p class="project-showcase__copy">A focused lyrics view that lets the words take centre stage without getting in the way of the music.</p>
-          </div>
-          <div class="project-showcase__mockup">
-            <img src="assets/images/project-lyrics-preview.webp" alt="Lyrics experience iPhone mockup" width="532" height="1100" loading="lazy" decoding="async">
-          </div>
-          <div class="project-showcase__actions">
-            <a class="project-link" aria-label="Lyrics experience case study" href="case-studies/lyrics.html" data-page-link>Case study <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </article>
-      </section>
-
-      <section class="project-section" aria-labelledby="project-hikaru-title" id="project-hikaru">
-        <article class="panel project-showcase">
-          <div class="project-showcase__content">
-            <p class="project-category">Skincare / E-commerce</p>
-            <h2 class="project-showcase__title" id="project-hikaru-title">Hikaru</h2>
-            <p class="project-showcase__copy">A skincare storefront that helps people explore products and find the right fit for their routine.</p>
-          </div>
-          <div class="project-showcase__mockup project-showcase__mockup--web">
-            <img src="assets/images/project-hikaru-preview.webp" alt="Hikaru web design preview" width="1120" height="696" loading="lazy" decoding="async">
-          </div>
-          <div class="project-showcase__actions">
-            <a class="project-link" aria-label="Hikaru case study" href="case-studies/hikaru.html" data-page-link>Case study <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </article>
-      </section>
-
-      <section class="project-section" aria-labelledby="project-voxpilot-title" id="project-voxpilot">
-        <article class="panel project-showcase">
-          <div class="project-showcase__content">
-            <p class="project-category">AI / Landing page</p>
-            <h2 class="project-showcase__title" id="project-voxpilot-title">VoxPilot</h2>
-            <p class="project-showcase__copy">A landing page for an AI meeting assistant that keeps teams focused on conversations instead of note-taking.</p>
-          </div>
-          <div class="project-showcase__mockup project-showcase__mockup--web">
-            <img src="assets/images/project-voxpilot-preview.webp" alt="Vox Pilot web design preview" width="1120" height="696" loading="lazy" decoding="async">
-          </div>
-          <div class="project-showcase__actions">
-            <a class="project-link" aria-label="VoxPilot case study" href="case-studies/voxpilot.html" data-page-link>Case study <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </article>
-      </section>
-
+    <section class="section section--tight" aria-labelledby="playground-heading">
+      <h2 class="mono section__label" id="playground-heading" data-mono>Playground &mdash; UI explorations</h2>
+    </section>
+    <div class="strip" data-cursor="Drag" aria-label="UI explorations, scrollable" tabindex="0" style="margin-top:-4rem">
+      <div class="strip__track">
+          <figure class="strip__item">
+            <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/Crypto%20home%20screen.png" alt="Crypto app, Home screen" width="880" height="1912" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="strip__caption mono"><span>Crypto</span><span class="muted">Home</span></figcaption>
+          </figure>
+          <figure class="strip__item">
+            <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/Crypto%20market%20screen.png" alt="Crypto app, Market screen" width="880" height="1912" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="strip__caption mono"><span>Crypto</span><span class="muted">Market</span></figcaption>
+          </figure>
+          <figure class="strip__item">
+            <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/Crypto%20swap%20screen.png" alt="Crypto app, Swap screen" width="880" height="1912" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="strip__caption mono"><span>Crypto</span><span class="muted">Swap</span></figcaption>
+          </figure>
+          <figure class="strip__item">
+            <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/Fintech%20wallet.png" alt="Fintech app, Wallet screen" width="880" height="1912" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="strip__caption mono"><span>Fintech</span><span class="muted">Wallet</span></figcaption>
+          </figure>
+          <figure class="strip__item">
+            <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/Fintech%20Fund%20Via%20card.png" alt="Fintech app, Fund via card screen" width="880" height="1912" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="strip__caption mono"><span>Fintech</span><span class="muted">Fund via card</span></figcaption>
+          </figure>
+          <figure class="strip__item">
+            <div class="visual"><span class="visual__curtain" aria-hidden="true"></span><img src="assets/images/Fintech%20swap%20currency.png" alt="Fintech app, Currency swap screen" width="880" height="1912" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="strip__caption mono"><span>Fintech</span><span class="muted">Currency swap</span></figcaption>
+          </figure>
+      </div>
     </div>
 
-    <footer class="panel collaboration-panel" id="connect" data-reveal>
-      <div class="collaboration-panel__header">
-        <h2 class="section-title">Let&rsquo;s build something useful.</h2>
-        <a class="project-contact" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer">Start a conversation <span aria-hidden="true">&nearr;</span></a>
-      </div>
-
-      <div class="collaboration-panel__body">
-        <article class="music-card">
-          <div class="music-card__cover">
-            <img src="assets/images/album-captain.png" alt="Captain by BNXN album artwork" width="244" height="304" loading="lazy" decoding="async">
-            <button class="music-card__play-button" aria-label="Play Captain album on Spotify">
-              <img src="assets/images/playbutton.png" alt="" width="64" height="64" loading="lazy" decoding="async">
-            </button>
-          </div>
-          <div class="music-card__meta">
-            <span class="music-card__eyebrow">Album</span>
-            <h3 class="music-card__title">CAPTAIN</h3>
-            <p class="music-card__artist">BNXN</p>
-            <a class="music-card__link" href="https://open.spotify.com/album/5jqvO2VFTZ4n5MlE393wwT?si=YwLcP05wTmKbeqcH-MQVzQ" target="_blank" rel="noreferrer">Save on Spotify</a>
-          </div>
-        </article>
-
-        <div class="link-columns">
-          <div>
-            <h3 class="link-columns__title">Navigation</h3>
-            <ul class="link-list">
-              <li><a href="index.html" data-page-link>Home</a></li>
-              <li><a href="about.html" data-page-link>About Me</a></li>
-              <li><a href="projects.html" data-page-link>Projects</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="link-columns__title">Links</h3>
-            <ul class="link-list">
-              <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noreferrer">LinkedIn</a></li>
-              <li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer">Behance</a></li>
-              <li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer">X</a></li>
-              <li><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">Resume</a></li>
-            </ul>
-          </div>
+    <section class="section cta" aria-labelledby="cta-heading">
+      <div class="grid-12 cta__grid">
+        <h2 class="cta__title" id="cta-heading"><span class="h2" data-split>Let&rsquo;s work</span><br><span class="h2"><span class="cta__inline-visual"><img src="assets/images/avatar.png" alt="" width="160" height="244" loading="lazy"></span><span data-split>together</span></span></h2>
+        <div class="cta__copy">
+          <p class="lead" data-lines>Got a product idea, a messy flow or a brave redesign? Let&rsquo;s make it simple, useful and good to use.</p>
+          <a class="mono arrow-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-cursor="Say hi"><span data-roll>Say hello</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-
-      <p class="icon-attribution">
-        HTML5, CSS3, JavaScript, and X logo icons by <a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a>. <a href="https://icons8.com/icon/16712/whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp logo</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a>.
-      </p>
+      <div class="cta__thumbs">
+        <a class="visual grow-in hover-shrink" href="case-studies/nexa.html" data-cursor="NEXA" style="background:#cfdeee">
+          <img src="assets/images/project-nexa-preview.webp" alt="NEXA case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/autopulse.html" data-cursor="AutoPulse" style="background:#d4e2ef">
+          <img src="assets/images/project-autopulse-preview.webp" alt="AutoPulse case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/hikaru.html" data-cursor="Hikaru" style="background:#ead9d3">
+          <img src="assets/images/project-hikaru-preview.webp" alt="Hikaru case study" width="1120" height="696" loading="lazy" decoding="async" style="object-fit:cover;padding:0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/voxpilot.html" data-cursor="VoxPilot" style="background:#ddd2ec">
+          <img src="assets/images/project-voxpilot-preview.webp" alt="VoxPilot case study" width="1120" height="696" loading="lazy" decoding="async" style="object-fit:cover;padding:0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/wvlk.html" data-cursor="WVLK" style="background:#cfe4d8">
+          <img src="assets/images/project-wvlk-preview.webp" alt="WVLK case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+        <a class="visual grow-in hover-shrink" href="case-studies/lyrics.html" data-cursor="Lyrics" style="background:#ddd0e6">
+          <img src="assets/images/project-lyrics-preview.webp" alt="Lyrics case study" width="532" height="1100" loading="lazy" decoding="async" style="object-fit:contain;padding:8% 0 0">
+        </a>
+      </div>
+    </section>
+    </main>
+    <footer class="footer">
+      <div class="grid-12 footer__cols mono">
+        <ul class="footer__col footer__col--nav">
+          <li><a href="index.html" data-roll>Home</a></li><li><a href="projects.html" data-roll>Work</a></li><li><a href="about.html" data-roll>About</a></li>
+          <li><a href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Resume</a></li>
+        </ul>
+        <ul class="footer__col footer__col--social">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer" data-roll>LinkedIn</a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer" data-roll>Behance</a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer" data-roll>X</a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer" data-roll>Instagram</a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer" data-roll>TikTok</a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer" data-roll>WhatsApp</a></li>
+        </ul>
+        <div class="footer__col footer__col--about">
+          <p>UI/UX designer based in Lagos, Nigeria. Designing web and mobile products people enjoy using.</p>
+          <p>Big project? Small fix? Or just want to chat?</p>
+          <p><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" data-roll>Let&rsquo;s talk!</a><br><a href="mailto:omotolanialeje@gmail.com" data-roll>omotolanialeje@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer__logo" aria-hidden="true"><span class="footer__logo-text h1">Sultan</span></div>
+      <div class="footer__bottom mono muted"><p>&copy; 2026 Sultan Aleje</p></div>
     </footer>
-      </main>
-    </div>
-
-    <aside class="sidebar-container" id="mobile-sidebar" aria-hidden="true">
-      <div class="sidebar-container__inner">
-        <p class="sidebar-container__eyebrow">Menu</p>
-        <div class="sidebar-container__intro">
-          <p class="sidebar-container__title">Sultan Aleje</p>
-          <p class="sidebar-container__subtitle">UI/UX designer building clear, modern product experiences.</p>
-        </div>
-
-        <nav class="sidebar-nav" aria-label="Mobile navigation">
-          <a class="sidebar-nav__link" href="index.html" data-page-link>
-            <span class="sidebar-nav__label">Home</span>
-            <span class="sidebar-nav__meta">Overview and contact</span>
-          </a>
-          <a class="sidebar-nav__link" href="about.html" data-page-link>
-            <span class="sidebar-nav__label">About</span>
-            <span class="sidebar-nav__meta">Story, stack, and process</span>
-          </a>
-          <a class="sidebar-nav__link is-active" href="projects.html" data-page-link>
-            <span class="sidebar-nav__label">Projects</span>
-            <span class="sidebar-nav__meta">Selected case studies</span>
-          </a>
-        </nav>
-
-        <div class="sidebar-container__footer">
-          <a class="sidebar-utility" href="https://drive.google.com/file/d/1Lp-bXWgZsEriXHlXfWPsLj3g2rpO8sj_/view?usp=drivesdk" target="_blank" rel="noreferrer">Download Resume</a>
-        </div>
-      </div>
-    </aside>
-
-    <button class="mobile-nav-overlay" type="button" aria-label="Close navigation menu" tabindex="-1"></button>
   </div>
 </body>
 </html>

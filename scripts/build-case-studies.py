@@ -119,20 +119,23 @@ def foundations(data):
     return '<div class="case-foundations">' + ''.join(parts) + '</div>' if parts else ''
 
 
+def to_subfolder(markup):
+    """Point relative links and assets in the shared shell one folder up."""
+    return re.sub(r'((?:href|src)=")(?!https?:|#|mailto:|\.\./|data:)', r'\1../', markup)
+
+
 def build_page(data, next_data, shell):
     slug = data['slug']
     accent, surface = COLORS[slug]
     prefix, suffix = shell
-    prefix = prefix.replace('<title>Projects | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
+    prefix = prefix.replace('<title>Work | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
     prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
-    prefix = re.sub(r'  <link rel="stylesheet" href="css/projects.css\?v=\d+">', '  <link rel="stylesheet" href="css/case-study.css?v=2">', prefix)
-    prefix = prefix.replace('href="index.html"', 'href="../index.html"').replace('href="about.html"', 'href="../about.html"').replace('href="projects.html"', 'href="../projects.html"')
-    prefix = prefix.replace('href="css/', 'href="../css/').replace('src="js/', 'src="../js/').replace('src="assets/', 'src="../assets/').replace('href="assets/', 'href="../assets/')
-    prefix = prefix.replace('<body class="page" data-page="projects">', f'<body class="page page-case-study" data-page="projects" style="--case-accent:{accent};--case-surface:{surface}">')
-    prefix = prefix.replace('</head>', '  <script src="../js/case-study-outline.js?v=1" defer></script>\n</head>')
+    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=3">', prefix)
+    prefix = prefix.replace('<body class="page-work">', f'<body class="page-case" style="--case-accent:{accent};--case-surface:{surface}">')
+    prefix = prefix.replace('</head>', '  <script src="js/case-study-outline.js?v=1" defer></script>\n</head>')
     if slug == 'nexa':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="../css/nexa-study.css?v=1">\n  <script src="../js/nexa-study.js?v=1" defer></script>\n</head>')
-    suffix = suffix.replace('href="index.html"', 'href="../index.html"').replace('href="about.html"', 'href="../about.html"').replace('href="projects.html"', 'href="../projects.html"')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=2">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
+    prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
     for media in data['media']:
@@ -155,29 +158,30 @@ def build_page(data, next_data, shell):
     full_screens = render_nexa_screens(data['fullScreenGallery']) if slug == 'nexa' and data.get('fullScreenGallery') else ''
     full_screens_link = '<a href="#all-screens"><span aria-hidden="true">06</span> All screens</a>' if full_screens else ''
     main = f'''
-      <main id="main-content" class="page-main case-study-main">
-        <a class="case-breadcrumb" href="../projects.html" data-page-link><span aria-hidden="true">&larr;</span> All projects</a>
+      <main id="main-content" class="case-study-main">
+        <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
         <header class="case-hero">
           <div class="case-hero__intro">
-            <p class="case-eyebrow">{h(data['category'])}</p>
-            <h1>{h(data['name'])}</h1>
-            <p class="case-tagline">{h(data['tagline'])}</p>
-            <p class="case-summary">{h(data['summary'])}</p>
+            <p class="case-eyebrow mono" data-mono>{h(data['category'])} &mdash; {h(data['scope'])}</p>
+            <h1 class="h1" data-split data-immediate>{h(data['name'])}</h1>
+            <p class="case-tagline lead" data-lines>{h(data['tagline'])}</p>
+            <p class="case-summary" data-lines>{h(data['summary'])}</p>
           </div>
-          <figure class="case-hero__media{web_class}">
+          <figure class="case-hero__media visual{web_class}">
+            <span class="visual__curtain" aria-hidden="true"></span>
             <img src="../assets/images/{PREVIEWS[slug]}" alt="{h(data['name'])} final interface preview" width="{1120 if web_class else 532}" height="{696 if web_class else 1100}" fetchpriority="high" decoding="async">
           </figure>
         </header>
-        <dl class="case-facts">
+        <dl class="case-facts mono">
           <div><dt>My role</dt><dd>{h(data['role'])}</dd></div>
           <div><dt>Scope</dt><dd>{h(data['scope'])}</dd></div>
           <div><dt>{tools_label}</dt><dd>{h(tools)}</dd></div>
         </dl>
         <div class="case-body">
           <aside class="case-toc">
-            <p class="case-toc__label">In this case study</p>
+            <p class="case-toc__label mono">In this case study</p>
             <div class="case-toc__progress" data-reading-progress role="progressbar" aria-label="Case study reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-            <nav aria-label="Case study sections">
+            <nav class="mono" aria-label="Case study sections">
               <a href="#overview"><span aria-hidden="true">01</span> Overview</a>
               <a href="#challenge"><span aria-hidden="true">02</span> Challenge</a>
               <a href="#approach"><span aria-hidden="true">03</span> Approach</a>
@@ -189,53 +193,54 @@ def build_page(data, next_data, shell):
           </aside>
           <div class="case-content">
             <section class="case-section" id="overview" aria-labelledby="overview-heading">
-              <p class="case-section__label">01 / Overview</p>
-              <h2 id="overview-heading">The project.</h2>
+              <p class="case-section__label mono" data-mono>01 / Overview</p>
+              <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
               <div class="case-prose">{paragraphs(data['overview'])}</div>
               {audience}
             </section>
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
-              <p class="case-section__label">02 / The challenge</p>
-              <h2 id="challenge-heading">{h(problem['title'])}</h2>
+              <p class="case-section__label mono" data-mono>02 / The challenge</p>
+              <h2 class="h3" id="challenge-heading" data-lines>{h(problem['title'])}</h2>
               <div class="case-prose">{paragraphs(problem['paragraphs'])}</div>
               {points}
               {list_details(data['goals'], 'case-goals', numbered=True)}
             </section>
             <section class="case-section" id="approach" aria-labelledby="approach-heading">
-              <p class="case-section__label">03 / The approach</p>
-              <h2 id="approach-heading">{h(data.get('approachTitle', 'From problem to direction.'))}</h2>
+              <p class="case-section__label mono" data-mono>03 / The approach</p>
+              <h2 class="h3" id="approach-heading" data-lines>{h(data.get('approachTitle', 'From problem to direction.'))}</h2>
               {approach}
               {''.join(render_media(slug, m) for m in overview_media)}
             </section>
             <section class="case-section" id="design" aria-labelledby="design-heading">
-              <p class="case-section__label">04 / The design</p>
-              <h2 id="design-heading">{h(data.get('designTitle', 'The details that make it work.'))}</h2>
+              <p class="case-section__label mono" data-mono>04 / The design</p>
+              <h2 class="h3" id="design-heading" data-lines>{h(data.get('designTitle', 'The details that make it work.'))}</h2>
               <div class="case-decisions">{decisions}</div>
               {foundations(data)}
               {''.join(render_media(slug, m) for m in design_media)}
             </section>
             <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
-              <p class="case-section__label">05 / Outcome &amp; reflection</p>
-              <h2 id="reflection-heading">{h(data['outcome']['title'])}</h2>
+              <p class="case-section__label mono" data-mono>05 / Outcome &amp; reflection</p>
+              <h2 class="h3" id="reflection-heading" data-lines>{h(data['outcome']['title'])}</h2>
               <div class="case-prose">{paragraphs(data['outcome']['paragraphs'])}{paragraphs(data['reflection'])}</div>
             </section>
             {full_screens}
           </div>
         </div>
-        <a class="case-next" href="{h(next_data['slug'])}.html" data-page-link>
-          <div><span class="case-next__label">Next case study</span><strong>{h(next_data['name'])}</strong></div><span aria-hidden="true">&rarr;</span>
+        <a class="case-next" href="{h(next_data['slug'])}.html" data-cursor="Next">
+          <span class="case-next__label mono">Next case study</span>
+          <strong class="h1" data-split>{h(next_data['name'])}</strong>
         </a>
-        <footer class="case-footer">
-          <a href="../projects.html" data-page-link>Back to all projects</a>
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer">Start a conversation &nearr;</a>
-        </footer>
+        <div class="case-footer mono">
+          <a href="../projects.html" class="arrow-link"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" class="arrow-link"><span data-roll>Start a conversation</span> <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        </div>
       </main>'''
     return prefix + main + suffix
 
 
 def main():
     source = (ROOT / 'projects.html').read_text(encoding='utf-8')
-    prefix, remainder = source.split('<main id="main-content" class="page-main">', 1)
+    prefix, remainder = source.split('<main id="main-content">', 1)
     suffix = remainder.split('</main>', 1)[1]
     shell = (prefix, suffix)
     pages = [json.loads((ROOT / 'case-study-content' / f'{slug}.json').read_text(encoding='utf-8')) for slug in ORDER]
