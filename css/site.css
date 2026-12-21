@@ -568,22 +568,10 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
 .footer__col--social { grid-column: 4 / span 3; }
 .footer__logo {
   margin-top: clamp(4rem, 8vw, 6rem);
-  height: var(--logo-h, 30vw);
-  position: relative;
+  padding-bottom: clamp(2rem, 5vw, 4rem);
 }
-.footer__logo-text {
-  position: absolute;
-  left: 0;
-  top: 0;
-  display: block;
-  white-space: nowrap;
-  font-size: var(--logo-fs, 30vw);
-  line-height: 1;
-  padding-top: 0.04em;
-  transform-origin: 50% 0;
-}
-.footer__bottom { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0 4.5rem; }
-.footer__attribution a { text-decoration: underline; }
+.footer__sign { display: block; width: 100%; height: auto; overflow: visible; }
+
 
 /* ---------------------------------------------------------------------
    Inner pages: page heading + filters
