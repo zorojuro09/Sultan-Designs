@@ -123,7 +123,9 @@
   }
 
   /* -------------------------------------------------------------------
-     Image preview that follows the pointer over [data-preview] words
+     Video preview that follows the pointer over [data-preview] words.
+     Each hover plays a random clip from the nearest [data-preview-pool]
+     (selected work + UI playground), never the same one twice in a row.
      ------------------------------------------------------------------- */
   function initPreview() {
     const triggers = document.querySelectorAll("[data-preview]");
@@ -131,12 +133,15 @@
     const box = document.createElement("div");
     box.className = "preview";
     box.setAttribute("aria-hidden", "true");
-    const img = document.createElement("img");
-    img.alt = "";
-    box.appendChild(img);
+    const video = document.createElement("video");
+    video.muted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.preload = "auto";
+    box.appendChild(video);
     document.body.appendChild(box);
 
-    let x = 0, y = 0, tx = 0, ty = 0, raf = null;
+    let x = 0, y = 0, tx = 0, ty = 0, raf = null, last = null;
     const follow = () => {
       x += (tx - x) * 0.18;
       y += (ty - y) * 0.18;
@@ -144,11 +149,22 @@
       box.style.top = `${y}px`;
       raf = requestAnimationFrame(follow);
     };
+    const pick = (el) => {
+      const host = el.closest("[data-preview-pool]");
+      const pool = (el.dataset.preview || (host && host.dataset.previewPool) || "")
+        .split(",").map((s) => s.trim()).filter(Boolean);
+      if (!pool.length) return null;
+      const options = pool.length > 1 ? pool.filter((s) => s !== last) : pool;
+      return (last = options[Math.floor(Math.random() * options.length)]);
+    };
 
     triggers.forEach((el) => {
-      new Image().src = el.dataset.preview;
       el.addEventListener("mouseenter", (e) => {
-        img.src = el.dataset.preview;
+        const src = pick(el);
+        if (!src) return;
+        video.poster = src.replace(/\.mp4$/, ".jpg");
+        video.src = src;
+        video.play().catch(() => {});
         tx = x = e.clientX + 24;
         ty = y = e.clientY - box.offsetHeight / 2;
         box.classList.add("is-visible");
@@ -160,6 +176,7 @@
       });
       el.addEventListener("mouseleave", () => {
         box.classList.remove("is-visible");
+        video.pause();
         cancelAnimationFrame(raf);
         raf = null;
       });
