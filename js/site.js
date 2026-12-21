@@ -443,30 +443,32 @@
   }
 
   /* -------------------------------------------------------------------
-     Footer: name fitted to the width and stretched as it scrolls in
+     Footer: "Sultan" writes itself as it scrolls in, and unwrites on the
+     way out. Each letter's outline is drawn into a mask with a thick pen,
+     one letter after another, tied to the scroll position.
      ------------------------------------------------------------------- */
   function initFooterLogo() {
-    const box = document.querySelector(".footer__logo");
-    const text = box && box.querySelector(".footer__logo-text");
-    if (!box || !text) return;
+    const sign = document.querySelector(".footer__sign");
+    if (!sign || !animate || !window.ScrollTrigger) return;
+    const strokes = [...sign.querySelectorAll(".footer__sign-pen path")];
+    if (!strokes.length) return;
 
-    const fit = () => {
-      text.style.fontSize = "100px";
-      const ratio = (box.clientWidth * 0.94) / text.scrollWidth;
-      const size = 100 * ratio;
-      box.style.setProperty("--logo-fs", `${size}px`);
-      box.style.setProperty("--logo-h", `${size * 0.98}px`);
-      text.style.fontSize = "";
-      if (window.ScrollTrigger) ScrollTrigger.refresh();
-    };
-    fit();
-    window.addEventListener("resize", fit);
+    const lengths = strokes.map((p) => p.getTotalLength());
+    strokes.forEach((p, i) => {
+      p.style.strokeDasharray = `${lengths[i]} ${lengths[i]}`;
+      p.style.strokeDashoffset = lengths[i];
+    });
 
-    if (!animate || !window.ScrollTrigger || window.innerWidth <= 767) return;
-    gsap.fromTo(text, { scaleY: 0.08 }, {
-      scaleY: 1,
-      ease: "none",
-      scrollTrigger: { trigger: box, start: "top bottom", end: "bottom bottom", scrub: 0.4 },
+    // Longer letters take proportionally longer to write.
+    const total = lengths.reduce((a, b) => a + b, 0);
+    const tl = gsap.timeline({
+      scrollTrigger: { trigger: sign, start: "top 95%", end: "bottom bottom", scrub: 0.6 },
+    });
+    let at = 0;
+    strokes.forEach((p, i) => {
+      const d = lengths[i] / total;
+      tl.to(p, { strokeDashoffset: 0, ease: "none", duration: d }, at);
+      at += d * 0.92;
     });
   }
 
