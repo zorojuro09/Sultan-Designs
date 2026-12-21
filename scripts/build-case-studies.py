@@ -232,7 +232,7 @@ def build_page(data, next_data, shell):
         </a>
         <div class="case-footer mono">
           <a href="../projects.html" class="arrow-link"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=omotolanialeje@gmail.com" target="_blank" rel="noreferrer" class="arrow-link"><span data-roll>Start a conversation</span> <span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a href="mailto:omotolanialeje@gmail.com" class="arrow-link"><span data-roll>Start a conversation</span> <span class="arrow" aria-hidden="true">&nearr;</span></a>
         </div>
       </main>'''
     return prefix + main + suffix
