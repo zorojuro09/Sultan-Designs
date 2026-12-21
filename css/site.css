@@ -657,7 +657,7 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
 
 /* Coming-soon project cards: same layout, no link */
 .work-card--soon .work-card__media { position: relative; }
-.work-card--soon .work-card__media img { opacity: 0.55; filter: grayscale(0.35); }
+.work-card__media--logo img { width: 48%; height: auto; max-height: 40%; object-fit: contain; filter: none; }
 .work-card--soon:hover .work-card__media img { transform: none; }
 .work-card__badge {
   position: absolute;
