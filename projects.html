@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
-  <link rel="stylesheet" href="css/site.css?v=5">
+  <link rel="stylesheet" href="css/site.css?v=6">
   <script defer src="js/vendor/gsap.min.js"></script>
   <script defer src="js/vendor/ScrollTrigger.min.js"></script>
   <script defer src="js/vendor/SplitText.min.js"></script>
@@ -50,14 +50,13 @@
   <div class="page">
     <main id="main-content">
     <header class="page-head">
-      <h1 class="page-head__title"><span class="h1" data-split data-immediate>Work</span><span class="page-head__count" aria-label="7 projects">(07)</span></h1>
+      <h1 class="page-head__title"><span class="h1" data-split data-immediate>Work</span></h1>
       <div class="page-head__row">
         <p class="lead" data-lines>Product interfaces, web experiences and ideas, each one designed to make something complicated feel easy.</p>
         <div class="filters mono" role="group" aria-label="Filter projects">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">All<sup>7</sup></button>
-          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile apps<sup>4</sup></button>
-          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web design<sup>3</sup></button>
-          <button class="filter" type="button" data-filter="live" aria-pressed="false">Live<sup>1</sup></button>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile apps</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web design</button>
         </div>
       </div>
     </header>
@@ -75,28 +74,6 @@
             <p class="work-card__copy">A shared space for teams to manage roles, organise work and keep conversations connected.</p>
           </div>
         </a>
-        <a class="work-card" href="case-studies/autopulse.html" data-tags="mobile" data-cursor="View AutoPulse">
-          <div class="visual work-card__media hover-shrink" style="--card-bg:#d4e2ef">
-            <span class="visual__curtain" aria-hidden="true"></span>
-            <img src="assets/images/project-autopulse-preview.webp" alt="AutoPulse interface preview" width="532" height="1100" decoding="async">
-          </div>
-          <div class="work-card__meta">
-            <h2 class="work-card__title h3">AutoPulse</h2>
-            <p class="work-card__tags mono muted">Mobility / Mobile app</p>
-            <p class="work-card__copy">An app that helps car owners track servicing, repairs and vehicle health.</p>
-          </div>
-        </a>
-        <a class="work-card" href="https://lochcreatives.com" target="_blank" rel="noopener noreferrer" data-tags="web live" data-cursor="Visit site">
-          <div class="visual work-card__media work-card__media--cover hover-shrink loch-media" style="--card-bg:#d9d9d9">
-            <span class="visual__curtain" aria-hidden="true"></span>
-            <img src="assets/images/loch%20section%203.png" alt="" width="774" height="1240" loading="lazy" decoding="async"><img src="assets/images/loch%20section%202.png" alt="" width="774" height="1240" loading="lazy" decoding="async"><img src="assets/images/loch%20section%201.png" alt="" width="774" height="1240" loading="lazy" decoding="async">
-          </div>
-          <div class="work-card__meta">
-            <h2 class="work-card__title h3">Loch <span class="sr-only">(opens the live site)</span></h2>
-            <p class="work-card__tags mono muted">SaaS / Live website &nearr;</p>
-            <p class="work-card__copy">A website for a SaaS product, from the hero and story to the waitlist. Designed and shipped.</p>
-          </div>
-        </a>
         <a class="work-card" href="case-studies/hikaru.html" data-tags="web" data-cursor="View Hikaru">
           <div class="visual work-card__media hover-shrink work-card__media--video" style="--card-bg:#efefef">
             <span class="visual__curtain" aria-hidden="true"></span>
@@ -108,39 +85,28 @@
             <p class="work-card__copy">A skincare storefront that helps people explore products and find the right fit for their routine.</p>
           </div>
         </a>
-        <a class="work-card" href="case-studies/voxpilot.html" data-tags="web" data-cursor="View VoxPilot">
-          <div class="visual work-card__media hover-shrink work-card__media--web" style="--card-bg:#ddd2ec">
+        <div class="work-card work-card--soon" data-tags="mobile">
+          <div class="visual work-card__media work-card__media--logo" style="--card-bg:#e4e4e4">
             <span class="visual__curtain" aria-hidden="true"></span>
-            <img src="assets/images/project-voxpilot-preview.webp" alt="VoxPilot interface preview" width="1120" height="696" loading="lazy" decoding="async">
+            <img src="assets/images/bundl-wordmark.svg" alt="Bundl logo" width="352" height="120" loading="lazy" decoding="async">
+            <span class="work-card__badge mono">Coming soon</span>
           </div>
           <div class="work-card__meta">
-            <h2 class="work-card__title h3">VoxPilot</h2>
-            <p class="work-card__tags mono muted">AI / Landing page</p>
-            <p class="work-card__copy">A landing page for an AI meeting assistant that keeps teams focused on the conversation, not the notes.</p>
+            <h2 class="work-card__title h3">Bundl</h2>
+            <p class="work-card__tags mono muted">Shopping / Mobile app</p>
           </div>
-        </a>
-        <a class="work-card" href="case-studies/wvlk.html" data-tags="mobile" data-cursor="View WVLK">
-          <div class="visual work-card__media hover-shrink" style="--card-bg:#cfe4d8">
+        </div>
+        <div class="work-card work-card--soon" data-tags="web">
+          <div class="visual work-card__media work-card__media--logo" style="--card-bg:#e4e4e4">
             <span class="visual__curtain" aria-hidden="true"></span>
-            <img src="assets/images/project-wvlk-preview.webp" alt="WVLK interface preview" width="532" height="1100" loading="lazy" decoding="async">
+            <img src="assets/images/loch-logo.svg" alt="Loch logo" width="88" height="37" loading="lazy" decoding="async">
+            <span class="work-card__badge mono">Coming soon</span>
           </div>
           <div class="work-card__meta">
-            <h2 class="work-card__title h3">WVLK</h2>
-            <p class="work-card__tags mono muted">Fitness / Home screen</p>
-            <p class="work-card__copy">A walking app concept that makes daily goals more motivating through progress and social challenges.</p>
+            <h2 class="work-card__title h3">Loch</h2>
+            <p class="work-card__tags mono muted">SaaS / Website</p>
           </div>
-        </a>
-        <a class="work-card" href="case-studies/lyrics.html" data-tags="mobile" data-cursor="View Lyrics">
-          <div class="visual work-card__media hover-shrink" style="--card-bg:#ddd0e6">
-            <span class="visual__curtain" aria-hidden="true"></span>
-            <img src="assets/images/project-lyrics-preview.webp" alt="Lyrics interface preview" width="532" height="1100" loading="lazy" decoding="async">
-          </div>
-          <div class="work-card__meta">
-            <h2 class="work-card__title h3">Lyrics</h2>
-            <p class="work-card__tags mono muted">Music / Mobile interface</p>
-            <p class="work-card__copy">A focused lyrics view that lets the words take centre stage without getting in the way of the music.</p>
-          </div>
-        </a>
+        </div>
       </div>
       <div class="empty-state" data-empty hidden>
         <p class="h3">Nothing here yet.</p>

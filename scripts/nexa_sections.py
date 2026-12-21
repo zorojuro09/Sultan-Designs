@@ -29,7 +29,7 @@ def bullet_list(items, css_class='nexa-list'):
 def render_nexa_research():
     data = load_structure()
     study = data['research']
-    topics = ''.join(f'<li><span class="nexa-index" aria-hidden="true">{i:02}</span><div><h4>{h(t["title"])}</h4><p>{h(t["question"])}</p></div></li>' for i, t in enumerate(study['topics'], 1))
+    topics = ''.join(f'<li><div><h4>{h(t["title"])}</h4><p>{h(t["question"])}</p></div></li>' for i, t in enumerate(study['topics'], 1))
     groups = []
     for group in study.get('findings', []):
         stats = ''.join(f'''<li class="nexa-stat" style="--value:{int(s['value'])}">
@@ -89,7 +89,7 @@ def render_nexa_structure():
             children = ''.join(f'<li>{h(child)}</li>' for child in group.get('children', []))
             groups.append(f'<li><strong>{h(group["name"])}</strong>' + (f'<ul>{children}</ul>' if children else '') + '</li>')
         branches.append(f'''<details class="nexa-branch" open>
-          <summary><span class="nexa-index" aria-hidden="true">{i:02}</span><span>{h(branch['name'])}</span><span class="nexa-branch__toggle" aria-hidden="true"></span></summary>
+          <summary><span>{h(branch['name'])}</span><span class="nexa-branch__toggle" aria-hidden="true"></span></summary>
           <div class="nexa-branch__body"><p>{h(branch['purpose'])}</p><ul class="nexa-tree">{''.join(groups)}</ul></div>
         </details>''')
     tabs, panels = [], []
@@ -101,10 +101,10 @@ def render_nexa_structure():
             note = f'<p class="nexa-route-note"><span>Along the way</span> {h(track["note"])}</p>' if track.get('note') else ''
             routes.append(f'<div class="nexa-flow-track"><h5>{h(track["title"])}</h5>{route(track["steps"], track["title"], track.get("outcomes"))}{note}</div>')
         panels.append(f'''<section id="flow-{h(slug)}" class="nexa-flow-panel" data-flow-panel="{h(slug)}" aria-labelledby="flow-heading-{h(slug)}">
-          <header class="nexa-flow-panel__header"><span class="nexa-index" aria-hidden="true">{i + 1:02}</span><div><h4 id="flow-heading-{h(slug)}">{h(journey['title'])}</h4><p>{h(journey['description'])}</p></div></header>
+          <header class="nexa-flow-panel__header"><div><h4 id="flow-heading-{h(slug)}">{h(journey['title'])}</h4><p>{h(journey['description'])}</p></div></header>
           {''.join(routes)}
         </section>''')
-    taskflows = ''.join(f'''<div class="nexa-flow-track"><h5><span class="nexa-index" aria-hidden="true">{i:02}</span> {h(flow['title'])}</h5>{route(flow['steps'], flow['title'])}</div>''' for i, flow in enumerate(data.get('taskflows', []), 1))
+    taskflows = ''.join(f'''<div class="nexa-flow-track"><h5>{h(flow['title'])}</h5>{route(flow['steps'], flow['title'])}</div>''' for i, flow in enumerate(data.get('taskflows', []), 1))
     return f'''
       <div class="case-prose"><p>With the needs clear, the next step was deciding where everything lives and how people move between those places.</p></div>
       <section class="nexa-study-block" id="architecture" aria-labelledby="architecture-heading">
@@ -148,10 +148,9 @@ def render_nexa_screens(config):
           <a class="nexa-screen__image" href="{h(url)}" target="_blank" rel="noopener" aria-label="View NEXA screen {number:02} at full size (opens in a new tab)">
             <img src="{h(url)}" alt="NEXA interface screen {number:02}" width="{config['width']}" height="{config['height']}" loading="lazy" decoding="async">
           </a>
-          <p class="nexa-full-screen-label mono">Screen {number:02}</p>
         </li>''')
     return f'''<section class="case-section nexa-full-showcase" id="all-screens" aria-labelledby="all-screens-heading">
-      <p class="case-section__label mono" data-mono>07 / All screens</p>
+      <p class="case-section__label mono" data-mono>All screens</p>
       <h2 class="h3" id="all-screens-heading" data-lines>The complete experience.</h2>
       <div class="case-prose"><p>Explore all {len(screens)} screens, from onboarding and workspace setup to conversations, meetings and settings. Select any screen to view it at full size.</p></div>
       <ol class="nexa-screen-grid nexa-full-screen-grid" aria-label="All NEXA screens in sequence">{''.join(screens)}</ol>
