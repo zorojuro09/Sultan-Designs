@@ -13,8 +13,8 @@
 .about-intro { row-gap: 2.5rem; align-items: start; }
 .about-intro__portrait {
   grid-column: 1 / span 3;
-  aspect-ratio: 160 / 244;
-  max-width: 16rem;
+  aspect-ratio: 1 / 1;
+  max-width: 20rem;
 }
 .about-intro__portrait img { object-fit: cover; }
 .about-intro__copy {
@@ -87,7 +87,7 @@
 }
 
 @media (max-width: 767px) {
-  .about-intro__portrait { grid-column: 1 / span 6; max-width: 12rem; }
+  .about-intro__portrait { grid-column: 1 / -1; max-width: 16rem; }
   .about-intro__copy { grid-column: 1 / -1; }
   .facts__item { grid-column: 1 / -1; }
   .exp__head, .exp__body { grid-column: 1 / -1; }
