@@ -668,3 +668,5 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   background: var(--bg);
   color: var(--ink);
 }
+.work-card__media--video video { width: 100%; height: 100%; object-fit: contain; transition: transform 0.9s var(--ease-out); }
+.work-card:hover .work-card__media--video video { transform: scale(1.04); }
