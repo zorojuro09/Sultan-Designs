@@ -8,10 +8,10 @@ from html import escape
 from urllib.parse import quote
 import json
 import re
-from nexa_sections import render_nexa_approach, render_nexa_screens
+from nexa_sections import render_nexa_research, render_nexa_structure, render_nexa_screens
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ['nexa', 'autopulse', 'wvlk', 'lyrics', 'hikaru', 'voxpilot']
+ORDER = ['nexa', 'hikaru', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
 PREVIEWS = {
     'nexa': 'project-nexa-preview.webp',
     'autopulse': 'project-autopulse-preview.webp',
@@ -88,7 +88,9 @@ def render_media(slug, media):
         if actual.suffix.lower() in ['.mp4', '.webm']:
             content = f'<video controls preload="metadata" playsinline aria-label="{h(media["title"])}"><source src="{h(url)}">Your browser does not support this video.</video>'
         else:
-            content = f'<img src="{h(url)}" alt="{h(media.get("caption", media["title"]))}" loading="lazy" decoding="async">'
+            content = f'<img src="{h(url)}" alt="{h(media.get("alt", media.get("caption", media["title"])))}" loading="lazy" decoding="async">'
+            if media.get('frame') == 'scroll':
+                content = f'<div class="case-media__scroll" tabindex="0" data-lenis-prevent aria-label="{h(media["title"])}, scrollable">{content}</div>'
     else:
         kind = 'Video' if expected.suffix.lower() in ['.mp4', '.webm'] else 'Image'
         icon = '<svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>'
@@ -109,13 +111,17 @@ def list_details(items, css_class, numbered=False):
 
 def foundations(data):
     parts = []
-    if data.get('typography'):
-        parts.append('<div><h3>Typography</h3><p>' + h(' · '.join(data['typography'])) + '</p></div>')
     # Show colour tokens only when confirmed from an original style guide.
     colors = [c for c in data.get('palette', []) if data.get('paletteConfirmed') and re.fullmatch(r'#[0-9a-fA-F]{6}', c.get('value', ''))]
     if colors:
-        swatches = ''.join(f'<li><i style="background:{h(c["value"])}" aria-hidden="true"></i><span>{h(c["label"])}</span></li>' for c in colors)
-        parts.append(f'<div><h3>Colour palette</h3><ul class="case-swatches">{swatches}</ul></div>')
+        swatches = ''.join(f'<li><i style="background:{h(c["value"])}" aria-hidden="true"></i><span>{h(c["label"])}</span><span>{h(c["value"].upper())}</span></li>' for c in colors)
+        parts.append(f'<div class="case-foundations__colour"><h3>Colour</h3><ul class="case-swatches">{swatches}</ul></div>')
+    if data.get('typography'):
+        if data.get('typeSpecimens'):
+            specimens = ''.join(f'<li><span class="case-type__name" style="font-family:{h(t["stack"])}">{h(t["name"])}</span><span class="case-type__sample" style="font-family:{h(t["stack"])}">Aa Bb Cc 123</span><span class="case-type__use">{h(t["use"])}</span></li>' for t in data['typeSpecimens'])
+            parts.append(f'<div class="case-foundations__type"><h3>Typography</h3><ul class="case-type">{specimens}</ul></div>')
+        else:
+            parts.append('<div><h3>Typography</h3><p>' + h(' · '.join(data['typography'])) + '</p></div>')
     return '<div class="case-foundations">' + ''.join(parts) + '</div>' if parts else ''
 
 
@@ -130,11 +136,13 @@ def build_page(data, next_data, shell):
     prefix, suffix = shell
     prefix = prefix.replace('<title>Work | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
     prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
-    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=3">', prefix)
+    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=4">', prefix)
     prefix = prefix.replace('<body class="page-work">', f'<body class="page-case" style="--case-accent:{accent};--case-surface:{surface}">')
     prefix = prefix.replace('</head>', '  <script src="js/case-study-outline.js?v=1" defer></script>\n</head>')
+    if data.get('headLinks'):
+        prefix = prefix.replace('</head>', '  ' + '\n  '.join(data['headLinks']) + '\n</head>')
     if slug == 'nexa':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=2">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=3">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -153,10 +161,38 @@ def build_page(data, next_data, shell):
     web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot'] else ''
     tools = ' · '.join(data['tools']) if data['tools'] else 'Desktop web'
     tools_label = 'Tools' if data['tools'] else 'Format'
-    approach = render_nexa_approach() if slug == 'nexa' else list_details(data['process'], 'case-process', numbered=True)
-    approach_links = '<a class="nexa-toc-detail" href="#research">Research</a><a class="nexa-toc-detail" href="#architecture">Architecture</a><a class="nexa-toc-detail" href="#user-flows">User flows</a>' if slug == 'nexa' else ''
-    full_screens = render_nexa_screens(data['fullScreenGallery']) if slug == 'nexa' and data.get('fullScreenGallery') else ''
-    full_screens_link = '<a href="#all-screens"><span aria-hidden="true">06</span> All screens</a>' if full_screens else ''
+    is_nexa = slug == 'nexa'
+    full_screens = render_nexa_screens(data['fullScreenGallery']) if is_nexa and data.get('fullScreenGallery') else ''
+    sections = [('overview', 'Overview', '01 / Overview', 'The project.', f'<div class="case-prose">{paragraphs(data["overview"])}</div>{audience}'),
+                ('challenge', 'Challenge', '02 / The challenge', problem['title'], f'<div class="case-prose">{paragraphs(problem["paragraphs"])}</div>{points}{list_details(data["goals"], "case-goals", numbered=True)}')]
+    if is_nexa:
+        sections += [('research', 'Research', 'Research', data.get('researchTitle', 'Listening first.'), render_nexa_research()),
+                     ('structure', 'Structure', 'Structure', data.get('structureTitle', 'Organising the conversations.'), render_nexa_structure()),
+                     ('design', 'Design', 'The design', data.get('designTitle', 'The details that make it work.'),
+                      ''.join(render_media(slug, m) for m in overview_media) + f'<div class="case-decisions">{decisions}</div>' + foundations(data) + ''.join(render_media(slug, m) for m in design_media))]
+    else:
+        sections += [('approach', 'Approach', 'The approach', data.get('approachTitle', 'From problem to direction.'), list_details(data['process'], 'case-process', numbered=True) + ''.join(render_media(slug, m) for m in overview_media)),
+                     ('design', 'Design', 'The design', data.get('designTitle', 'The details that make it work.'), f'<div class="case-decisions">{decisions}</div>' + foundations(data) + ''.join(render_media(slug, m) for m in design_media))]
+    sections.append(('reflection', 'Reflection', 'Outcome &amp; reflection', data['outcome']['title'], f'<div class="case-prose">{paragraphs(data["outcome"]["paragraphs"])}{paragraphs(data["reflection"])}</div>'))
+    sub_links = {
+        'research': [('survey', 'Survey'), ('findings', 'Findings'), ('personas', 'Personas')],
+        'structure': [('architecture', 'Architecture'), ('user-flows', 'User flows'), ('task-flows', 'Task flows')],
+    }
+    toc, body = [], []
+    for n, (sid, short, label, title, content) in enumerate(sections, 1):
+        label = label if '/' in label else f'{n:02} / {label}'
+        label = re.sub(r'^\d\d', f'{n:02}', label)
+        toc.append(f'<a href="#{sid}"><span aria-hidden="true">{n:02}</span> {short}</a>')
+        toc += [f'<a class="nexa-toc-detail" href="#{a}">{t}</a>' for a, t in sub_links.get(sid, [])] if is_nexa else []
+        body.append(f'''<section class="case-section" id="{sid}" aria-labelledby="{sid}-heading">
+              <p class="case-section__label mono" data-mono>{label}</p>
+              <h2 class="h3" id="{sid}-heading" data-lines>{h(title)}</h2>
+              {content}
+            </section>''')
+    if full_screens:
+        toc.append(f'<a href="#all-screens"><span aria-hidden="true">{len(sections) + 1:02}</span> All screens</a>')
+    toc_html = '\n              '.join(toc)
+    body_html = '\n            '.join(body)
     main = f'''
       <main id="main-content" class="case-study-main">
         <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
@@ -182,47 +218,11 @@ def build_page(data, next_data, shell):
             <p class="case-toc__label mono">In this case study</p>
             <div class="case-toc__progress" data-reading-progress role="progressbar" aria-label="Case study reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
             <nav class="mono" aria-label="Case study sections">
-              <a href="#overview"><span aria-hidden="true">01</span> Overview</a>
-              <a href="#challenge"><span aria-hidden="true">02</span> Challenge</a>
-              <a href="#approach"><span aria-hidden="true">03</span> Approach</a>
-              {approach_links}
-              <a href="#design"><span aria-hidden="true">04</span> Design</a>
-              <a href="#reflection"><span aria-hidden="true">05</span> Reflection</a>
-              {full_screens_link}
+              {toc_html}
             </nav>
           </aside>
           <div class="case-content">
-            <section class="case-section" id="overview" aria-labelledby="overview-heading">
-              <p class="case-section__label mono" data-mono>01 / Overview</p>
-              <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
-              <div class="case-prose">{paragraphs(data['overview'])}</div>
-              {audience}
-            </section>
-            <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
-              <p class="case-section__label mono" data-mono>02 / The challenge</p>
-              <h2 class="h3" id="challenge-heading" data-lines>{h(problem['title'])}</h2>
-              <div class="case-prose">{paragraphs(problem['paragraphs'])}</div>
-              {points}
-              {list_details(data['goals'], 'case-goals', numbered=True)}
-            </section>
-            <section class="case-section" id="approach" aria-labelledby="approach-heading">
-              <p class="case-section__label mono" data-mono>03 / The approach</p>
-              <h2 class="h3" id="approach-heading" data-lines>{h(data.get('approachTitle', 'From problem to direction.'))}</h2>
-              {approach}
-              {''.join(render_media(slug, m) for m in overview_media)}
-            </section>
-            <section class="case-section" id="design" aria-labelledby="design-heading">
-              <p class="case-section__label mono" data-mono>04 / The design</p>
-              <h2 class="h3" id="design-heading" data-lines>{h(data.get('designTitle', 'The details that make it work.'))}</h2>
-              <div class="case-decisions">{decisions}</div>
-              {foundations(data)}
-              {''.join(render_media(slug, m) for m in design_media)}
-            </section>
-            <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
-              <p class="case-section__label mono" data-mono>05 / Outcome &amp; reflection</p>
-              <h2 class="h3" id="reflection-heading" data-lines>{h(data['outcome']['title'])}</h2>
-              <div class="case-prose">{paragraphs(data['outcome']['paragraphs'])}{paragraphs(data['reflection'])}</div>
-            </section>
+            {body_html}
             {full_screens}
           </div>
         </div>
