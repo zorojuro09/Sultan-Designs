@@ -654,3 +654,17 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
 /* Loch: three website sections side by side */
 .loch-media { display: flex; gap: 0.3rem; padding: 0.3rem; }
 .loch-media img { flex: 1; min-width: 0; height: 100%; object-fit: cover; object-position: top; border-radius: 0.2rem; }
+
+/* Coming-soon project cards: same layout, no link */
+.work-card--soon .work-card__media { position: relative; }
+.work-card--soon .work-card__media img { opacity: 0.55; filter: grayscale(0.35); }
+.work-card--soon:hover .work-card__media img { transform: none; }
+.work-card__badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink);
+}

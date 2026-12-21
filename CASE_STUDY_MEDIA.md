@@ -17,6 +17,14 @@ Research, information architecture and user flows are authored in the page. No i
 
 The complete screen gallery is already included after Outcome & Reflection, using `assets/images/NEXA 1.png` through `assets/images/NEXA 42.png` in numerical order.
 
+## Hikaru
+
+| Import | File | Export guidance |
+| --- | --- | --- |
+| Hikaru in context | `assets/images/case-studies/hikaru/in-context.webp` | Laptop mockup of the homepage. |
+| The full storefront | `assets/images/case-studies/hikaru/desktop-homepage.webp` | Full-length desktop homepage export. |
+| Product discovery in detail | `assets/images/case-studies/hikaru/product-discovery.webp` | Close-up of the browsing sections. |
+
 ## AutoPulse
 
 | Import | File | Export guidance |
@@ -41,14 +49,6 @@ The complete screen gallery is already included after Outcome & Reflection, usin
 | Light and dark lyrics screens | `assets/images/case-studies/lyrics/light-dark-screens.webp` | Import original, readable light and dark screen exports side by side, ideally without device frames or presentation captions. Suggested ratio: 16 / 10. |
 | The reading hierarchy | `assets/images/case-studies/lyrics/lyrics-detail.webp` | Import a close-up export of the lyrics card and playback row, showing the current line, muted surrounding lines, and control spacing. Suggested ratio: 16 / 10. |
 | Following the current line | `assets/images/case-studies/lyrics/lyrics-progression.mp4` | Optional: import a short, silent prototype clip showing the active line advancing and the playback control responding. Suggested ratio: 16 / 10. |
-
-## Hikaru
-
-| Import | File | Export guidance |
-| --- | --- | --- |
-| The full storefront | `assets/images/case-studies/hikaru/desktop-homepage.webp` | Import the clean, full-length desktop homepage export, from navigation to footer, without the surrounding case-study presentation. Suggested ratio: portrait. |
-| Product discovery in detail | `assets/images/case-studies/hikaru/product-discovery.webp` | Import a close-up export showing the product cards and the Cleanser, Moisturiser, Serum and Sunscreen category grid. Suggested ratio: landscape. |
-| The visual foundations | `assets/images/case-studies/hikaru/style-guide.webp` | Import a clean export of the project style guide showing its original colour palette and typography. Keep the labels readable. Suggested ratio: 16 / 10. |
 
 ## VoxPilot
 

@@ -42,16 +42,16 @@
   ],
   "process": [
     {
-      "title": "Frame the experience",
-      "body": "The brief connects product discovery with education and trust. That combination set the direction for the homepage: introduce the brand, help visitors find relevant products, and offer guidance when they are unsure where to start."
+      "title": "Research",
+      "body": "Looked at how people shop for skincare online: what they need to know before buying, which categories they reach for first and what makes a store feel trustworthy. The brief connects product discovery with education and reassurance."
     },
     {
-      "title": "Shape the page",
-      "body": "The final layout introduces the brand first, then alternates browsing sections with focused stories and guidance."
+      "title": "Ideate",
+      "body": "Sketched the order of the homepage around those needs: introduce the brand first, then offer featured products, familiar categories, a focused product story, customer stories and a route for people who are unsure where to start."
     },
     {
-      "title": "Build a consistent visual language",
-      "body": "Repeated product cards, rounded image frames and a restrained rose palette connect the different sections without making them identical."
+      "title": "Design",
+      "body": "Built the page in a restrained rose palette with Cormorant Garamond headings and Manrope for interface text. Repeated product cards and rounded image frames tie the sections together without making them identical."
     }
   ],
   "decisions": [
@@ -84,16 +84,20 @@
   ],
   "palette": [
     {
-      "label": "Dusty rose",
-      "value": "#C18484"
-    },
-    {
       "label": "Deep rose",
       "value": "#754C4C"
     },
     {
+      "label": "Dusty rose",
+      "value": "#C18484"
+    },
+    {
       "label": "Warm neutral",
       "value": "#F8F7F3"
+    },
+    {
+      "label": "Ink",
+      "value": "#000000"
     }
   ],
   "typography": [
@@ -102,28 +106,27 @@
   ],
   "media": [
     {
+      "id": "in-context",
+      "title": "Hikaru in context",
+      "filename": "assets/images/case-studies/hikaru/in-context.webp",
+      "caption": "The storefront on a laptop, the way most visitors first meet it.",
+      "description": "Laptop mockup of the homepage."
+    },
+    {
       "id": "desktop",
       "title": "The full storefront",
-      "description": "Import the clean, full-length desktop homepage export, from navigation to footer, without the surrounding case-study presentation.",
       "filename": "assets/images/case-studies/hikaru/desktop-homepage.webp",
-      "aspect": "portrait",
-      "caption": "The complete homepage, from the brand introduction to product discovery and guidance."
+      "frame": "scroll",
+      "alt": "The full Hikaru homepage: hero, featured products, categories, product story, customer stories, skin-concern search and footer.",
+      "caption": "The complete homepage, from the brand introduction to product discovery and guidance. Scroll inside the frame to see the whole page.",
+      "description": "Full-length desktop homepage export."
     },
     {
       "id": "discovery",
       "title": "Product discovery in detail",
-      "description": "Import a close-up export showing the product cards and the Cleanser, Moisturiser, Serum and Sunscreen category grid.",
       "filename": "assets/images/case-studies/hikaru/product-discovery.webp",
-      "aspect": "landscape",
-      "caption": "A closer look at the browsing sections and product-card hierarchy."
-    },
-    {
-      "id": "style-guide",
-      "title": "The visual foundations",
-      "description": "Import a clean export of the project style guide showing its original colour palette and typography. Keep the labels readable.",
-      "filename": "assets/images/case-studies/hikaru/style-guide.webp",
-      "aspect": "16 / 10",
-      "caption": "The colour and typography direction behind the storefront."
+      "caption": "A closer look at the hero, product cards and the category grid.",
+      "description": "Close-up of the browsing sections."
     }
   ],
   "sourceNotes": [
@@ -134,6 +137,24 @@
     "Audience, design rationale and proposed next steps explain the visible concept; they are not claimed research findings.",
     "Customer quotes, 1000+ Reviews and product reassurance badges appear as interface content. They are not presented as verified customer evidence or product certifications."
   ],
-  "approachTitle": "A page that guides discovery.",
-  "designTitle": "Shopping through familiar routines."
+  "approachTitle": "Research, ideate, design.",
+  "designTitle": "Shopping through familiar routines.",
+  "paletteConfirmed": true,
+  "typeSpecimens": [
+    {
+      "name": "Cormorant Garamond",
+      "stack": "'Cormorant Garamond', Georgia, serif",
+      "use": "Headings and editorial moments"
+    },
+    {
+      "name": "Manrope",
+      "stack": "Manrope, 'Helvetica Neue', Arial, sans-serif",
+      "use": "Navigation, product details and buttons"
+    }
+  ],
+  "headLinks": [
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>",
+    "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Manrope:wght@500&amp;display=swap\">"
+  ]
 }
