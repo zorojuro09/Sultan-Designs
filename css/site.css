@@ -602,6 +602,7 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
 .filter sup { font-size: 0.7em; margin-left: 0.15em; }
 
 .empty-state { padding: 4rem 0; text-align: center; display: grid; gap: 1rem; justify-items: center; }
+.empty-state[hidden] { display: none; }
 
 /* ---------------------------------------------------------------------
    Responsive

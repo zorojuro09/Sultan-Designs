@@ -11,6 +11,7 @@ import re
 from nexa_sections import render_nexa_research, render_nexa_structure, render_nexa_screens
 
 ROOT = Path(__file__).resolve().parents[1]
+FEATURED = ['nexa', 'hikaru']
 ORDER = ['nexa', 'hikaru', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
 PREVIEWS = {
     'nexa': 'project-nexa-preview.webp',
@@ -68,7 +69,7 @@ def render_media(slug, media):
               <a class="nexa-screen__image" href="{h(url)}" target="_blank" rel="noopener" aria-label="View {h(screen['title'])} screen at full size (opens in a new tab)">
                 <img src="{h(url)}" alt="{h(screen['alt'])}" width="{screen['width']}" height="{screen['height']}" loading="lazy" decoding="async">
               </a>
-              <figcaption><h4><span aria-hidden="true">{i:02}</span>{h(screen['title'])}</h4><p>{h(screen['caption'])}</p></figcaption>
+              <figcaption><h4>{h(screen['title'])}</h4><p>{h(screen['caption'])}</p></figcaption>
             </figure>''')
         return f'''<section class="nexa-screen-showcase" id="media-{h(slug_id(media['id']))}" data-media-slot="{h(slug_id(media['id']))}" aria-labelledby="{h(heading_id)}">
           <header><h3 id="{h(heading_id)}">{h(media['title'])}</h3><p>{h(media['caption'])} Select a screen to view it at full size.</p></header>
@@ -101,7 +102,7 @@ def render_media(slug, media):
 def list_details(items, css_class, numbered=False):
     rows = []
     for i, item in enumerate(items, 1):
-        number = f'<span class="{css_class}__number" aria-hidden="true">{i:02}</span>' if numbered else ''
+        number = ''
         if css_class == 'case-process':
             rows.append(f'<li>{number}<div><h3>{h(item["title"])}</h3><p>{h(item["body"])}</p></div></li>')
         else:
@@ -136,13 +137,13 @@ def build_page(data, next_data, shell):
     prefix, suffix = shell
     prefix = prefix.replace('<title>Work | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
     prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
-    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=4">', prefix)
+    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=5">', prefix)
     prefix = prefix.replace('<body class="page-work">', f'<body class="page-case" style="--case-accent:{accent};--case-surface:{surface}">')
     prefix = prefix.replace('</head>', '  <script src="js/case-study-outline.js?v=1" defer></script>\n</head>')
     if data.get('headLinks'):
         prefix = prefix.replace('</head>', '  ' + '\n  '.join(data['headLinks']) + '\n</head>')
     if slug == 'nexa':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=3">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=4">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -180,9 +181,8 @@ def build_page(data, next_data, shell):
     }
     toc, body = [], []
     for n, (sid, short, label, title, content) in enumerate(sections, 1):
-        label = label if '/' in label else f'{n:02} / {label}'
-        label = re.sub(r'^\d\d', f'{n:02}', label)
-        toc.append(f'<a href="#{sid}"><span aria-hidden="true">{n:02}</span> {short}</a>')
+        label = re.sub(r'^\d\d / ', '', label)
+        toc.append(f'<a href="#{sid}">{short}</a>')
         toc += [f'<a class="nexa-toc-detail" href="#{a}">{t}</a>' for a, t in sub_links.get(sid, [])] if is_nexa else []
         body.append(f'''<section class="case-section" id="{sid}" aria-labelledby="{sid}-heading">
               <p class="case-section__label mono" data-mono>{label}</p>
@@ -190,7 +190,7 @@ def build_page(data, next_data, shell):
               {content}
             </section>''')
     if full_screens:
-        toc.append(f'<a href="#all-screens"><span aria-hidden="true">{len(sections) + 1:02}</span> All screens</a>')
+        toc.append('<a href="#all-screens">All screens</a>')
     toc_html = '\n              '.join(toc)
     body_html = '\n            '.join(body)
     main = f'''
@@ -249,7 +249,9 @@ def main():
     manifest = ['# Case-study media import list', '', 'The existing phone and laptop previews are already on the pages. The slots below are for original high-resolution exports, rather than the long reference boards.', '', 'Use 1600–2400 px-wide image exports or 2× exports of your frames. Keep full desktop-page exports at their natural height. SVG is useful for diagrams with small text. Optional walkthroughs can be short, silent MP4 or WebM recordings.', '', 'Save each export at the listed path. PNG, JPG, SVG and WebP images with the same filename stem are also accepted. MP4/WebM are accepted for walkthroughs. Then run `python scripts/build-case-studies.py` to replace the placeholders. The build leaves missing media as intentional placeholders.', '']
     for i, data in enumerate(pages):
         assert data['slug'] == ORDER[i]
-        output = build_page(data, pages[(i + 1) % len(pages)], shell)
+        featured = [pg for pg in pages if pg['slug'] in FEATURED]
+        loop = featured if data['slug'] in FEATURED else pages
+        output = build_page(data, loop[(loop.index(data) + 1) % len(loop)], shell)
         (folder / f'{data["slug"]}.html').write_text(output, encoding='utf-8', newline='\n')
         manifest += [f'## {data["name"]}', '', '| Import | File | Export guidance |', '| --- | --- | --- |']
         if data['slug'] == 'nexa':
