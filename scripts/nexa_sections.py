@@ -29,7 +29,6 @@ def bullet_list(items, css_class='nexa-list'):
 def render_nexa_research():
     data = load_structure()
     study = data['research']
-    topics = ''.join(f'<li><div><h4>{h(t["title"])}</h4><p>{h(t["question"])}</p></div></li>' for i, t in enumerate(study['topics'], 1))
     groups = []
     for group in study.get('findings', []):
         stats = ''.join(f'''<li class="nexa-stat" style="--value:{int(s['value'])}">
@@ -43,7 +42,6 @@ def render_nexa_research():
         initial = h(persona['name'][:1])
         personas.append(f'''<article class="nexa-persona">
           <header><span class="nexa-persona__avatar" aria-hidden="true">{initial}</span><div><h4>{h(persona['name'])}</h4><p>{h(persona['role'])}</p></div></header>
-          <p class="nexa-persona__meta">{h(' · '.join(persona.get('meta', [])))}</p>
           <dl>
             <div><dt>Behaviour</dt><dd>{bullet_list(persona['behaviour'])}</dd></div>
             <div><dt>Goals</dt><dd>{bullet_list(persona['goals'])}</dd></div>
@@ -51,26 +49,19 @@ def render_nexa_research():
           </dl>
         </article>''')
     return f'''
-      <div class="case-prose"><p>A short survey showed how small teams already communicate, where their tools get in the way and what they wish those tools did instead.</p></div>
       <section class="nexa-study-block" id="survey" aria-labelledby="survey-heading">
         <p class="nexa-kicker mono">Survey</p>
         <h3 id="survey-heading">Start with how teams work.</h3>
         <div class="nexa-study-overview">
           <div class="nexa-study-count"><strong>{study['participants']}</strong><span class="mono">Participants</span></div>
-          <div class="nexa-study-context"><p>{h(study['audience'])}</p><dl><div><dt>Method</dt><dd>{h(study['method'])}</dd></div><div><dt>Focus</dt><dd>{h(study['focus'])}</dd></div></dl></div>
+          <div class="nexa-study-context"><dl><div><dt>Method</dt><dd>{h(study['method'])}</dd></div><div><dt>Focus</dt><dd>{h(study['focus'])}</dd></div></dl></div>
         </div>
-        <h4 class="nexa-small-heading">What the survey asked about</h4>
-        <ol class="nexa-research-topics">{topics}</ol>
       </section>
       <section class="nexa-study-block" id="findings" aria-labelledby="findings-heading">
         <p class="nexa-kicker mono">Findings</p>
         <h3 id="findings-heading">Busy tools, scattered conversations.</h3>
         <div class="nexa-findings">{''.join(groups)}</div>
         <p class="nexa-caption">Share of survey respondents, rounded.</p>
-        <div class="nexa-needs">
-          <div><h4 class="nexa-small-heading">What people need</h4>{bullet_list(study.get('needs', []), 'nexa-list nexa-list--arrows')}</div>
-          <div><h4 class="nexa-small-heading">Where they get stuck</h4>{bullet_list(study.get('challenges', []), 'nexa-list nexa-list--arrows')}</div>
-        </div>
       </section>
       <section class="nexa-study-block" id="personas" aria-labelledby="personas-heading">
         <p class="nexa-kicker mono">Personas</p>
@@ -106,7 +97,6 @@ def render_nexa_structure():
         </section>''')
     taskflows = ''.join(f'''<div class="nexa-flow-track"><h5>{h(flow['title'])}</h5>{route(flow['steps'], flow['title'])}</div>''' for i, flow in enumerate(data.get('taskflows', []), 1))
     return f'''
-      <div class="case-prose"><p>With the needs clear, the next step was deciding where everything lives and how people move between those places.</p></div>
       <section class="nexa-study-block" id="architecture" aria-labelledby="architecture-heading">
         <p class="nexa-kicker mono">Information architecture</p>
         <h3 id="architecture-heading">A place for every conversation.</h3>
@@ -129,7 +119,6 @@ def render_nexa_structure():
       <section class="nexa-study-block" id="task-flows" aria-labelledby="task-flows-heading">
         <p class="nexa-kicker mono">Task flows</p>
         <h3 id="task-flows-heading">The two most common jobs, step by step.</h3>
-        <p class="nexa-intro">Each everyday job is five steps from opening the app.</p>
         <div class="nexa-taskflows">{taskflows}</div>
       </section>
     '''
@@ -152,6 +141,5 @@ def render_nexa_screens(config):
     return f'''<section class="case-section nexa-full-showcase" id="all-screens" aria-labelledby="all-screens-heading">
       <p class="case-section__label mono" data-mono>All screens</p>
       <h2 class="h3" id="all-screens-heading" data-lines>The complete experience.</h2>
-      <div class="case-prose"><p>Explore all {len(screens)} screens, from onboarding and workspace setup to conversations, meetings and settings. Select any screen to view it at full size.</p></div>
       <ol class="nexa-screen-grid nexa-full-screen-grid" aria-label="All NEXA screens in sequence">{''.join(screens)}</ol>
     </section>'''

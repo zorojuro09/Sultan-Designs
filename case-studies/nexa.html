@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
   <link rel="stylesheet" href="../css/site.css?v=10">
-  <link rel="stylesheet" href="../css/case-study.css?v=5">
+  <link rel="stylesheet" href="../css/case-study.css?v=6">
   <script defer src="../js/vendor/gsap.min.js"></script>
   <script defer src="../js/vendor/ScrollTrigger.min.js"></script>
   <script defer src="../js/vendor/SplitText.min.js"></script>
@@ -23,7 +23,7 @@
   <script defer src="../js/vendor/lenis.min.js"></script>
   <script defer src="../js/site.js?v=3"></script>
   <script src="../js/case-study-outline.js?v=1" defer></script>
-  <link rel="stylesheet" href="../css/nexa-study.css?v=4">
+  <link rel="stylesheet" href="../css/nexa-study.css?v=5">
   <script src="../js/nexa-study.js?v=1" defer></script>
 </head>
 <body class="page-case" style="--case-accent:#347ac3;--case-surface:#eef2f6">
@@ -59,10 +59,8 @@
         <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
         <header class="case-hero">
           <div class="case-hero__intro">
-            <p class="case-eyebrow mono" data-mono>Collaboration &mdash; Mobile app concept · 6 weeks</p>
             <h1 class="h1" data-split data-immediate>NEXA</h1>
             <p class="case-tagline lead" data-lines>A calmer place for teams to stay connected.</p>
-            <p class="case-summary" data-lines>A mobile workspace concept that brings company structure, team conversations and everyday collaboration into one organized experience.</p>
           </div>
           <figure class="case-hero__media visual">
             <span class="visual__curtain" aria-hidden="true"></span>
@@ -82,13 +80,7 @@
               <a href="#overview">Overview</a>
               <a href="#challenge">Challenge</a>
               <a href="#research">Research</a>
-              <a class="nexa-toc-detail" href="#survey">Survey</a>
-              <a class="nexa-toc-detail" href="#findings">Findings</a>
-              <a class="nexa-toc-detail" href="#personas">Personas</a>
               <a href="#structure">Structure</a>
-              <a class="nexa-toc-detail" href="#architecture">Architecture</a>
-              <a class="nexa-toc-detail" href="#user-flows">User flows</a>
-              <a class="nexa-toc-detail" href="#task-flows">Task flows</a>
               <a href="#design">Design</a>
               <a href="#reflection">Reflection</a>
               <a href="#all-screens">All screens</a>
@@ -98,27 +90,24 @@
             <section class="case-section" id="overview" aria-labelledby="overview-heading">
               <p class="case-section__label mono" data-mono>Overview</p>
               <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
-              <div class="case-prose"><p>NEXA is a team management app concept designed to make workplace communication easier to navigate. It brings departments, workspaces, direct messages and company settings together, with a clearer home screen and a visible Focus control.</p><p>The project covers research, personas, information architecture, task flows, wireframes and final interface designs. Its central question is how to help people stay connected without making every conversation compete for their attention.</p></div><div class="case-audience"><h3>Who it’s for</h3><ul><li>Employees who move between team channels and direct conversations throughout the day.</li><li>Team leads who coordinate work, organize members and onboard new colleagues.</li><li>Students, interns and professionals working in small to mid-size teams.</li></ul></div>
+              <div class="case-prose"><p>NEXA is a team management app concept designed to make workplace communication easier to navigate. It brings departments, workspaces, direct messages and company settings together, with a clearer home screen and a visible Focus control.</p></div><div class="case-audience"><h3>Who it’s for</h3><ul><li>Employees who move between team channels and direct conversations throughout the day.</li><li>Team leads who coordinate work, organize members and onboard new colleagues.</li><li>Students, interns and professionals working in small to mid-size teams.</li></ul></div>
             </section>
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
               <p class="case-section__label mono" data-mono>The challenge</p>
               <h2 class="h3" id="challenge-heading" data-lines>When every message needs attention.</h2>
-              <div class="case-prose"><p>Crowded channels, fragmented conversations and frequent notifications make workplace messaging harder to follow. People need to find the right conversation quickly, while team leads need a clear way to organise members and workspaces.</p></div><ul class="case-points"><li>Messages and threads become difficult to find in busy channels.</li><li>Deep menu structures make switching between conversations and teams harder.</li><li>Company, department and workspace relationships can feel unclear.</li><li>Notifications from multiple channels interrupt focused work.</li></ul><ol class="case-goals"><li><h3>Make structure visible</h3><p>Separate company-wide conversations, departments, workspaces and direct messages so people can understand where a discussion belongs.</p></li><li><h3>Protect attention</h3><p>Explore a calmer interface and a Focus feature that helps users manage interruptions without losing access to their team.</p></li><li><h3>Keep common actions close</h3><p>Give messaging, meeting scheduling and workspace switching clear routes from the main experience.</p></li></ol>
+              <div class="case-prose"><p>Crowded channels, fragmented conversations and frequent notifications make workplace messaging harder to follow. People need to find the right conversation quickly, while team leads need a clear way to organise members and workspaces.</p></div><ol class="case-goals"><li><h3>Make structure visible</h3><p>Separate company-wide conversations, departments, workspaces and direct messages so people can understand where a discussion belongs.</p></li><li><h3>Protect attention</h3><p>Explore a calmer interface and a Focus feature that helps users manage interruptions without losing access to their team.</p></li><li><h3>Keep common actions close</h3><p>Give messaging, meeting scheduling and workspace switching clear routes from the main experience.</p></li></ol>
             </section>
             <section class="case-section" id="research" aria-labelledby="research-heading">
               <p class="case-section__label mono" data-mono>Research</p>
               <h2 class="h3" id="research-heading" data-lines>Listening first.</h2>
               
-      <div class="case-prose"><p>A short survey showed how small teams already communicate, where their tools get in the way and what they wish those tools did instead.</p></div>
       <section class="nexa-study-block" id="survey" aria-labelledby="survey-heading">
         <p class="nexa-kicker mono">Survey</p>
         <h3 id="survey-heading">Start with how teams work.</h3>
         <div class="nexa-study-overview">
           <div class="nexa-study-count"><strong>25</strong><span class="mono">Participants</span></div>
-          <div class="nexa-study-context"><p>Students, interns and professionals working in small to mid-size teams.</p><dl><div><dt>Method</dt><dd>Google Form survey</dd></div><div><dt>Focus</dt><dd>Everyday team communication</dd></div></dl></div>
+          <div class="nexa-study-context"><dl><div><dt>Method</dt><dd>Google Form survey</dd></div><div><dt>Focus</dt><dd>Everyday team communication</dd></div></dl></div>
         </div>
-        <h4 class="nexa-small-heading">What the survey asked about</h4>
-        <ol class="nexa-research-topics"><li><div><h4>Current tools</h4><p>Which communication tools are people already using?</p></div></li><li><div><h4>Communication frequency</h4><p>How often do people connect with their team?</p></div></li><li><div><h4>Messaging challenges</h4><p>Where does using a messaging tool become difficult?</p></div></li><li><div><h4>Productivity features</h4><p>Which features would make collaboration easier?</p></div></li><li><div><h4>Devices &amp; habits</h4><p>How do devices and everyday usage habits shape the experience?</p></div></li></ol>
       </section>
       <section class="nexa-study-block" id="findings" aria-labelledby="findings-heading">
         <p class="nexa-kicker mono">Findings</p>
@@ -161,17 +150,12 @@
               <p>want a Focus mode that pauses distracting notifications</p>
             </li></ul></div></div>
         <p class="nexa-caption">Share of survey respondents, rounded.</p>
-        <div class="nexa-needs">
-          <div><h4 class="nexa-small-heading">What people need</h4><ul class="nexa-list nexa-list--arrows"><li>An organised system that separates company, departments, workspaces and direct messages.</li><li>A calm, minimal environment that helps people focus on work.</li><li>Easy movement between conversations, channels and departments.</li></ul></div>
-          <div><h4 class="nexa-small-heading">Where they get stuck</h4><ul class="nexa-list nexa-list--arrows"><li>Messages and threads are hard to find in crowded channels.</li><li>Too many menu layers make it hard to switch between chats, settings and teams.</li><li>Company → department → workspace structures are difficult to manage.</li><li>Constant pings from multiple channels reduce focus and productivity.</li></ul></div>
-        </div>
       </section>
       <section class="nexa-study-block" id="personas" aria-labelledby="personas-heading">
         <p class="nexa-kicker mono">Personas</p>
         <h3 id="personas-heading">Two people, two kinds of pressure.</h3>
         <div class="nexa-personas"><article class="nexa-persona">
           <header><span class="nexa-persona__avatar" aria-hidden="true">E</span><div><h4>Emily</h4><p>The team lead</p></div></header>
-          <p class="nexa-persona__meta">Team lead / manager · Lagos</p>
           <dl>
             <div><dt>Behaviour</dt><dd><ul class="nexa-list"><li>Spends 3–5 hours a day in messaging apps coordinating tasks.</li></ul></dd></div>
             <div><dt>Goals</dt><dd><ul class="nexa-list"><li>A tool where the whole team can be onboarded easily.</li></ul></dd></div>
@@ -179,7 +163,6 @@
           </dl>
         </article><article class="nexa-persona">
           <header><span class="nexa-persona__avatar" aria-hidden="true">S</span><div><h4>Sultan</h4><p>The distracted employee</p></div></header>
-          <p class="nexa-persona__meta">Employee · Lagos</p>
           <dl>
             <div><dt>Behaviour</dt><dd><ul class="nexa-list"><li>Spends 5+ hours a day in messaging apps for work.</li><li>Switches between WhatsApp and Teams for social and work chats.</li></ul></dd></div>
             <div><dt>Goals</dt><dd><ul class="nexa-list"><li>A simple way to stay connected with coworkers.</li><li>Less noise and fewer distractions.</li><li>Chats, calls and notifications in one app.</li></ul></dd></div>
@@ -193,7 +176,6 @@
               <p class="case-section__label mono" data-mono>Structure</p>
               <h2 class="h3" id="structure-heading" data-lines>Organising the conversations.</h2>
               
-      <div class="case-prose"><p>With the needs clear, the next step was deciding where everything lives and how people move between those places.</p></div>
       <section class="nexa-study-block" id="architecture" aria-labelledby="architecture-heading">
         <p class="nexa-kicker mono">Information architecture</p>
         <h3 id="architecture-heading">A place for every conversation.</h3>
@@ -240,7 +222,6 @@
       <section class="nexa-study-block" id="task-flows" aria-labelledby="task-flows-heading">
         <p class="nexa-kicker mono">Task flows</p>
         <h3 id="task-flows-heading">The two most common jobs, step by step.</h3>
-        <p class="nexa-intro">Each everyday job is five steps from opening the app.</p>
         <div class="nexa-taskflows"><div class="nexa-flow-track"><h5>Send a quick message to a colleague</h5><ol class="nexa-route" style="--route-steps:5" aria-label="Send a quick message to a colleague"><li><span>Open NEXA</span></li><li><span>Tap the DM icon</span></li><li><span>Choose a contact</span></li><li><span>Type the message</span></li><li><span>Press Send</span></li></ol></div><div class="nexa-flow-track"><h5>Schedule a meeting</h5><ol class="nexa-route" style="--route-steps:5" aria-label="Schedule a meeting"><li><span>Open the Home screen</span></li><li><span>Tap the + button</span></li><li><span>Tap “Schedule a meeting”</span></li><li><span>Fill in the time and details</span></li><li><span>Tap Save</span></li></ol></div></div>
       </section>
     
@@ -249,7 +230,7 @@
               <p class="case-section__label mono" data-mono>The design</p>
               <h2 class="h3" id="design-heading" data-lines>A workspace with clearer routes.</h2>
               <section class="nexa-screen-showcase" id="media-wireframe-sequence" data-media-slot="wireframe-sequence" aria-labelledby="nexa-wireframe-sequence-heading">
-          <header><h3 id="nexa-wireframe-sequence-heading">From wireframes to structure</h3><p>Wireframes establish the hierarchy and main routes before visual detail is added. Select a screen to view it at full size.</p></header>
+          <header><h3 id="nexa-wireframe-sequence-heading">From wireframes to structure</h3><p>Wireframes establish the hierarchy and main routes before visual detail is added.</p></header>
           <div class="nexa-screen-grid"><figure class="nexa-screen">
               <a class="nexa-screen__image" href="../assets/images/NEXA%20HOME%20WIREFRAME.png" target="_blank" rel="noopener" aria-label="View Home screen at full size (opens in a new tab)">
                 <img src="../assets/images/NEXA%20HOME%20WIREFRAME.png" alt="NEXA Home wireframe showing direct message previews, department groups and a create action." width="548" height="1134" loading="lazy" decoding="async">
@@ -272,7 +253,7 @@
               <figcaption><h4>Settings</h4><p>Related controls sit in clear groups, with account actions at the end.</p></figcaption>
             </figure></div>
         </section><div class="case-decisions"><div class="case-decision"><h3>A home screen organized around people and teams</h3><p>Direct contacts sit above department and workspace groups. This hierarchy gives frequent personal conversations a short route while keeping broader company structure visible.</p></div><div class="case-decision"><h3>Focus stays within reach</h3><p>The Focus control appears in the main headers rather than being buried in preferences. Its placement treats attention as an everyday need and makes the proposed feature easy to discover while working.</p></div><div class="case-decision"><h3>A stable set of main destinations</h3><p>Home, DMs, Notifications and Settings remain in the bottom navigation. Keeping these destinations consistent gives users a dependable way back from a conversation or administrative task.</p></div><div class="case-decision"><h3>Separate personal preferences from company management</h3><p>The designs distinguish account settings from departments, roles and workspace permissions. This separation supports different responsibilities without asking every employee to navigate company administration.</p></div></div><section class="nexa-screen-showcase" id="media-key-screens" data-media-slot="key-screens" aria-labelledby="nexa-key-screens-heading">
-          <header><h3 id="nexa-key-screens-heading">The main experience</h3><p>Four main destinations, connected by a consistent bottom navigation. Select a screen to view it at full size.</p></header>
+          <header><h3 id="nexa-key-screens-heading">The main experience</h3><p>Four main destinations, connected by a consistent bottom navigation.</p></header>
           <div class="nexa-screen-grid"><figure class="nexa-screen">
               <a class="nexa-screen__image" href="../assets/images/NEXA%20HOME.png" target="_blank" rel="noopener" aria-label="View Home screen at full size (opens in a new tab)">
                 <img src="../assets/images/NEXA%20HOME.png" alt="NEXA Home screen with direct message previews, team channels, integrations and a create action." width="498" height="1031" loading="lazy" decoding="async">
@@ -299,12 +280,11 @@
             <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
               <p class="case-section__label mono" data-mono>Outcome &amp; reflection</p>
               <h2 class="h3" id="reflection-heading" data-lines>A complete interface direction</h2>
-              <div class="case-prose"><p>The design output includes onboarding, workspace setup, direct and channel messaging, meeting scheduling, notifications and settings. Together, these screens show how a more structured communication experience could work.</p><p>A useful next step would be testing whether new users can identify the right department or workspace and send a first message without guidance.</p><p>Focus behavior would also need validation: which interruptions should pause, which should remain visible, and how should users understand the difference?</p></div>
+              <div class="case-prose"><p>A useful next step would be testing whether new users can identify the right department or workspace and send a first message without guidance.</p><p>Focus behavior would also need validation: which interruptions should pause, which should remain visible, and how should users understand the difference?</p></div>
             </section>
             <section class="case-section nexa-full-showcase" id="all-screens" aria-labelledby="all-screens-heading">
       <p class="case-section__label mono" data-mono>All screens</p>
       <h2 class="h3" id="all-screens-heading" data-lines>The complete experience.</h2>
-      <div class="case-prose"><p>Explore all 42 screens, from onboarding and workspace setup to conversations, meetings and settings. Select any screen to view it at full size.</p></div>
       <ol class="nexa-screen-grid nexa-full-screen-grid" aria-label="All NEXA screens in sequence"><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%201.png" target="_blank" rel="noopener" aria-label="View NEXA screen 01 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%201.png" alt="NEXA interface screen 01" width="303" height="658" loading="lazy" decoding="async">

@@ -72,7 +72,7 @@ def render_media(slug, media):
               <figcaption><h4>{h(screen['title'])}</h4><p>{h(screen['caption'])}</p></figcaption>
             </figure>''')
         return f'''<section class="nexa-screen-showcase" id="media-{h(slug_id(media['id']))}" data-media-slot="{h(slug_id(media['id']))}" aria-labelledby="{h(heading_id)}">
-          <header><h3 id="{h(heading_id)}">{h(media['title'])}</h3><p>{h(media['caption'])} Select a screen to view it at full size.</p></header>
+          <header><h3 id="{h(heading_id)}">{h(media['title'])}</h3><p>{h(media['caption'])}</p></header>
           <div class="nexa-screen-grid">{''.join(screens)}</div>
         </section>'''
     rel, expected = media_path(slug, media)
@@ -96,7 +96,7 @@ def render_media(slug, media):
         kind = 'Video' if expected.suffix.lower() in ['.mp4', '.webm'] else 'Image'
         icon = '<svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>'
         content = f'<div class="case-media__placeholder">{icon}<span class="case-eyebrow">{kind} placeholder</span><strong>{h(media["title"])}</strong></div>'
-    return f'<figure class="case-media" id="media-{h(media_id)}" data-media-slot="{h(media_id)}">{content}<figcaption>{h(media.get("caption", media["title"]))}</figcaption></figure>'
+    return f'<figure class="case-media" id="media-{h(media_id)}" data-media-slot="{h(media_id)}">{content}</figure>'
 
 
 def list_details(items, css_class, numbered=False):
@@ -137,13 +137,13 @@ def build_page(data, next_data, shell):
     prefix, suffix = shell
     prefix = prefix.replace('<title>Work | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
     prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
-    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=5">', prefix)
+    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=6">', prefix)
     prefix = prefix.replace('<body class="page-work">', f'<body class="page-case" style="--case-accent:{accent};--case-surface:{surface}">')
     prefix = prefix.replace('</head>', '  <script src="js/case-study-outline.js?v=1" defer></script>\n</head>')
     if data.get('headLinks'):
         prefix = prefix.replace('</head>', '  ' + '\n  '.join(data['headLinks']) + '\n</head>')
     if slug == 'nexa':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=4">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -157,15 +157,14 @@ def build_page(data, next_data, shell):
     if data.get('audience'):
         audience = '<div class="case-audience"><h3>Who it\u2019s for</h3><ul>' + ''.join(f'<li>{h(a)}</li>' for a in data['audience']) + '</ul></div>'
     problem = data['problem']
-    points = '<ul class="case-points">' + ''.join(f'<li>{h(p)}</li>' for p in problem.get('points', [])) + '</ul>' if problem.get('points') else ''
     decisions = ''.join(f'<div class="case-decision"><h3>{h(d["title"])}</h3><p>{h(d["body"])}</p></div>' for d in data['decisions'])
     web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot'] else ''
     tools = ' · '.join(data['tools']) if data['tools'] else 'Desktop web'
     tools_label = 'Tools' if data['tools'] else 'Format'
     is_nexa = slug == 'nexa'
     full_screens = render_nexa_screens(data['fullScreenGallery']) if is_nexa and data.get('fullScreenGallery') else ''
-    sections = [('overview', 'Overview', '01 / Overview', 'The project.', f'<div class="case-prose">{paragraphs(data["overview"])}</div>{audience}'),
-                ('challenge', 'Challenge', '02 / The challenge', problem['title'], f'<div class="case-prose">{paragraphs(problem["paragraphs"])}</div>{points}{list_details(data["goals"], "case-goals", numbered=True)}')]
+    sections = [('overview', 'Overview', '01 / Overview', 'The project.', f'<div class="case-prose">{paragraphs(data["overview"][:1])}</div>{audience}'),
+                ('challenge', 'Challenge', '02 / The challenge', problem['title'], f'<div class="case-prose">{paragraphs(problem["paragraphs"])}</div>{list_details(data["goals"], "case-goals", numbered=True)}')]
     if is_nexa:
         sections += [('research', 'Research', 'Research', data.get('researchTitle', 'Listening first.'), render_nexa_research()),
                      ('structure', 'Structure', 'Structure', data.get('structureTitle', 'Organising the conversations.'), render_nexa_structure()),
@@ -174,7 +173,7 @@ def build_page(data, next_data, shell):
     else:
         sections += [('approach', 'Approach', 'The approach', data.get('approachTitle', 'From problem to direction.'), list_details(data['process'], 'case-process', numbered=True) + ''.join(render_media(slug, m) for m in overview_media)),
                      ('design', 'Design', 'The design', data.get('designTitle', 'The details that make it work.'), f'<div class="case-decisions">{decisions}</div>' + foundations(data) + ''.join(render_media(slug, m) for m in design_media))]
-    sections.append(('reflection', 'Reflection', 'Outcome &amp; reflection', data['outcome']['title'], f'<div class="case-prose">{paragraphs(data["outcome"]["paragraphs"])}{paragraphs(data["reflection"])}</div>'))
+    sections.append(('reflection', 'Reflection', 'Outcome &amp; reflection', data['outcome']['title'], f'<div class="case-prose">{paragraphs(data["reflection"])}</div>'))
     sub_links = {
         'research': [('survey', 'Survey'), ('findings', 'Findings'), ('personas', 'Personas')],
         'structure': [('architecture', 'Architecture'), ('user-flows', 'User flows'), ('task-flows', 'Task flows')],
@@ -183,7 +182,6 @@ def build_page(data, next_data, shell):
     for n, (sid, short, label, title, content) in enumerate(sections, 1):
         label = re.sub(r'^\d\d / ', '', label)
         toc.append(f'<a href="#{sid}">{short}</a>')
-        toc += [f'<a class="nexa-toc-detail" href="#{a}">{t}</a>' for a, t in sub_links.get(sid, [])] if is_nexa else []
         body.append(f'''<section class="case-section" id="{sid}" aria-labelledby="{sid}-heading">
               <p class="case-section__label mono" data-mono>{label}</p>
               <h2 class="h3" id="{sid}-heading" data-lines>{h(title)}</h2>
@@ -198,10 +196,8 @@ def build_page(data, next_data, shell):
         <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
         <header class="case-hero">
           <div class="case-hero__intro">
-            <p class="case-eyebrow mono" data-mono>{h(data['category'])} &mdash; {h(data['scope'])}</p>
             <h1 class="h1" data-split data-immediate>{h(data['name'])}</h1>
             <p class="case-tagline lead" data-lines>{h(data['tagline'])}</p>
-            <p class="case-summary" data-lines>{h(data['summary'])}</p>
           </div>
           <figure class="case-hero__media visual{web_class}">
             <span class="visual__curtain" aria-hidden="true"></span>
