@@ -252,3 +252,23 @@
 @media (prefers-reduced-motion: reduce) {
   .case-toc nav a { transition: none; transform: none; }
 }
+
+/* Optional heading + intro that opens a group of media */
+.case-media__head { margin-top: clamp(5rem, 9vw, 8rem); }
+.case-media__head h3 {
+  margin: 0 0 1rem;
+  font-family: var(--font-display);
+  font-stretch: 62%;
+  font-weight: 800;
+  font-size: clamp(1.9rem, 3vw, 2.8rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+.case-media__head p { max-width: 40rem; margin: 0; color: var(--muted); font-size: 1.05rem; line-height: 1.65; }
+.case-media__head + .case-media { margin-top: 2.5rem; }
+.case-media__head + .case-foundations { margin-top: 2.5rem; }
+.case-media + .case-media { margin-top: 1.25rem; }
+.case-hero__media--bleed { padding: 0; overflow: hidden; }
+.case-hero__media--bleed img,
+.case-hero__media--web.case-hero__media--bleed img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+@media (max-width: 767px) { .case-hero__media--bleed, .case-hero__media--web.case-hero__media--bleed { height: 20rem; padding: 0; } }
