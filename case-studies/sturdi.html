@@ -23,6 +23,7 @@
   <script defer src="../js/vendor/lenis.min.js"></script>
   <script defer src="../js/site.js?v=3"></script>
   <script src="../js/case-study-outline.js?v=1" defer></script>
+  <link rel="stylesheet" href="../css/sturdi-study.css?v=1">
 </head>
 <body class="page-case" style="--case-accent:#1d4ed8;--case-surface:#f6f7f9">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -78,7 +79,12 @@
               <a href="#overview">Overview</a>
               <a href="#challenge">Challenge</a>
               <a href="#approach">Approach</a>
-              <a href="#design">Design</a>
+              <a href="#before-after">Before &amp; after</a>
+              <a href="#structure">Structure</a>
+              <a href="#sending-money">Sending money</a>
+              <a href="#decisions">Decisions</a>
+              <a href="#style-guide">Style guide</a>
+              <a href="#screens">Screens</a>
             </nav>
           </aside>
           <div class="case-content">
@@ -90,17 +96,173 @@
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
               <p class="case-section__label mono" data-mono>The challenge</p>
               <h2 class="h3" id="challenge-heading" data-lines>One app, too much on the screen.</h2>
-              <div class="case-prose"><p>Putting banking, loans and advice together saves people from juggling apps. It also makes it easy to put too much on the screen.</p></div><ol class="case-goals"><li><h3>Too much to read</h3><p>My first version repeated labels, statuses and helper text on nearly every card.</p></li><li><h3>Loans feel like paperwork</h3><p>Rates, terms and documents come at you before you know if you even qualify.</p></li><li><h3>New users get stuck</h3><p>With no money and no credit score yet, much of the app is empty or locked.</p></li></ol>
+              <div class="case-prose"><p>Putting banking, loans and advice together saves people from juggling apps. It also makes it easy to put too much on the screen.</p></div><ul class="st-problems"><li class="st-problem">
+                  <img class="st-problem__icon" src="../assets/images/case-studies/sturdi/3d-search.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+                  <h3>Too much to read</h3>
+                  <p>My first version repeated labels, statuses and helper text on nearly every card.</p>
+                </li><li class="st-problem">
+                  <img class="st-problem__icon" src="../assets/images/case-studies/sturdi/3d-receipt.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+                  <h3>Loans feel like paperwork</h3>
+                  <p>Rates, terms and documents come at you before you know if you even qualify.</p>
+                </li><li class="st-problem">
+                  <img class="st-problem__icon" src="../assets/images/case-studies/sturdi/3d-lock.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+                  <h3>New users get stuck</h3>
+                  <p>With no money and no credit score yet, much of the app is empty or locked.</p>
+                </li></ul>
             </section>
             <section class="case-section" id="approach" aria-labelledby="approach-heading">
               <p class="case-section__label mono" data-mono>The approach</p>
               <h2 class="h3" id="approach-heading" data-lines>What I aimed for.</h2>
               <ol class="case-process"><li><div><h3>Show the one thing that matters</h3><p>Each screen leads with a single number, question or action.</p></div></li><li><div><h3>Say less</h3><p>Short titles in everyday words, and no text that repeats what’s already visible.</p></div></li><li><div><h3>Always give a next step</h3><p>Empty, locked and error screens tell people what to do.</p></div></li></ol>
             </section>
-            <section class="case-section" id="design" aria-labelledby="design-heading">
-              <p class="case-section__label mono" data-mono>The design</p>
-              <h2 class="h3" id="design-heading" data-lines>Calmer, one screen at a time.</h2>
-              <header class="case-media__head"><h3>Before and after</h3><p>I kept the features and changed what each screen puts first.</p></header><figure class="case-media" id="media-before-after-home" data-media-slot="before-after-home"><img src="../assets/images/case-studies/sturdi/before-after-home.webp" alt="Home screen before and after. The balance now leads the screen; the loan, credit score and shortcuts follow as separate, simpler cards." loading="lazy" decoding="async"></figure><figure class="case-media" id="media-before-after-usd-card" data-media-slot="before-after-usd-card"><img src="../assets/images/case-studies/sturdi/before-after-usd-card.webp" alt="USD card screen before and after. The balance moved onto the card itself, and the month’s spending is now a single number." loading="lazy" decoding="async"></figure><header class="case-media__head"><h3>How it’s organised</h3><p>Five tabs, one for each job. The dollar card is one tap away on Home, so it doesn’t need a tab of its own.</p></header><figure class="case-media" id="media-structure" data-media-slot="structure"><img src="../assets/images/case-studies/sturdi/structure.webp" alt="Sitemap: onboarding leads to five tabs: Home, Wallet, Credit, Advisory and Profile." loading="lazy" decoding="async"></figure><header class="case-media__head"><h3>Sending money</h3><p>Five steps, one decision at a time. The name shows up before the amount, so you know it’s the right person.</p></header><figure class="case-media" id="media-send-money" data-media-slot="send-money"><img src="../assets/images/case-studies/sturdi/send-money-flow.webp" alt="Five screens: pick a person, choose an amount, check it, enter your PIN, done." loading="lazy" decoding="async"></figure><header class="case-media__head"><h3>Design decisions</h3><p>Four choices that shaped the final design.</p></header><figure class="case-media" id="media-decision-wallet" data-media-slot="decision-wallet"><img src="../assets/images/case-studies/sturdi/decision-wallet.webp" alt="A wallet that looks like one: your card peeks out of a stitched pocket, and your balance sits on the front. One tap switches it from naira to dollars." loading="lazy" decoding="async"></figure><figure class="case-media" id="media-decision-loans" data-media-slot="decision-loans"><img src="../assets/images/case-studies/sturdi/decision-loans.webp" alt="Find out first, fill forms later: four quick questions tell you what you could borrow. Documents only come up once you’ve picked an offer." loading="lazy" decoding="async"></figure><figure class="case-media" id="media-decision-usd-card" data-media-slot="decision-usd-card"><img src="../assets/images/case-studies/sturdi/decision-usd-card.webp" alt="A card you’re in charge of: the dollar card has its own dark space, so it’s clear which money you’re spending. When it’s frozen, the whole card turns icy." loading="lazy" decoding="async"></figure><figure class="case-media" id="media-decision-no-dead-ends" data-media-slot="decision-no-dead-ends"><img src="../assets/images/case-studies/sturdi/decision-no-dead-ends.webp" alt="No dead ends: when there’s nothing to show, or the answer is no, the screen explains why and offers something useful to do." loading="lazy" decoding="async"></figure><header class="case-media__head"><h3>Style guide</h3><p>Blue leads, soft colours sort things into groups, and there are no shadows. White cards on light grey do that work.</p></header><div class="case-foundations"><div class="case-foundations__colour"><h3>Colour</h3><ul class="case-swatches"><li><i style="background:#1D4ED8" aria-hidden="true"></i><span>Blue</span><span>#1D4ED8</span></li><li><i style="background:#1533A0" aria-hidden="true"></i><span>Deep blue</span><span>#1533A0</span></li><li><i style="background:#0F172A" aria-hidden="true"></i><span>Ink</span><span>#0F172A</span></li><li><i style="background:#F6F7F9" aria-hidden="true"></i><span>Light grey</span><span>#F6F7F9</span></li><li><i style="background:#DBEAFE" aria-hidden="true"></i><span>Sky</span><span>#DBEAFE</span></li><li><i style="background:#C7F0D2" aria-hidden="true"></i><span>Mint</span><span>#C7F0D2</span></li><li><i style="background:#FDE9A9" aria-hidden="true"></i><span>Sun</span><span>#FDE9A9</span></li><li><i style="background:#DDD6FE" aria-hidden="true"></i><span>Lilac</span><span>#DDD6FE</span></li><li><i style="background:#FFD6CC" aria-hidden="true"></i><span>Peach</span><span>#FFD6CC</span></li></ul></div></div><figure class="case-media" id="media-style-guide" data-media-slot="style-guide"><img src="../assets/images/case-studies/sturdi/style-details.webp" alt="Plus Jakarta Sans type, Hugeicons, Apple emoji and Memoji, and components: USD cards, inputs, buttons, keypad and tab bar." loading="lazy" decoding="async"></figure><header class="case-media__head"><h3>More screens</h3></header><figure class="case-media" id="media-more-screens" data-media-slot="more-screens"><div class="case-media__scroll" tabindex="0" data-lenis-prevent aria-label="More screens, scrollable"><img src="../assets/images/case-studies/sturdi/more-screens.webp" alt="Further Sturdi screens: onboarding, verification, home states, notifications, add money, wallet, send, convert, credit, loan application, USD card and advisory." loading="lazy" decoding="async"></div></figure>
+            <section class="case-section" id="before-after" aria-labelledby="before-after-heading">
+              <p class="case-section__label mono" data-mono>Before &amp; after</p>
+              <h2 class="h3" id="before-after-heading" data-lines>Same features, new order.</h2>
+              <div class="case-prose"><p>I kept the features and changed what each screen puts first.</p></div><div class="st-compares"><div class="st-compare">
+                <div class="st-compare__text">
+                  <h3>Home</h3>
+                  <p>The balance now leads the screen. The loan, credit score and shortcuts follow as separate, simpler cards.</p>
+                </div>
+                <div class="st-stage" style="--stage:#DBEAFE">
+                  <figure><figcaption class="mono">Before</figcaption><img class="st-phone" src="../assets/images/case-studies/sturdi/ba-home-before.webp" alt="Home screen before the redesign" width="640" height="1164" loading="lazy" decoding="async"></figure>
+                  <figure><figcaption class="mono">After</figcaption><img class="st-phone" src="../assets/images/case-studies/sturdi/ba-home-after.webp" alt="Home screen after the redesign" width="640" height="1164" loading="lazy" decoding="async"></figure>
+                </div>
+              </div><div class="st-compare">
+                <div class="st-compare__text">
+                  <h3>USD card</h3>
+                  <p>The balance moved onto the card itself, and the month’s spending is now a single number.</p>
+                </div>
+                <div class="st-stage" style="--stage:#DDD6FE">
+                  <figure><figcaption class="mono">Before</figcaption><img class="st-phone" src="../assets/images/case-studies/sturdi/ba-usd-before.webp" alt="USD card screen before the redesign" width="640" height="1164" loading="lazy" decoding="async"></figure>
+                  <figure><figcaption class="mono">After</figcaption><img class="st-phone" src="../assets/images/case-studies/sturdi/ba-usd-after.webp" alt="USD card screen after the redesign" width="640" height="1164" loading="lazy" decoding="async"></figure>
+                </div>
+              </div></div>
+            </section>
+            <section class="case-section" id="structure" aria-labelledby="structure-heading">
+              <p class="case-section__label mono" data-mono>Structure</p>
+              <h2 class="h3" id="structure-heading" data-lines>How it’s organised.</h2>
+              <div class="case-prose"><p>Five tabs, one for each job. The dollar card is one tap away on Home, so it doesn’t need a tab of its own.</p></div><div class="st-tree" role="group" aria-label="App structure">
+                <p class="st-tree__root">Onboarding</p>
+                <ul class="st-tree__tabs"><li class="st-tree__tab">
+                  <p class="st-tree__name">Home</p>
+                  <ul><li>Balances</li><li>Loan balance</li><li>USD card</li><li>Notifications</li></ul>
+                </li><li class="st-tree__tab">
+                  <p class="st-tree__name">Wallet</p>
+                  <ul><li>Add money</li><li>Send money</li><li>Convert</li><li>Transactions</li></ul>
+                </li><li class="st-tree__tab">
+                  <p class="st-tree__name">Credit</p>
+                  <ul><li>Credit score</li><li>Eligibility quiz</li><li>Loan offers</li><li>Application</li></ul>
+                </li><li class="st-tree__tab">
+                  <p class="st-tree__name">Advisory</p>
+                  <ul><li>Topics</li><li>Top advisors</li></ul>
+                </li><li class="st-tree__tab">
+                  <p class="st-tree__name">Profile</p>
+                  <ul><li>Your details</li><li>Security</li><li>App settings</li></ul>
+                </li></ul>
+              </div>
+            </section>
+            <section class="case-section" id="sending-money" aria-labelledby="sending-money-heading">
+              <p class="case-section__label mono" data-mono>Key flow</p>
+              <h2 class="h3" id="sending-money-heading" data-lines>Sending money.</h2>
+              <div class="case-prose"><p>Five steps, one decision at a time. The name shows up before the amount, so you know it’s the right person.</p></div><ol class="st-flow"><li class="st-flow__step">
+                  <img class="st-screen" src="../assets/images/case-studies/sturdi/flow-1.webp" alt="Pick a person" width="520" height="1151" loading="lazy" decoding="async">
+                  <p class="mono">Pick a person</p>
+                </li><li class="st-flow__step">
+                  <img class="st-screen" src="../assets/images/case-studies/sturdi/flow-2.webp" alt="Choose an amount" width="520" height="1151" loading="lazy" decoding="async">
+                  <p class="mono">Choose an amount</p>
+                </li><li class="st-flow__step">
+                  <img class="st-screen" src="../assets/images/case-studies/sturdi/flow-3.webp" alt="Check it" width="520" height="1151" loading="lazy" decoding="async">
+                  <p class="mono">Check it</p>
+                </li><li class="st-flow__step">
+                  <img class="st-screen" src="../assets/images/case-studies/sturdi/flow-4.webp" alt="Enter your PIN" width="520" height="1151" loading="lazy" decoding="async">
+                  <p class="mono">Enter your PIN</p>
+                </li><li class="st-flow__step">
+                  <img class="st-screen" src="../assets/images/case-studies/sturdi/flow-5.webp" alt="Done" width="520" height="1151" loading="lazy" decoding="async">
+                  <p class="mono">Done</p>
+                </li></ol>
+            </section>
+            <section class="case-section" id="decisions" aria-labelledby="decisions-heading">
+              <p class="case-section__label mono" data-mono>Design decisions</p>
+              <h2 class="h3" id="decisions-heading" data-lines>Four choices that shaped it.</h2>
+              <div class="st-decisions"><div class="st-decision">
+                <div class="st-decision__text">
+                  <h3>A wallet that looks like one</h3>
+                  <p>Your card peeks out of a stitched pocket, and your balance sits on the front. One tap switches it from naira to dollars.</p>
+                </div>
+                <div class="st-stage" style="--stage:#DBEAFE">
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-wallet-1.webp" alt="Wallet in naira" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-wallet-2.webp" alt="Wallet switched to dollars" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                </div>
+              </div><div class="st-decision st-decision--flip">
+                <div class="st-decision__text">
+                  <h3>Find out first, fill forms later</h3>
+                  <p>Four quick questions tell you what you could borrow. Documents only come up once you’ve picked an offer.</p>
+                </div>
+                <div class="st-stage" style="--stage:#FDE9A9">
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-loans-1.webp" alt="Eligibility quiz: what’s the loan for?" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-loans-2.webp" alt="Eligibility result: you can borrow up to ₦1,500,000" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                </div>
+              </div><div class="st-decision">
+                <div class="st-decision__text">
+                  <h3>A card you’re in charge of</h3>
+                  <p>The dollar card has its own dark space, so it’s clear which money you’re spending. When it’s frozen, the whole card turns icy.</p>
+                </div>
+                <div class="st-stage" style="--stage:#24324D">
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-usd-card-1.webp" alt="USD card" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-usd-card-2.webp" alt="USD card, frozen" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                </div>
+              </div><div class="st-decision st-decision--flip">
+                <div class="st-decision__text">
+                  <h3>No dead ends</h3>
+                  <p>When there’s nothing to show, or the answer is no, the screen explains why and offers something useful to do.</p>
+                </div>
+                <div class="st-stage" style="--stage:#C7F0D2">
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-no-dead-ends-1.webp" alt="Home for a new user with an empty balance and a way to unlock loans" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                  <figure><img class="st-phone" src="../assets/images/case-studies/sturdi/dec-no-dead-ends-2.webp" alt="Not eligible yet: what held you back and how to qualify" width="640" height="1200" loading="lazy" decoding="async"></figure>
+                </div>
+              </div></div>
+            </section>
+            <section class="case-section" id="style-guide" aria-labelledby="style-guide-heading">
+              <p class="case-section__label mono" data-mono>Style guide</p>
+              <h2 class="h3" id="style-guide-heading" data-lines>Blue leads, no shadows.</h2>
+              <div class="case-prose"><p>Soft colours sort things into groups, and white cards on light grey do the work that shadows usually do.</p></div><div class="st-style">
+                <ul class="st-swatches st-swatches--main"><li class="st-swatch st-swatch--big is-dark" style="background:#1D4ED8"><span>Blue</span><span class="mono">#1D4ED8</span></li><li class="st-swatch st-swatch--big is-dark" style="background:#1533A0"><span>Deep blue</span><span class="mono">#1533A0</span></li><li class="st-swatch st-swatch--big is-dark" style="background:#0F172A"><span>Ink</span><span class="mono">#0F172A</span></li><li class="st-swatch st-swatch--big" style="background:#F6F7F9"><span>Light grey</span><span class="mono">#F6F7F9</span></li><li class="st-swatch st-swatch--big" style="background:#FFFFFF"><span>White</span><span class="mono">#FFFFFF</span></li></ul>
+                <ul class="st-swatches st-swatches--soft"><li class="st-swatch" style="background:#DBEAFE"><span>Sky</span><span class="mono">#DBEAFE</span></li><li class="st-swatch" style="background:#C7F0D2"><span>Mint</span><span class="mono">#C7F0D2</span></li><li class="st-swatch" style="background:#FDE9A9"><span>Sun</span><span class="mono">#FDE9A9</span></li><li class="st-swatch" style="background:#DDD6FE"><span>Lilac</span><span class="mono">#DDD6FE</span></li><li class="st-swatch" style="background:#FFD6CC"><span>Peach</span><span class="mono">#FFD6CC</span></li></ul>
+                <div class="st-style__grid">
+                  <div class="st-card st-type">
+                    <p class="st-type__aa" aria-hidden="true">Aa</p>
+                    <p class="st-type__name">Plus Jakarta Sans</p>
+                    <p class="st-type__note">Regular for reading, Medium for emphasis. Big numbers at 52, titles at 32, body text at 15.</p>
+                  </div>
+                  <div class="st-card st-icons">
+                    <p class="st-card__title">Hugeicons</p>
+                    <img src="../assets/images/case-studies/sturdi/icons.webp" alt="Line icons: home, wallet, credit, chat, card, freeze, search and notifications" width="1080" height="88" loading="lazy" decoding="async">
+                  </div>
+                  <div class="st-card st-emoji">
+                    <p class="st-card__title">Apple emoji and Memoji</p>
+                    <ul><li style="background:#FDE9A9"><img src="../assets/images/case-studies/sturdi/3d-moneybag.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li><li style="background:#C7F0D2"><img src="../assets/images/case-studies/sturdi/3d-plant.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li><li style="background:#DBEAFE"><img src="../assets/images/case-studies/sturdi/3d-globe.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li><li style="background:#DBEAFE"><img src="../assets/images/case-studies/sturdi/3d-ice.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li><li style="background:#DBEAFE"><img src="../assets/images/case-studies/sturdi/3d-mancurly.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li><li style="background:#FDE9A9"><img src="../assets/images/case-studies/sturdi/3d-headscarf.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li><li style="background:#C7F0D2"><img src="../assets/images/case-studies/sturdi/3d-womanhair.webp" alt="" width="160" height="160" loading="lazy" decoding="async"></li></ul>
+                  </div>
+                  <div class="st-card st-components">
+                    <p class="st-card__title">Components</p>
+                    <div class="st-components__cards">
+                      <img src="../assets/images/case-studies/sturdi/card-active.webp" alt="Virtual USD card" width="728" height="432" loading="lazy" decoding="async">
+                      <img src="../assets/images/case-studies/sturdi/card-frozen.webp" alt="Virtual USD card, frozen" width="728" height="432" loading="lazy" decoding="async">
+                    </div>
+                    <div class="st-components__controls">
+                      <span class="st-input"><small>Phone number</small>+234 905 152 4246</span>
+                      <span class="st-input is-error"><small>BVN</small>1499 266 1676</span>
+                      <span class="st-btn">Continue</span>
+                      <span class="st-btn is-off">Continue</span>
+                      <img class="st-components__tabs" src="../assets/images/case-studies/sturdi/tab-bar.webp" alt="Floating tab bar: Home, Wallet, Credit, Advisory, Profile" width="760" height="144" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="case-section" id="screens" aria-labelledby="screens-heading">
+              <p class="case-section__label mono" data-mono>More screens</p>
+              <h2 class="h3" id="screens-heading" data-lines>The rest of the app.</h2>
+              <ul class="st-screens"><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/welcome.webp" alt="Welcome" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/phone-number.webp" alt="Sign up: phone number" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/selfie.webp" alt="Selfie check" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/verifying.webp" alt="Checking your details" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/home-usd.webp" alt="Home in dollars" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/notifications.webp" alt="Notifications" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/fund-wallet.webp" alt="Add money" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/convert.webp" alt="Convert naira and dollars" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/credit.webp" alt="Credit" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/checking.webp" alt="Finding your loan offers" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/loan-sent.webp" alt="Loan application sent" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/card-ready.webp" alt="Your card is ready" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/card-payment.webp" alt="Card payment details" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/card-limits.webp" alt="Card limits" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/advisory.webp" alt="Advisory" width="572" height="1273" loading="lazy" decoding="async"></li><li><img class="st-screen" src="../assets/images/case-studies/sturdi/screens/profile.webp" alt="Profile" width="572" height="1273" loading="lazy" decoding="async"></li></ul>
             </section>
             
           </div>

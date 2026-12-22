@@ -1,0 +1,214 @@
+/* Sturdi case study: hand-built sections (scripts/sturdi_sections.py) */
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../assets/fonts/PlusJakartaSans-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+.page-case { --st-ink: #0f172a; --st-radius: 1.5rem; }
+
+.page-case .case-content h3.st-h,
+.st-problem h3,
+.st-compare__text h3,
+.st-decision__text h3 {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-display);
+  font-stretch: 62%;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+.st-problem p,
+.st-compare__text p,
+.st-decision__text p { margin: 0; color: var(--muted); font-size: 1.05rem; line-height: 1.6; }
+
+/* Challenge cards */
+.st-problems {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: clamp(3.5rem, 6vw, 5rem);
+}
+.st-problem {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 2.4vw, 2.2rem);
+  border-radius: var(--st-radius);
+  background: var(--surface);
+}
+.st-problem__icon { width: 4.5rem; height: 4.5rem; }
+.st-problem h3 { margin-top: clamp(3rem, 6vw, 5rem); font-size: clamp(1.4rem, 2vw, 1.8rem); }
+.st-problem p { font-size: 0.98rem; }
+
+/* Stage: a tinted card with phones rising out of its bottom edge */
+.st-stage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  padding: clamp(2rem, 4vw, 3.5rem) clamp(1.25rem, 4vw, 3.5rem) 0;
+  border-radius: var(--st-radius);
+  background: var(--stage, var(--surface));
+  overflow: hidden;
+}
+.st-stage figure { flex: 0 1 17rem; min-width: 0; margin: 0; }
+.st-stage figcaption { margin-bottom: 1rem; color: var(--st-ink); text-align: center; }
+.st-phone { display: block; width: 100%; height: auto; }
+
+/* Before and after */
+.st-compares { display: grid; gap: clamp(4rem, 7vw, 6rem); margin-top: clamp(3.5rem, 6vw, 5rem); }
+.st-compare { display: grid; gap: 2rem; }
+.st-compare__text { max-width: 34rem; }
+
+/* Structure */
+.st-tree { margin-top: clamp(3.5rem, 6vw, 5rem); }
+.st-tree__root {
+  position: relative;
+  width: max-content;
+  margin: 0 auto;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 500;
+}
+.st-tree__root::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 2rem; background: var(--rule); }
+.st-tree__tabs {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+}
+.st-tree__tabs::before { content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px; background: var(--rule); }
+.st-tree__tab { position: relative; padding: 1.4rem 1.2rem 1.6rem; border-radius: 1.1rem; background: var(--surface); }
+.st-tree__tab::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1px; height: 2rem; background: var(--rule); }
+.st-tree__name { margin-bottom: 1.1rem; font-weight: 500; font-size: 1.05rem; }
+.st-tree__tab ul { display: grid; gap: 0.65rem; }
+.st-tree__tab li { color: var(--muted); font-size: 0.92rem; line-height: 1.3; }
+
+/* Sending money */
+.st-flow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.4vw, 1.25rem);
+  margin-top: clamp(3.5rem, 6vw, 5rem);
+}
+.st-flow__step p { margin-top: 1rem; color: var(--muted); }
+.st-screen { display: block; width: 100%; height: auto; border-radius: clamp(0.8rem, 1.4vw, 1.2rem); }
+
+/* Decisions */
+.st-decisions { display: grid; gap: clamp(4.5rem, 8vw, 7rem); margin-top: clamp(3.5rem, 6vw, 5rem); }
+.st-decision {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4rem);
+}
+.st-decision--flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.st-decision--flip .st-decision__text { order: 2; }
+.st-decision .st-stage figure { flex-basis: 15rem; }
+.st-decision .st-stage figure:last-child { margin-bottom: -3rem; }
+
+/* Style guide */
+.st-style { display: grid; gap: 0.75rem; margin-top: clamp(3.5rem, 6vw, 5rem); color: var(--st-ink); font-family: "Plus Jakarta Sans", var(--font-body); }
+.st-swatches { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; }
+.st-swatch {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.2rem;
+  min-height: 6.5rem;
+  padding: 1rem 1.1rem;
+  border-radius: 1.1rem;
+  font-size: 0.95rem;
+}
+.st-swatch--big { min-height: 10rem; }
+.st-swatch.is-dark { color: #fff; }
+.st-swatch .mono { font-size: 0.68rem; opacity: 0.7; letter-spacing: 0.06em; }
+.st-style__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.75rem;
+}
+.st-card { padding: clamp(1.4rem, 2.4vw, 2rem); border-radius: var(--st-radius); background: #fff; }
+.st-card__title { margin-bottom: 1.4rem; font-weight: 500; }
+.st-type { grid-row: span 2; display: flex; flex-direction: column; justify-content: flex-end; }
+.st-type__aa { margin-bottom: auto; font-size: clamp(6rem, 11vw, 9.5rem); font-weight: 500; line-height: 1; letter-spacing: -0.04em; }
+.st-type__name { margin-top: 2rem; font-size: 1.6rem; font-weight: 500; }
+.st-type__note { max-width: 24rem; margin-top: 0.6rem; color: #475569; font-size: 0.95rem; line-height: 1.55; }
+.st-icons img { width: 100%; max-width: 30rem; height: auto; }
+.st-emoji ul { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.st-emoji li { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 50%; overflow: hidden; }
+.st-emoji img { width: 70%; height: 70%; object-fit: contain; }
+.st-emoji li:nth-child(n+5) img { width: 100%; height: 100%; object-fit: cover; }
+.st-components {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem clamp(1.25rem, 3vw, 2.5rem);
+}
+.st-components .st-card__title { grid-column: 1 / -1; margin-bottom: 0; }
+.st-components__cards { display: grid; gap: 0.75rem; }
+.st-components__cards img { width: 100%; height: auto; }
+.st-components__controls { display: grid; gap: 0.75rem; }
+.st-input {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.65rem 1rem;
+  border: 1.5px solid var(--st-ink);
+  border-radius: 0.9rem;
+  font-size: 0.85rem;
+}
+.st-input small { color: #64748b; font-size: 0.68rem; }
+.st-input.is-error { border-color: #ef4444; }
+.st-btn { display: block; padding: 0.95rem; border-radius: 999px; background: var(--st-ink); color: #fff; font-size: 0.9rem; font-weight: 500; text-align: center; }
+.st-btn.is-off { background: #e2e8f0; color: #64748b; }
+.st-components__tabs { display: block; width: 100%; height: auto; margin-top: 0.75rem; }
+
+/* More screens */
+.st-screens {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.6vw, 1.5rem);
+  margin-top: clamp(3rem, 5vw, 4rem);
+}
+
+@media (max-width: 991px) {
+  .st-problems { grid-template-columns: minmax(0, 1fr); }
+  .st-problem h3 { margin-top: 2rem; }
+  .st-decision, .st-decision--flip { grid-template-columns: minmax(0, 1fr); }
+  .st-decision--flip .st-decision__text { order: 0; }
+  .st-tree__tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .st-tree__tabs::before, .st-tree__tab::before { display: none; }
+  .st-style__grid, .st-components { grid-template-columns: minmax(0, 1fr); }
+  .st-type { grid-row: auto; }
+  .st-swatches { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .st-tree__tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-flow {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: calc(var(--pad) * -1);
+    padding-inline: var(--pad);
+    scroll-padding-inline: var(--pad);
+    scrollbar-width: none;
+  }
+  .st-flow::-webkit-scrollbar { display: none; }
+  .st-flow__step { scroll-snap-align: start; }
+  .st-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-swatch:first-child { grid-column: span 2; }
+  .st-swatch--big { min-height: 7rem; }
+  .st-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-decision .st-stage figure:last-child { margin-bottom: -2rem; }
+}

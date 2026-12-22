@@ -9,6 +9,7 @@ from urllib.parse import quote
 import json
 import re
 from nexa_sections import render_nexa_research, render_nexa_structure, render_nexa_screens
+from sturdi_sections import render_sturdi_sections
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURED = ['nexa', 'hikaru', 'sturdi']
@@ -152,6 +153,8 @@ def build_page(data, next_data, shell):
         prefix = prefix.replace('</head>', '  ' + '\n  '.join(data['headLinks']) + '\n</head>')
     if slug == 'nexa':
         prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
+    if slug == 'sturdi':
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=1">\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -175,7 +178,9 @@ def build_page(data, next_data, shell):
     full_screens = render_nexa_screens(data['fullScreenGallery']) if is_nexa and data.get('fullScreenGallery') else ''
     sections = [('overview', 'Overview', '01 / Overview', 'The project.', f'<div class="case-prose">{paragraphs(data["overview"][:1])}</div>{audience}'),
                 ('challenge', 'Challenge', '02 / The challenge', problem['title'], f'<div class="case-prose">{paragraphs(problem["paragraphs"])}</div>{list_details(data["goals"], "case-goals", numbered=True)}')]
-    if is_nexa:
+    if slug == 'sturdi':
+        sections = render_sturdi_sections(data, list_details, paragraphs)
+    elif is_nexa:
         sections += [('research', 'Research', 'Research', data.get('researchTitle', 'Listening first.'), render_nexa_research()),
                      ('structure', 'Structure', 'Structure', data.get('structureTitle', 'Organising the conversations.'), render_nexa_structure()),
                      ('design', 'Design', 'The design', data.get('designTitle', 'The details that make it work.'),

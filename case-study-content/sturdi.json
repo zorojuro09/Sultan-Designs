@@ -6,7 +6,9 @@
   "summary": "A mobile app for banking, loans and money advice in Nigeria.",
   "role": "UI/UX Designer",
   "scope": "Personal project · Android app",
-  "tools": ["Figma"],
+  "tools": [
+    "Figma"
+  ],
   "overview": [
     "Sturdi puts a naira and dollar wallet, loans, a virtual dollar card and financial advisors in a single app. It’s a personal project: I started from a feature brief, designed a first version, then went back and rebuilt every screen to make it calmer and easier to read."
   ],
@@ -17,43 +19,359 @@
     ]
   },
   "goals": [
-    {"title": "Too much to read", "body": "My first version repeated labels, statuses and helper text on nearly every card."},
-    {"title": "Loans feel like paperwork", "body": "Rates, terms and documents come at you before you know if you even qualify."},
-    {"title": "New users get stuck", "body": "With no money and no credit score yet, much of the app is empty or locked."}
+    {
+      "title": "Too much to read",
+      "body": "My first version repeated labels, statuses and helper text on nearly every card."
+    },
+    {
+      "title": "Loans feel like paperwork",
+      "body": "Rates, terms and documents come at you before you know if you even qualify."
+    },
+    {
+      "title": "New users get stuck",
+      "body": "With no money and no credit score yet, much of the app is empty or locked."
+    }
   ],
   "process": [
-    {"title": "Show the one thing that matters", "body": "Each screen leads with a single number, question or action."},
-    {"title": "Say less", "body": "Short titles in everyday words, and no text that repeats what’s already visible."},
-    {"title": "Always give a next step", "body": "Empty, locked and error screens tell people what to do."}
+    {
+      "title": "Show the one thing that matters",
+      "body": "Each screen leads with a single number, question or action."
+    },
+    {
+      "title": "Say less",
+      "body": "Short titles in everyday words, and no text that repeats what’s already visible."
+    },
+    {
+      "title": "Always give a next step",
+      "body": "Empty, locked and error screens tell people what to do."
+    }
   ],
   "approachTitle": "What I aimed for.",
   "designTitle": "Calmer, one screen at a time.",
   "decisions": [],
-  "media": [
-    {"id": "before-after-home", "heading": "Before and after", "text": "I kept the features and changed what each screen puts first.", "title": "Home, before and after", "filename": "assets/images/case-studies/sturdi/before-after-home.webp", "alt": "Home screen before and after. The balance now leads the screen; the loan, credit score and shortcuts follow as separate, simpler cards."},
-    {"id": "before-after-usd-card", "title": "USD card, before and after", "filename": "assets/images/case-studies/sturdi/before-after-usd-card.webp", "alt": "USD card screen before and after. The balance moved onto the card itself, and the month’s spending is now a single number."},
-    {"id": "structure", "heading": "How it’s organised", "text": "Five tabs, one for each job. The dollar card is one tap away on Home, so it doesn’t need a tab of its own.", "title": "App structure", "filename": "assets/images/case-studies/sturdi/structure.webp", "alt": "Sitemap: onboarding leads to five tabs: Home, Wallet, Credit, Advisory and Profile."},
-    {"id": "send-money", "heading": "Sending money", "text": "Five steps, one decision at a time. The name shows up before the amount, so you know it’s the right person.", "title": "Sending money", "filename": "assets/images/case-studies/sturdi/send-money-flow.webp", "alt": "Five screens: pick a person, choose an amount, check it, enter your PIN, done."},
-    {"id": "decision-wallet", "heading": "Design decisions", "text": "Four choices that shaped the final design.", "title": "A wallet that looks like one", "filename": "assets/images/case-studies/sturdi/decision-wallet.webp", "alt": "A wallet that looks like one: your card peeks out of a stitched pocket, and your balance sits on the front. One tap switches it from naira to dollars."},
-    {"id": "decision-loans", "title": "Find out first, fill forms later", "filename": "assets/images/case-studies/sturdi/decision-loans.webp", "alt": "Find out first, fill forms later: four quick questions tell you what you could borrow. Documents only come up once you’ve picked an offer."},
-    {"id": "decision-usd-card", "title": "A card you’re in charge of", "filename": "assets/images/case-studies/sturdi/decision-usd-card.webp", "alt": "A card you’re in charge of: the dollar card has its own dark space, so it’s clear which money you’re spending. When it’s frozen, the whole card turns icy."},
-    {"id": "decision-no-dead-ends", "title": "No dead ends", "filename": "assets/images/case-studies/sturdi/decision-no-dead-ends.webp", "alt": "No dead ends: when there’s nothing to show, or the answer is no, the screen explains why and offers something useful to do."},
-    {"id": "style-guide", "heading": "Style guide", "text": "Blue leads, soft colours sort things into groups, and there are no shadows. White cards on light grey do that work.", "title": "Type, icons and components", "filename": "assets/images/case-studies/sturdi/style-details.webp", "alt": "Plus Jakarta Sans type, Hugeicons, Apple emoji and Memoji, and components: USD cards, inputs, buttons, keypad and tab bar.", "afterFoundations": false},
-    {"id": "more-screens", "heading": "More screens", "title": "More screens", "filename": "assets/images/case-studies/sturdi/more-screens.webp", "frame": "scroll", "alt": "Further Sturdi screens: onboarding, verification, home states, notifications, add money, wallet, send, convert, credit, loan application, USD card and advisory."}
-  ],
-  "palette": [
-    {"label": "Blue", "value": "#1D4ED8"},
-    {"label": "Deep blue", "value": "#1533A0"},
-    {"label": "Ink", "value": "#0F172A"},
-    {"label": "Light grey", "value": "#F6F7F9"},
-    {"label": "Sky", "value": "#DBEAFE"},
-    {"label": "Mint", "value": "#C7F0D2"},
-    {"label": "Sun", "value": "#FDE9A9"},
-    {"label": "Lilac", "value": "#DDD6FE"},
-    {"label": "Peach", "value": "#FFD6CC"}
-  ],
-  "paletteConfirmed": true,
-  "outcome": {"title": "", "paragraphs": []},
+  "media": [],
+  "palette": [],
+  "paletteConfirmed": false,
+  "outcome": {
+    "title": "",
+    "paragraphs": []
+  },
   "reflection": [],
-  "sourceNotes": ["Source: the Sturdi case study frame in the Selected works Figma file."]
+  "sourceNotes": [
+    "Source: the Sturdi case study frame in the Selected works Figma file."
+  ],
+  "sturdi": {
+    "problems": [
+      {
+        "title": "Too much to read",
+        "body": "My first version repeated labels, statuses and helper text on nearly every card.",
+        "icon": "search"
+      },
+      {
+        "title": "Loans feel like paperwork",
+        "body": "Rates, terms and documents come at you before you know if you even qualify.",
+        "icon": "receipt"
+      },
+      {
+        "title": "New users get stuck",
+        "body": "With no money and no credit score yet, much of the app is empty or locked.",
+        "icon": "lock"
+      }
+    ],
+    "compareTitle": "Same features, new order.",
+    "compareIntro": "I kept the features and changed what each screen puts first.",
+    "compare": [
+      {
+        "title": "Home",
+        "body": "The balance now leads the screen. The loan, credit score and shortcuts follow as separate, simpler cards.",
+        "tint": "#DBEAFE",
+        "before": "ba-home-before",
+        "after": "ba-home-after"
+      },
+      {
+        "title": "USD card",
+        "body": "The balance moved onto the card itself, and the month’s spending is now a single number.",
+        "tint": "#DDD6FE",
+        "before": "ba-usd-before",
+        "after": "ba-usd-after"
+      }
+    ],
+    "structureTitle": "How it’s organised.",
+    "structureIntro": "Five tabs, one for each job. The dollar card is one tap away on Home, so it doesn’t need a tab of its own.",
+    "structure": {
+      "root": "Onboarding",
+      "tabs": [
+        {
+          "name": "Home",
+          "pages": [
+            "Balances",
+            "Loan balance",
+            "USD card",
+            "Notifications"
+          ]
+        },
+        {
+          "name": "Wallet",
+          "pages": [
+            "Add money",
+            "Send money",
+            "Convert",
+            "Transactions"
+          ]
+        },
+        {
+          "name": "Credit",
+          "pages": [
+            "Credit score",
+            "Eligibility quiz",
+            "Loan offers",
+            "Application"
+          ]
+        },
+        {
+          "name": "Advisory",
+          "pages": [
+            "Topics",
+            "Top advisors"
+          ]
+        },
+        {
+          "name": "Profile",
+          "pages": [
+            "Your details",
+            "Security",
+            "App settings"
+          ]
+        }
+      ]
+    },
+    "flowTitle": "Sending money.",
+    "flowIntro": "Five steps, one decision at a time. The name shows up before the amount, so you know it’s the right person.",
+    "flow": [
+      {
+        "image": "flow-1",
+        "label": "Pick a person"
+      },
+      {
+        "image": "flow-2",
+        "label": "Choose an amount"
+      },
+      {
+        "image": "flow-3",
+        "label": "Check it"
+      },
+      {
+        "image": "flow-4",
+        "label": "Enter your PIN"
+      },
+      {
+        "image": "flow-5",
+        "label": "Done"
+      }
+    ],
+    "decisionsTitle": "Four choices that shaped it.",
+    "decisions": [
+      {
+        "title": "A wallet that looks like one",
+        "body": "Your card peeks out of a stitched pocket, and your balance sits on the front. One tap switches it from naira to dollars.",
+        "tint": "#DBEAFE",
+        "images": [
+          "dec-wallet-1",
+          "dec-wallet-2"
+        ],
+        "alts": [
+          "Wallet in naira",
+          "Wallet switched to dollars"
+        ]
+      },
+      {
+        "title": "Find out first, fill forms later",
+        "body": "Four quick questions tell you what you could borrow. Documents only come up once you’ve picked an offer.",
+        "tint": "#FDE9A9",
+        "images": [
+          "dec-loans-1",
+          "dec-loans-2"
+        ],
+        "alts": [
+          "Eligibility quiz: what’s the loan for?",
+          "Eligibility result: you can borrow up to ₦1,500,000"
+        ]
+      },
+      {
+        "title": "A card you’re in charge of",
+        "body": "The dollar card has its own dark space, so it’s clear which money you’re spending. When it’s frozen, the whole card turns icy.",
+        "tint": "#24324D",
+        "images": [
+          "dec-usd-card-1",
+          "dec-usd-card-2"
+        ],
+        "alts": [
+          "USD card",
+          "USD card, frozen"
+        ]
+      },
+      {
+        "title": "No dead ends",
+        "body": "When there’s nothing to show, or the answer is no, the screen explains why and offers something useful to do.",
+        "tint": "#C7F0D2",
+        "images": [
+          "dec-no-dead-ends-1",
+          "dec-no-dead-ends-2"
+        ],
+        "alts": [
+          "Home for a new user with an empty balance and a way to unlock loans",
+          "Not eligible yet: what held you back and how to qualify"
+        ]
+      }
+    ],
+    "styleTitle": "Blue leads, no shadows.",
+    "styleIntro": "Soft colours sort things into groups, and white cards on light grey do the work that shadows usually do.",
+    "style": {
+      "main": [
+        {
+          "label": "Blue",
+          "value": "#1D4ED8",
+          "dark": true
+        },
+        {
+          "label": "Deep blue",
+          "value": "#1533A0",
+          "dark": true
+        },
+        {
+          "label": "Ink",
+          "value": "#0F172A",
+          "dark": true
+        },
+        {
+          "label": "Light grey",
+          "value": "#F6F7F9"
+        },
+        {
+          "label": "White",
+          "value": "#FFFFFF"
+        }
+      ],
+      "soft": [
+        {
+          "label": "Sky",
+          "value": "#DBEAFE"
+        },
+        {
+          "label": "Mint",
+          "value": "#C7F0D2"
+        },
+        {
+          "label": "Sun",
+          "value": "#FDE9A9"
+        },
+        {
+          "label": "Lilac",
+          "value": "#DDD6FE"
+        },
+        {
+          "label": "Peach",
+          "value": "#FFD6CC"
+        }
+      ],
+      "type": "Regular for reading, Medium for emphasis. Big numbers at 52, titles at 32, body text at 15.",
+      "emoji": [
+        {
+          "icon": "moneybag",
+          "bg": "#FDE9A9"
+        },
+        {
+          "icon": "plant",
+          "bg": "#C7F0D2"
+        },
+        {
+          "icon": "globe",
+          "bg": "#DBEAFE"
+        },
+        {
+          "icon": "ice",
+          "bg": "#DBEAFE"
+        },
+        {
+          "icon": "mancurly",
+          "bg": "#DBEAFE"
+        },
+        {
+          "icon": "headscarf",
+          "bg": "#FDE9A9"
+        },
+        {
+          "icon": "womanhair",
+          "bg": "#C7F0D2"
+        }
+      ]
+    },
+    "screensTitle": "The rest of the app.",
+    "screens": [
+      {
+        "image": "welcome",
+        "alt": "Welcome"
+      },
+      {
+        "image": "phone-number",
+        "alt": "Sign up: phone number"
+      },
+      {
+        "image": "selfie",
+        "alt": "Selfie check"
+      },
+      {
+        "image": "verifying",
+        "alt": "Checking your details"
+      },
+      {
+        "image": "home-usd",
+        "alt": "Home in dollars"
+      },
+      {
+        "image": "notifications",
+        "alt": "Notifications"
+      },
+      {
+        "image": "fund-wallet",
+        "alt": "Add money"
+      },
+      {
+        "image": "convert",
+        "alt": "Convert naira and dollars"
+      },
+      {
+        "image": "credit",
+        "alt": "Credit"
+      },
+      {
+        "image": "checking",
+        "alt": "Finding your loan offers"
+      },
+      {
+        "image": "loan-sent",
+        "alt": "Loan application sent"
+      },
+      {
+        "image": "card-ready",
+        "alt": "Your card is ready"
+      },
+      {
+        "image": "card-payment",
+        "alt": "Card payment details"
+      },
+      {
+        "image": "card-limits",
+        "alt": "Card limits"
+      },
+      {
+        "image": "advisory",
+        "alt": "Advisory"
+      },
+      {
+        "image": "profile",
+        "alt": "Profile"
+      }
+    ]
+  }
 }
