@@ -11,14 +11,15 @@ import re
 from nexa_sections import render_nexa_research, render_nexa_structure, render_nexa_screens
 
 ROOT = Path(__file__).resolve().parents[1]
-FEATURED = ['nexa', 'hikaru']
-ORDER = ['nexa', 'hikaru', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
+FEATURED = ['nexa', 'hikaru', 'sturdi']
+ORDER = ['nexa', 'hikaru', 'sturdi', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
 PREVIEWS = {
     'nexa': 'project-nexa-preview.webp',
     'autopulse': 'project-autopulse-preview.webp',
     'wvlk': 'project-wvlk-preview.webp',
     'lyrics': 'project-lyrics-preview.webp',
     'hikaru': 'project-hikaru-preview.webp',
+    'sturdi': 'case-studies/sturdi/hero-phones.webp',
     'voxpilot': 'project-voxpilot-preview.webp',
 }
 COLORS = {
@@ -27,6 +28,7 @@ COLORS = {
     'wvlk': ('#09876c', '#edf3ee'),
     'lyrics': ('#540e76', '#f0edf3'),
     'hikaru': ('#8e5c5c', '#f5efec'),
+    'sturdi': ('#1d4ed8', '#f6f7f9'),
     'voxpilot': ('#7c18c2', '#f2edf7'),
 }
 
@@ -56,7 +58,7 @@ def media_path(slug, media):
     return rel, path
 
 
-def render_media(slug, media):
+def render_media(slug, media, data=None):
     if media.get('kind') == 'screen-gallery':
         heading_id = 'nexa-' + slug_id(media['id']) + '-heading'
         screens = []
@@ -96,7 +98,13 @@ def render_media(slug, media):
         kind = 'Video' if expected.suffix.lower() in ['.mp4', '.webm'] else 'Image'
         icon = '<svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.2"/><circle cx="11" cy="12" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="m4 24 8-8 5 5 5-7 6 10" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>'
         content = f'<div class="case-media__placeholder">{icon}<span class="case-eyebrow">{kind} placeholder</span><strong>{h(media["title"])}</strong></div>'
-    return f'<figure class="case-media" id="media-{h(media_id)}" data-media-slot="{h(media_id)}">{content}</figure>'
+    head = ''
+    if media.get('heading'):
+        intro = f'<p>{h(media["text"])}</p>' if media.get('text') else ''
+        head = f'<header class="case-media__head"><h3>{h(media["heading"])}</h3>{intro}</header>'
+        if media.get('id') == 'style-guide' and data is not None:
+            head += foundations(data)
+    return f'{head}<figure class="case-media" id="media-{h(media_id)}" data-media-slot="{h(media_id)}">{content}</figure>'
 
 
 def list_details(items, css_class, numbered=False):
@@ -137,7 +145,7 @@ def build_page(data, next_data, shell):
     prefix, suffix = shell
     prefix = prefix.replace('<title>Work | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
     prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
-    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=6">', prefix)
+    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=7">', prefix)
     prefix = prefix.replace('<body class="page-work">', f'<body class="page-case" style="--case-accent:{accent};--case-surface:{surface}">')
     prefix = prefix.replace('</head>', '  <script src="js/case-study-outline.js?v=1" defer></script>\n</head>')
     if data.get('headLinks'):
@@ -158,7 +166,9 @@ def build_page(data, next_data, shell):
         audience = '<div class="case-audience"><h3>Who it\u2019s for</h3><ul>' + ''.join(f'<li>{h(a)}</li>' for a in data['audience']) + '</ul></div>'
     problem = data['problem']
     decisions = ''.join(f'<div class="case-decision"><h3>{h(d["title"])}</h3><p>{h(d["body"])}</p></div>' for d in data['decisions'])
-    web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot'] else ''
+    web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot', 'sturdi'] else ''
+    if slug == 'sturdi':
+        web_class += ' case-hero__media--bleed'
     tools = ' · '.join(data['tools']) if data['tools'] else 'Desktop web'
     tools_label = 'Tools' if data['tools'] else 'Format'
     is_nexa = slug == 'nexa'
@@ -172,8 +182,12 @@ def build_page(data, next_data, shell):
                       ''.join(render_media(slug, m) for m in overview_media) + f'<div class="case-decisions">{decisions}</div>' + foundations(data) + ''.join(render_media(slug, m) for m in design_media))]
     else:
         sections += [('approach', 'Approach', 'The approach', data.get('approachTitle', 'From problem to direction.'), list_details(data['process'], 'case-process', numbered=True) + ''.join(render_media(slug, m) for m in overview_media)),
-                     ('design', 'Design', 'The design', data.get('designTitle', 'The details that make it work.'), f'<div class="case-decisions">{decisions}</div>' + foundations(data) + ''.join(render_media(slug, m) for m in design_media))]
-    sections.append(('reflection', 'Reflection', 'Outcome &amp; reflection', data['outcome']['title'], f'<div class="case-prose">{paragraphs(data["reflection"])}</div>'))
+                     ('design', 'Design', 'The design', data.get('designTitle', 'The details that make it work.'),
+                      (f'<div class="case-decisions">{decisions}</div>' if decisions else '') +
+                      ('' if any(m['id'] == 'style-guide' for m in design_media) else foundations(data)) +
+                      ''.join(render_media(slug, m, data) for m in design_media))]
+    if data.get('reflection'):
+        sections.append(('reflection', 'Reflection', 'Outcome &amp; reflection', data['outcome']['title'], f'<div class="case-prose">{paragraphs(data["reflection"])}</div>'))
     sub_links = {
         'research': [('survey', 'Survey'), ('findings', 'Findings'), ('personas', 'Personas')],
         'structure': [('architecture', 'Architecture'), ('user-flows', 'User flows'), ('task-flows', 'Task flows')],
@@ -258,7 +272,7 @@ def main():
                 continue
             rel, path = media_path(data['slug'], media)
             path.parent.mkdir(parents=True, exist_ok=True)
-            guidance = media['description'] + (f' Suggested ratio: {media["aspect"]}.' if media.get('aspect') else '')
+            guidance = media.get('description', media.get('alt', media['title'])) + (f' Suggested ratio: {media["aspect"]}.' if media.get('aspect') else '')
             manifest.append(f'| {media["title"]} | `{rel.as_posix()}` | {guidance} |')
         manifest.append('')
         if data.get('fullScreenGallery'):

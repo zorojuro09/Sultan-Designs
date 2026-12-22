@@ -25,6 +25,21 @@ The complete screen gallery is already included after Outcome & Reflection, usin
 | The full storefront | `assets/images/case-studies/hikaru/desktop-homepage.webp` | Full-length desktop homepage export. |
 | Product discovery in detail | `assets/images/case-studies/hikaru/product-discovery.webp` | Close-up of the browsing sections. |
 
+## Sturdi
+
+| Import | File | Export guidance |
+| --- | --- | --- |
+| Home, before and after | `assets/images/case-studies/sturdi/before-after-home.webp` | Home screen before and after. The balance now leads the screen; the loan, credit score and shortcuts follow as separate, simpler cards. |
+| USD card, before and after | `assets/images/case-studies/sturdi/before-after-usd-card.webp` | USD card screen before and after. The balance moved onto the card itself, and the month’s spending is now a single number. |
+| App structure | `assets/images/case-studies/sturdi/structure.webp` | Sitemap: onboarding leads to five tabs: Home, Wallet, Credit, Advisory and Profile. |
+| Sending money | `assets/images/case-studies/sturdi/send-money-flow.webp` | Five screens: pick a person, choose an amount, check it, enter your PIN, done. |
+| A wallet that looks like one | `assets/images/case-studies/sturdi/decision-wallet.webp` | A wallet that looks like one: your card peeks out of a stitched pocket, and your balance sits on the front. One tap switches it from naira to dollars. |
+| Find out first, fill forms later | `assets/images/case-studies/sturdi/decision-loans.webp` | Find out first, fill forms later: four quick questions tell you what you could borrow. Documents only come up once you’ve picked an offer. |
+| A card you’re in charge of | `assets/images/case-studies/sturdi/decision-usd-card.webp` | A card you’re in charge of: the dollar card has its own dark space, so it’s clear which money you’re spending. When it’s frozen, the whole card turns icy. |
+| No dead ends | `assets/images/case-studies/sturdi/decision-no-dead-ends.webp` | No dead ends: when there’s nothing to show, or the answer is no, the screen explains why and offers something useful to do. |
+| Type, icons and components | `assets/images/case-studies/sturdi/style-details.webp` | Plus Jakarta Sans type, Hugeicons, Apple emoji and Memoji, and components: USD cards, inputs, buttons, keypad and tab bar. |
+| More screens | `assets/images/case-studies/sturdi/more-screens.webp` | Further Sturdi screens: onboarding, verification, home states, notifications, add money, wallet, send, convert, credit, loan application, USD card and advisory. |
+
 ## AutoPulse
 
 | Import | File | Export guidance |
