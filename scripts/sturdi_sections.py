@@ -25,7 +25,6 @@ def phone(name, alt):
 
 def problems(items):
     cards = ''.join(f'''<li class="st-problem">
-                  {img('3d-' + p['icon'], '', 160, 160, 'st-problem__icon')}
                   <h3>{h(p['title'])}</h3>
                   <p>{h(p['body'])}</p>
                 </li>''' for p in items)

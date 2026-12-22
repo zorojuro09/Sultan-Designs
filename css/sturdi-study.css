@@ -39,8 +39,7 @@
   border-radius: var(--st-radius);
   background: var(--surface);
 }
-.st-problem__icon { width: 4.5rem; height: 4.5rem; }
-.st-problem h3 { margin-top: clamp(3rem, 6vw, 5rem); font-size: clamp(1.4rem, 2vw, 1.8rem); }
+.st-problem h3 { margin-top: 0; font-size: clamp(1.4rem, 2vw, 1.8rem); }
 .st-problem p { font-size: 0.98rem; }
 
 /* Stage: a tinted card with phones rising out of its bottom edge */
@@ -181,7 +180,6 @@
 
 @media (max-width: 991px) {
   .st-problems { grid-template-columns: minmax(0, 1fr); }
-  .st-problem h3 { margin-top: 2rem; }
   .st-decision, .st-decision--flip { grid-template-columns: minmax(0, 1fr); }
   .st-decision--flip .st-decision__text { order: 0; }
   .st-tree__tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }

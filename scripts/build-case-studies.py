@@ -20,7 +20,7 @@ PREVIEWS = {
     'wvlk': 'project-wvlk-preview.webp',
     'lyrics': 'project-lyrics-preview.webp',
     'hikaru': 'project-hikaru-preview.webp',
-    'sturdi': 'case-studies/sturdi/hero-phones.webp',
+    'sturdi': 'case-studies/sturdi/hero-phone.webp',
     'voxpilot': 'project-voxpilot-preview.webp',
 }
 COLORS = {
@@ -29,7 +29,7 @@ COLORS = {
     'wvlk': ('#09876c', '#edf3ee'),
     'lyrics': ('#540e76', '#f0edf3'),
     'hikaru': ('#8e5c5c', '#f5efec'),
-    'sturdi': ('#1d4ed8', '#f6f7f9'),
+    'sturdi': ('#1d4ed8', '#eef2f6'),
     'voxpilot': ('#7c18c2', '#f2edf7'),
 }
 
@@ -154,7 +154,7 @@ def build_page(data, next_data, shell):
     if slug == 'nexa':
         prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
     if slug == 'sturdi':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=1">\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=2">\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -169,9 +169,7 @@ def build_page(data, next_data, shell):
         audience = '<div class="case-audience"><h3>Who it\u2019s for</h3><ul>' + ''.join(f'<li>{h(a)}</li>' for a in data['audience']) + '</ul></div>'
     problem = data['problem']
     decisions = ''.join(f'<div class="case-decision"><h3>{h(d["title"])}</h3><p>{h(d["body"])}</p></div>' for d in data['decisions'])
-    web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot', 'sturdi'] else ''
-    if slug == 'sturdi':
-        web_class += ' case-hero__media--bleed'
+    web_class = ' case-hero__media--web' if slug in ['hikaru', 'voxpilot'] else ''
     tools = ' · '.join(data['tools']) if data['tools'] else 'Desktop web'
     tools_label = 'Tools' if data['tools'] else 'Format'
     is_nexa = slug == 'nexa'
