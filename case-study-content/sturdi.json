@@ -294,14 +294,14 @@
         },
         {
           "icon": "mancurly",
-          "bg": "#DBEAFE"
+          "bg": "#BFDBFE"
         },
         {
-          "icon": "headscarf",
+          "icon": "bank",
           "bg": "#FDE9A9"
         },
         {
-          "icon": "womanhair",
+          "icon": "card",
           "bg": "#C7F0D2"
         }
       ]

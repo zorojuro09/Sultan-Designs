@@ -144,7 +144,7 @@
 .st-emoji ul { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .st-emoji li { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 50%; overflow: hidden; }
 .st-emoji img { width: 70%; height: 70%; object-fit: contain; }
-.st-emoji li:nth-child(n+5) img { width: 100%; height: 100%; object-fit: cover; }
+.st-emoji li:nth-child(5) img { width: 100%; height: 100%; object-fit: cover; }
 .st-components {
   grid-column: 1 / -1;
   display: grid;

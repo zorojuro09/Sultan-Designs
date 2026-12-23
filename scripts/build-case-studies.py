@@ -154,7 +154,7 @@ def build_page(data, next_data, shell):
     if slug == 'nexa':
         prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
     if slug == 'sturdi':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=2">\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=3">\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
