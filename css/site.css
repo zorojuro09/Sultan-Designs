@@ -425,6 +425,7 @@ html:not(.js) .visual__curtain { display: none; }
 .work-card { display: block; }
 .work-card__media {
   display: grid;
+  grid-template-rows: minmax(0, 100%);
   place-items: center;
   aspect-ratio: 1 / 1;
   background: var(--card-bg, var(--surface));

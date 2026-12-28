@@ -10,10 +10,11 @@ import json
 import re
 from nexa_sections import render_nexa_research, render_nexa_structure, render_nexa_screens
 from sturdi_sections import render_sturdi_sections
+from ingot_sections import render_ingot_sections
 
 ROOT = Path(__file__).resolve().parents[1]
-FEATURED = ['nexa', 'hikaru', 'sturdi']
-ORDER = ['nexa', 'hikaru', 'sturdi', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
+FEATURED = ['nexa', 'hikaru', 'sturdi', 'ingot']
+ORDER = ['nexa', 'hikaru', 'sturdi', 'ingot', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
 PREVIEWS = {
     'nexa': 'project-nexa-preview.webp',
     'autopulse': 'project-autopulse-preview.webp',
@@ -21,6 +22,7 @@ PREVIEWS = {
     'lyrics': 'project-lyrics-preview.webp',
     'hikaru': 'project-hikaru-preview.webp',
     'sturdi': 'case-studies/sturdi/hero-phone.webp',
+    'ingot': 'case-studies/ingot/hero-phone.webp',
     'voxpilot': 'project-voxpilot-preview.webp',
 }
 COLORS = {
@@ -30,6 +32,7 @@ COLORS = {
     'lyrics': ('#540e76', '#f0edf3'),
     'hikaru': ('#8e5c5c', '#f5efec'),
     'sturdi': ('#1d4ed8', '#eef2f6'),
+    'ingot': ('#dd9201', '#eeeeee'),
     'voxpilot': ('#7c18c2', '#f2edf7'),
 }
 
@@ -155,6 +158,8 @@ def build_page(data, next_data, shell):
         prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
     if slug == 'sturdi':
         prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=3">\n</head>')
+    if slug == 'ingot':
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/ingot-study.css?v=1">\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -178,6 +183,8 @@ def build_page(data, next_data, shell):
                 ('challenge', 'Challenge', '02 / The challenge', problem['title'], f'<div class="case-prose">{paragraphs(problem["paragraphs"])}</div>{list_details(data["goals"], "case-goals", numbered=True)}')]
     if slug == 'sturdi':
         sections = render_sturdi_sections(data, list_details, paragraphs)
+    elif slug == 'ingot':
+        sections = render_ingot_sections(data, list_details, paragraphs)
     elif is_nexa:
         sections += [('research', 'Research', 'Research', data.get('researchTitle', 'Listening first.'), render_nexa_research()),
                      ('structure', 'Structure', 'Structure', data.get('structureTitle', 'Organising the conversations.'), render_nexa_structure()),

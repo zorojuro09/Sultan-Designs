@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingot case study | Sultan Aleje</title>
+  <meta name="description" content="A mobile app for buying, trading and keeping crypto in Nigeria.">
+  <meta name="theme-color" content="#111111">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg?v=3">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=3">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png?v=3">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="../css/site.css?v=11">
+  <link rel="stylesheet" href="../css/case-study.css?v=7">
+  <script defer src="../js/vendor/gsap.min.js"></script>
+  <script defer src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../js/vendor/SplitText.min.js"></script>
+  <script defer src="../js/vendor/CustomEase.min.js"></script>
+  <script defer src="../js/vendor/lenis.min.js"></script>
+  <script defer src="../js/site.js?v=3"></script>
+  <script src="../js/case-study-outline.js?v=1" defer></script>
+  <link rel="stylesheet" href="../css/ingot-study.css?v=1">
+</head>
+<body class="page-case" style="--case-accent:#dd9201;--case-surface:#eeeeee">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="nav nav--top mono">
+    <a class="nav__brand script" href="../index.html" aria-label="Sultan, home">Sultan</a>
+    <button class="nav__menu" type="button" data-menu-toggle data-roll aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <a class="nav__talk" href="mailto:omotolanialeje@gmail.com" data-roll>Let&rsquo;s talk!</a>
+  </header>
+
+  <nav class="menu" id="site-menu" aria-label="Site menu">
+    <div class="menu__inner">
+      <ul class="menu__primary">
+        <li><a class="menu__link h1" href="../index.html"><span>Home</span></a></li><li><a class="menu__link h1" href="../projects.html" aria-current="page"><span>Work</span></a></li><li><a class="menu__link h1" href="../about.html"><span>About</span></a></li><li><a class="menu__link h1" href="../gallery.html"><span>Gallery</span></a></li><li><a class="menu__link h1" href="mailto:omotolanialeje@gmail.com"><span>Contact</span></a></li>
+      </ul>
+      <div class="menu__secondary">
+        <ul class="menu__socials h4">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer"><span>LinkedIn</span></a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer"><span>Behance</span></a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer"><span>X</span></a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer"><span>Instagram</span></a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer"><span>TikTok</span></a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer"><span>WhatsApp</span></a></li>
+        </ul>
+        <div class="menu__note mono">
+          <p><a href="https://docs.google.com/document/d/1b0yb7NGA_nvfbxmLt_yzgdstCHsJTYjo/edit?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>Download CV</a></p>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="transition" aria-hidden="true"><div class="transition__overlay"></div></div>
+
+  <div class="page">
+    
+      <main id="main-content" class="case-study-main">
+        <a class="case-breadcrumb mono arrow-link" href="../projects.html"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
+        <header class="case-hero">
+          <div class="case-hero__intro">
+            <h1 class="h1" data-split data-immediate>Ingot</h1>
+            <p class="case-tagline lead" data-lines>Buy crypto with naira.</p>
+          </div>
+          <figure class="case-hero__media visual">
+            <span class="visual__curtain" aria-hidden="true"></span>
+            <img src="../assets/images/case-studies/ingot/hero-phone.webp" alt="Ingot final interface preview" width="532" height="1100" fetchpriority="high" decoding="async">
+          </figure>
+        </header>
+        <dl class="case-facts mono">
+          <div><dt>My role</dt><dd>UI/UX Designer</dd></div>
+          <div><dt>Scope</dt><dd>End to end app design · iPhone app</dd></div>
+          <div><dt>Tools</dt><dd>Figma · Blender</dd></div>
+        </dl>
+        <div class="case-body">
+          <aside class="case-toc">
+            <p class="case-toc__label mono">In this case study</p>
+            <div class="case-toc__progress" data-reading-progress role="progressbar" aria-label="Case study reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+            <nav class="mono" aria-label="Case study sections">
+              <a href="#overview">Overview</a>
+              <a href="#challenge">Challenge</a>
+              <a href="#approach">Approach</a>
+              <a href="#process">Process</a>
+              <a href="#structure">Structure</a>
+              <a href="#user-flow">User flow</a>
+              <a href="#naira-to-bitcoin">Naira to Bitcoin</a>
+              <a href="#trading">Trading</a>
+              <a href="#decisions">Decisions</a>
+              <a href="#before-after">Before &amp; after</a>
+              <a href="#errors">Errors</a>
+              <a href="#style-guide">Visual system</a>
+              <a href="#brand">Logo &amp; coins</a>
+              <a href="#screens">Screens</a>
+              <a href="#takeaways">Takeaways</a>
+            </nav>
+          </aside>
+          <div class="case-content">
+            <section class="case-section" id="overview" aria-labelledby="overview-heading">
+              <p class="case-section__label mono" data-mono>Overview</p>
+              <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
+              <div class="case-prose"><p>Ingot is a crypto app for people whose money starts in a bank account, not on an exchange. You put in naira, buy a coin, and trade, swap, send or cash out from one place.</p><p>The aim was to make a first purchase feel as simple as a bank transfer, and still leave room to trade properly.</p></div>
+            </section>
+            <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
+              <p class="case-section__label mono" data-mono>The challenge</p>
+              <h2 class="h3" id="challenge-heading" data-lines>A first coin asks a lot.</h2>
+              <div class="case-prose"><p>Buying a first coin asks a lot of someone who has never done it before.</p></div><ul class="ig-cards"><li class="ig-card"><h3>Money starts in a bank</h3><p>People have naira. Many crypto apps open on wallets and coin addresses.</p></li><li class="ig-card"><h3>The words are new</h3><p>Network, slippage and limit order mean nothing on day one.</p></li><li class="ig-card"><h3>Mistakes can be final</h3><p>Coins sent to the wrong address or network usually can’t be pulled back.</p></li></ul>
+            </section>
+            <section class="case-section" id="approach" aria-labelledby="approach-heading">
+              <p class="case-section__label mono" data-mono>The approach</p>
+              <h2 class="h3" id="approach-heading" data-lines>What I aimed for.</h2>
+              <ol class="case-process"><li><div><h3>Start from naira</h3><p>The first deposit and the first buy both begin with an amount in naira.</p></div></li><li><div><h3>Ask one thing per screen</h3><p>Pick a coin, then an amount, then check it. Each step has one main button.</p></div></li><li><div><h3>Explain in place</h3><p>A hard word gets one plain line, right where it shows up.</p></div></li><li><div><h3>Slow down the risky parts</h3><p>The more final an action is, the more it takes to confirm it.</p></div></li></ol>
+            </section>
+            <section class="case-section" id="process" aria-labelledby="process-heading">
+              <p class="case-section__label mono" data-mono>Process</p>
+              <h2 class="h3" id="process-heading" data-lines>Look first, then flows.</h2>
+              <div class="case-prose"><p>Look first, then flows, then every state a flow can end in.</p></div><ul class="ig-cards ig-cards--four ig-cards--plain"><li class="ig-card"><h3>Set the look</h3><p>Home, market and swap came first. They fixed the colour, type and cards.</p></li><li class="ig-card"><h3>Map the flows</h3><p>Each journey was laid out from the first tap to the last screen.</p></li><li class="ig-card"><h3>Design every state</h3><p>Flows got their success, error and empty screens.</p></li><li class="ig-card"><h3>Refine</h3><p>Spacing, names and the network step all changed after review.</p></li></ul><h3 class="ig-sub">First direction</h3><ol class="ig-row ig-row--five"><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-home.webp" alt="First version of the home screen" width="600" height="1264" loading="lazy" decoding="async">
+                  
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-market.webp" alt="First version of the market screen" width="600" height="1264" loading="lazy" decoding="async">
+                  
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-swap.webp" alt="First version of the swap screen" width="600" height="1264" loading="lazy" decoding="async">
+                  
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-confirm.webp" alt="First version of the swap confirmation" width="600" height="1264" loading="lazy" decoding="async">
+                  
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-success.webp" alt="First version of the swap success screen" width="600" height="1264" loading="lazy" decoding="async">
+                  
+                </li></ol>
+            </section>
+            <section class="case-section" id="structure" aria-labelledby="structure-heading">
+              <p class="case-section__label mono" data-mono>Structure</p>
+              <h2 class="h3" id="structure-heading" data-lines>Five tabs, one job each.</h2>
+              <div class="case-prose"><p>Trade takes the middle button, so it’s one tap away from every tab.</p></div><ul class="ig-tabs" aria-label="App structure"><li class="ig-tab">
+                  <p class="ig-tab__name">Home</p>
+                  <ul><li>Portfolio</li><li>Deposit</li><li>Withdraw</li><li>Watchlist</li><li>Notifications</li></ul>
+                </li><li class="ig-tab">
+                  <p class="ig-tab__name">Market</p>
+                  <ul><li>Search and filter</li><li>Coin page</li><li>Buy and sell</li><li>Price alerts</li></ul>
+                </li><li class="ig-tab is-main">
+                  <p class="ig-tab__name">Trade</p>
+                  <ul><li>Chart</li><li>Order book</li><li>Market orders</li><li>Limit orders</li><li>Order history</li></ul>
+                </li><li class="ig-tab">
+                  <p class="ig-tab__name">Assets</p>
+                  <ul><li>Balances</li><li>Deposit and send</li><li>Swap</li><li>Activity</li><li>Receipts</li></ul>
+                </li><li class="ig-tab">
+                  <p class="ig-tab__name">Settings</p>
+                  <ul><li>Profile</li><li>Security</li><li>Payment methods</li><li>Currency</li><li>Help</li></ul>
+                </li></ul>
+            </section>
+            <section class="case-section" id="user-flow" aria-labelledby="user-flow-heading">
+              <p class="case-section__label mono" data-mono>User flow</p>
+              <h2 class="h3" id="user-flow-heading" data-lines>The main journeys.</h2>
+              <div class="case-prose"><p>Every one ends on a screen that says what happened.</p></div><ul class="ig-journeys"><li class="ig-journey"><p class="ig-journey__name">Sign up</p><ol class="ig-chips"><li class="ig-chip is-end">Intro</li><li class="ig-chip">Email</li><li class="ig-chip">Passcode</li><li class="ig-chip">Face ID</li><li class="ig-chip">Verify ID</li><li class="ig-chip is-end">Home</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Deposit</p><ol class="ig-chips"><li class="ig-chip is-end">Home</li><li class="ig-chip">Bank transfer</li><li class="ig-chip">Amount</li><li class="ig-chip">Bank details</li><li class="ig-chip is-end">Received</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Buy</p><ol class="ig-chips"><li class="ig-chip is-end">Market</li><li class="ig-chip">Coin</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Bought</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Trade</p><ol class="ig-chips"><li class="ig-chip is-end">Trade</li><li class="ig-chip">Pair</li><li class="ig-chip">Order type</li><li class="ig-chip">Price</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Order placed</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Swap</p><ol class="ig-chips"><li class="ig-chip is-end">Assets</li><li class="ig-chip">Two coins</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Swapped</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Send</p><ol class="ig-chips"><li class="ig-chip is-end">Assets</li><li class="ig-chip">Coin</li><li class="ig-chip">Network</li><li class="ig-chip">Address</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip">Passcode</li><li class="ig-chip is-end">Sent</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Withdraw</p><ol class="ig-chips"><li class="ig-chip is-end">Home</li><li class="ig-chip">To your bank</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Sent</li></ol></li></ul>
+            </section>
+            <section class="case-section" id="naira-to-bitcoin" aria-labelledby="naira-to-bitcoin-heading">
+              <p class="case-section__label mono" data-mono>Key flow</p>
+              <h2 class="h3" id="naira-to-bitcoin-heading" data-lines>From naira to Bitcoin.</h2>
+              <div class="case-prose"><p>The most important journey in the app. It starts with a bank transfer and ends with a coin.</p></div><h3 class="ig-sub">Put naira in</h3><ol class="ig-row"><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dep-1.webp" alt="Pick how to pay in" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Pick how to pay in</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dep-2.webp" alt="Type an amount" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Type an amount</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dep-3.webp" alt="Pay from your bank" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Pay from your bank</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dep-4.webp" alt="See it land" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">See it land</p>
+                </li></ol><h3 class="ig-sub">Buy a coin</h3><ol class="ig-row"><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/buy-1.webp" alt="Open a coin" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Open a coin</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/buy-2.webp" alt="Type an amount in naira" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Type an amount in naira</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/buy-3.webp" alt="Check the cost, then swipe" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Check the cost, then swipe</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/buy-4.webp" alt="See what you got" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">See what you got</p>
+                </li></ol>
+            </section>
+            <section class="case-section" id="trading" aria-labelledby="trading-heading">
+              <p class="case-section__label mono" data-mono>Trading</p>
+              <h2 class="h3" id="trading-heading" data-lines>Setting your own price.</h2>
+              <div class="case-prose"><p>A limit order buys only when a coin reaches the price you choose. The form asks for a price and an amount, and works out the rest.</p></div><ol class="ig-row"><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-1.webp" alt="Watch the market" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Watch the market</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-2.webp" alt="Set a price" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Set a price</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-3.webp" alt="Check the order" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Check the order</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-4.webp" alt="Let it wait" width="600" height="1264" loading="lazy" decoding="async">
+                  <p class="ig-row__label">Let it wait</p>
+                </li></ol>
+            </section>
+            <section class="case-section" id="decisions" aria-labelledby="decisions-heading">
+              <p class="case-section__label mono" data-mono>Design decisions</p>
+              <h2 class="h3" id="decisions-heading" data-lines>Five choices that shaped the app.</h2>
+              <div class="ig-decisions"><div class="ig-decision" style="--stage:#F8E9CC">
+                <div class="ig-decision__text">
+                  <h3>A step for the network</h3>
+                  <p>The same coin can move on several networks, and the wrong one can lose it. So the network gets its own screen, with help if you’re not sure.</p><p>Bitcoin only has one here, so it skips the step.</p>
+                </div>
+                <div class="ig-stage">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-network-1.webp" alt="Choose network screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-network-2.webp" alt="Which network help sheet" width="600" height="1264" loading="lazy" decoding="async">
+                </div>
+              </div><div class="ig-decision ig-decision--flip is-dark" style="--stage:#000000">
+                <div class="ig-decision__text">
+                  <h3>Swipe, then passcode</h3>
+                  <p>Buying, selling, swapping and sending all take a swipe, so a stray tap can’t spend money.</p><p>Coins sent to someone else can’t be called back, so sending asks for the passcode too.</p>
+                </div>
+                <div class="ig-stage">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-swipe-1.webp" alt="Confirm send screen with swipe to send" width="600" height="1264" loading="lazy" decoding="async">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-swipe-2.webp" alt="Enter passcode screen" width="600" height="1264" loading="lazy" decoding="async">
+                </div>
+              </div><div class="ig-decision is-dark" style="--stage:#DD9201">
+                <div class="ig-decision__text">
+                  <h3>A quick buy and a full trade</h3>
+                  <p>New to this? Pick a coin, type an amount in naira and swipe.</p><p>Want more control? Trade has the candles, the order book and limit orders.</p>
+                </div>
+                <div class="ig-stage">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/buy-2.webp" alt="Buy Bitcoin amount screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-1.webp" alt="Trade screen with candles and order book" width="600" height="1264" loading="lazy" decoding="async">
+                </div>
+              </div><div class="ig-decision ig-decision--flip" style="--stage:#F5F5F5">
+                <div class="ig-decision__text">
+                  <h3>Hard words, one line each</h3>
+                  <p>Market, limit and slippage each get a short line under the name, on the screen where you choose.</p>
+                </div>
+                <div class="ig-stage">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-words-1.webp" alt="Order type sheet explaining market and limit" width="600" height="1264" loading="lazy" decoding="async">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-words-2.webp" alt="Slippage sheet" width="600" height="1264" loading="lazy" decoding="async">
+                </div>
+              </div><div class="ig-decision" style="--stage:#FDF6EA">
+                <div class="ig-decision__text">
+                  <h3>Assets, not Wallet</h3>
+                  <p>This tab was called Wallet at first. In crypto, a wallet is also the place outside the app you send coins to, so the word was doing two jobs.</p><p>Assets holds what you own. Wallet now only means somewhere else.</p>
+                </div>
+                <div class="ig-stage">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-assets-1.webp" alt="Assets tab" width="600" height="1264" loading="lazy" decoding="async">
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-assets-2.webp" alt="Bitcoin in assets with activity" width="600" height="1264" loading="lazy" decoding="async">
+                </div>
+              </div></div>
+            </section>
+            <section class="case-section" id="before-after" aria-labelledby="before-after-heading">
+              <p class="case-section__label mono" data-mono>Before &amp; after</p>
+              <h2 class="h3" id="before-after-heading" data-lines>How two screens changed.</h2>
+              <div class="ig-compare">
+                <div class="ig-compare__text">
+                  <h3>Home</h3>
+                  <ul class="ig-notes"><li>Spacing follows one grid, so edges line up from the header to the tab bar.</li><li>Prices are bigger and the small print is shorter.</li><li>Icons all come from one set, Hugeicons.</li><li>Search joined notifications in the header.</li></ul>
+                </div>
+                <div class="ig-compare__phones">
+                  <figure><img class="ig-phone" src="../assets/images/case-studies/ingot/orig-home.webp" alt="Home screen before" width="600" height="1264" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
+                  <figure><img class="ig-phone" src="../assets/images/case-studies/ingot/hero-phone.webp" alt="Home screen after" width="600" height="1264" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
+                </div>
+              </div>
+              <div class="ig-compare ig-compare--splash">
+                <div class="ig-compare__phones ig-compare__phones--three"><figure><img class="ig-phone" src="../assets/images/case-studies/ingot/splash-1.webp" alt="Early splash screen" width="600" height="1264" loading="lazy" decoding="async"><figcaption>Early</figcaption></figure><figure><img class="ig-phone" src="../assets/images/case-studies/ingot/splash-2.webp" alt="Later splash screen" width="600" height="1264" loading="lazy" decoding="async"><figcaption>Later</figcaption></figure><figure><img class="ig-phone" src="../assets/images/case-studies/ingot/splash-3.webp" alt="Final splash screen" width="600" height="1264" loading="lazy" decoding="async"><figcaption>Final</figcaption></figure></div>
+                <div class="ig-compare__text">
+                  <h3>Splash</h3>
+                  <p>Earlier versions had 3D coins floating around the logo. They looked good and said too much for a screen you see for a second.</p><p>The final one is a colour and a mark. The name changed on the way too, from Wura to Ingot.</p>
+                </div>
+              </div>
+            </section>
+            <section class="case-section" id="errors" aria-labelledby="errors-heading">
+              <p class="case-section__label mono" data-mono>When things go wrong</p>
+              <h2 class="h3" id="errors-heading" data-lines>When things go wrong.</h2>
+              <div class="case-prose"><p>Errors say what happened and what to do next. Empty screens point somewhere useful.</p></div><ul class="ig-states"><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/err-address.webp" alt="Wrong address screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <h3>Wrong address</h3>
+                  <p>Caught before the amount, and it names the network the address belongs to.</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/err-money.webp" alt="Not enough money screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <h3>Not enough money</h3>
+                  <p>The button turns into the reason, so you know what to change.</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/err-swap.webp" alt="A swap that fails screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <h3>A swap that fails</h3>
+                  <p>It says nothing was charged, then offers two ways forward.</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/empty-home.webp" alt="Nothing in it yet screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <h3>Nothing in it yet</h3>
+                  <p>Deposit is the only bright button on a new account.</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/empty-search.webp" alt="No results screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <h3>No results</h3>
+                  <p>Shows what you typed and a way back to the market.</p>
+                </li><li>
+                  <img class="ig-phone" src="../assets/images/case-studies/ingot/empty-orders.webp" alt="No open orders screen" width="600" height="1264" loading="lazy" decoding="async">
+                  <h3>No open orders</h3>
+                  <p>One line on what goes here, and a button to start.</p>
+                </li></ul>
+            </section>
+            <section class="case-section" id="style-guide" aria-labelledby="style-guide-heading">
+              <p class="case-section__label mono" data-mono>Visual system</p>
+              <h2 class="h3" id="style-guide-heading" data-lines>Ochre does the talking.</h2>
+              <div class="case-prose"><p>White keeps the numbers readable, and black is saved for the next step.</p></div><div class="ig-style">
+                <ul class="ig-swatches"><li class="ig-swatch ig-swatch--big" style="background:#DD9201"><span>Ochre</span><span class="mono">#DD9201</span></li><li class="ig-swatch ig-swatch--big" style="background:#C87D00"><span>Ribbon</span><span class="mono">#C87D00</span></li><li class="ig-swatch" style="background:#F8E9CC"><span>Tint</span><span class="mono">#F8E9CC</span></li><li class="ig-swatch" style="background:#FDF6EA"><span>Cream</span><span class="mono">#FDF6EA</span></li><li class="ig-swatch is-dark" style="background:#000000"><span>Black</span><span class="mono">#000000</span></li><li class="ig-swatch is-line" style="background:#FFFFFF"><span>White</span><span class="mono">#FFFFFF</span></li></ul>
+                <div class="ig-type">
+                  <div class="ig-type__card"><p class="ig-type__aa" aria-hidden="true">Aa</p><p class="ig-type__name">Rubik</p></div>
+                  <ul class="ig-type__scale"><li class="ig-type__row ig-type__row--amount"><span class="ig-type__sample">₦50,000</span><span class="ig-type__use">Amounts, 72 Light</span></li><li class="ig-type__row ig-type__row--headline"><span class="ig-type__sample">Buy crypto</span><span class="ig-type__use">Headlines, 72 Regular</span></li><li class="ig-type__row ig-type__row--tab"><span class="ig-type__sample">Assets</span><span class="ig-type__use">Tab titles, 30 Regular</span></li><li class="ig-type__row ig-type__row--page"><span class="ig-type__sample">Confirm Buy</span><span class="ig-type__use">Page titles, 18 Medium</span></li><li class="ig-type__row ig-type__row--detail"><span class="ig-type__sample">You get 0.00045 BTC</span><span class="ig-type__use">Details, 14 to 16 Light</span></li></ul>
+                </div>
+                <div class="ig-panel ig-icons">
+                  <p class="ig-panel__title">Icons, by Hugeicons</p>
+                  <img src="../assets/images/case-studies/ingot/icons.webp" alt="Line icons from Hugeicons: home, market, trade, wallet, settings, search, notifications, bank, card, cash, QR code, scan, Face ID, lock, security, ID card, history, swap, send, receive, chart, star, support and globe" width="2480" height="392" loading="lazy" decoding="async">
+                </div>
+                <div class="ig-components">
+                  <div class="ig-panel ig-buttons">
+                    <span class="ig-btn">Continue</span>
+                    <span class="ig-btn is-outline">Continue</span>
+                    <span class="ig-btn is-ochre">Continue</span>
+                    <span class="ig-btn is-swipe"><i aria-hidden="true">&raquo;</i>Swipe to Swap</span>
+                  </div>
+                  <div class="ig-panel ig-parts">
+                    <img src="../assets/images/case-studies/ingot/comp-rows.webp" alt="Watchlist rows for Bitcoin and Tether with price, change and sparkline" width="880" height="330" loading="lazy" decoding="async">
+                    <div class="ig-toggles" aria-hidden="true">
+                      <span class="ig-pill is-on">All</span><span class="ig-pill">Hot</span>
+                      <span class="ig-switch is-on"></span><span class="ig-switch"></span>
+                    </div>
+                    <img src="../assets/images/case-studies/ingot/comp-tabbar.webp" alt="Tab bar: Home, Market, Trade in the middle, Assets and Settings" width="860" height="190" loading="lazy" decoding="async">
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="case-section" id="brand" aria-labelledby="brand-heading">
+              <p class="case-section__label mono" data-mono>Logo &amp; coins</p>
+              <h2 class="h3" id="brand-heading" data-lines>A gold bar, and gold coins.</h2>
+              <div class="case-prose"><p>The logo is a gold bar in three flat shapes, so it works small and in one colour.</p><p>The coins are 3D, made in Blender with the same gold and the same light, so they look like a set.</p></div><div class="ig-brand">
+                <div class="ig-brand__logo">
+                  <img class="ig-brand__bar" src="../assets/images/case-studies/ingot/ingot-3d.webp" alt="The Ingot gold bar in 3D" width="480" height="480" loading="lazy" decoding="async">
+                  <div class="ig-brand__icons"><img src="../assets/images/case-studies/ingot/app-icon-1.webp" alt="App icon, black bar on ochre" width="288" height="288" loading="lazy" decoding="async"><img src="../assets/images/case-studies/ingot/app-icon-2.webp" alt="App icon, ochre bar on white" width="288" height="288" loading="lazy" decoding="async"><img src="../assets/images/case-studies/ingot/app-icon-3.webp" alt="App icon, ochre bar on black" width="288" height="288" loading="lazy" decoding="async"></div>
+                </div>
+                <ul class="ig-brand__coins"><li><img src="../assets/images/case-studies/ingot/coin-naira.webp" alt="3D naira coin" width="480" height="480" loading="lazy" decoding="async"></li><li><img src="../assets/images/case-studies/ingot/coin-bitcoin.webp" alt="3D Bitcoin coin" width="480" height="480" loading="lazy" decoding="async"></li><li><img src="../assets/images/case-studies/ingot/coin-tether.webp" alt="3D Tether coin" width="480" height="480" loading="lazy" decoding="async"></li><li><img src="../assets/images/case-studies/ingot/coin-ethereum.webp" alt="3D Ethereum coin" width="480" height="480" loading="lazy" decoding="async"></li><li><img src="../assets/images/case-studies/ingot/coin-solana.webp" alt="3D Solana coin" width="480" height="480" loading="lazy" decoding="async"></li></ul>
+              </div>
+            </section>
+            <section class="case-section" id="screens" aria-labelledby="screens-heading">
+              <p class="case-section__label mono" data-mono>More screens</p>
+              <h2 class="h3" id="screens-heading" data-lines>The rest of the app.</h2>
+              <ul class="ig-screens"><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/intro.webp" alt="Intro: buy crypto with naira" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/create-account.webp" alt="Create your account" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/face-id.webp" alt="Turn on Face ID" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/scan-id.webp" alt="Scan your ID" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/selfie.webp" alt="Take a selfie" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/verified.webp" alt="You’re in" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/notifications.webp" alt="Notifications" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/market.webp" alt="Market" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/price-alert.webp" alt="Set a price alert" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/swap-progress.webp" alt="Swap in progress" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/scan-code.webp" alt="Scan a wallet code" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/usdt-address.webp" alt="Deposit USDT address" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/withdraw-review.webp" alt="Confirm withdrawal to bank" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/order-details.webp" alt="Order details" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/activity.webp" alt="Activity" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/settings.webp" alt="Settings" width="480" height="1011" loading="lazy" decoding="async"></li></ul>
+            </section>
+            <section class="case-section" id="takeaways" aria-labelledby="takeaways-heading">
+              <p class="case-section__label mono" data-mono>Takeaways</p>
+              <h2 class="h3" id="takeaways-heading" data-lines>What I learned.</h2>
+              <ul class="ig-cards ig-cards--plain"><li class="ig-card"><h3>The gaps are the product</h3><p>Choosing a network, failed swaps and empty pages needed as much care as the home page.</p></li><li class="ig-card"><h3>One word can mislead</h3><p>Wallet looked harmless until the send flow needed the same word for something else.</p></li><li class="ig-card"><h3>Less said more</h3><p>The splash got better every time something came off it.</p></li></ul><p class="ig-note">Ingot hasn’t been tested with users yet. Balances, prices and fees are sample data.</p>
+            </section>
+            
+          </div>
+        </div>
+        <a class="case-next" href="nexa.html" data-cursor="Next">
+          <span class="case-next__label mono">Next case study</span>
+          <strong class="h1" data-split>NEXA</strong>
+        </a>
+        <div class="case-footer mono">
+          <a href="../projects.html" class="arrow-link"><span class="arrow" aria-hidden="true">&larr;</span> <span data-roll>All work</span></a>
+          <a href="mailto:omotolanialeje@gmail.com" class="arrow-link"><span data-roll>Start a conversation</span> <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        </div>
+      </main>
+    <footer class="footer">
+      <div class="grid-12 footer__cols mono">
+        <ul class="footer__col footer__col--nav">
+          <li><a href="../index.html" data-roll>Home</a></li><li><a href="../projects.html" data-roll>Work</a></li><li><a href="../about.html" data-roll>About</a></li><li><a href="../gallery.html" data-roll>Gallery</a></li>
+          <li><a href="https://docs.google.com/document/d/1b0yb7NGA_nvfbxmLt_yzgdstCHsJTYjo/edit?usp=drivesdk" target="_blank" rel="noreferrer" data-roll>CV</a></li>
+        </ul>
+        <ul class="footer__col footer__col--social">
+          <li><a href="https://www.linkedin.com/in/sultan-aleje-4993a0340" target="_blank" rel="noreferrer" data-roll>LinkedIn</a></li><li><a href="https://www.behance.net/sultanaleje" target="_blank" rel="noreferrer" data-roll>Behance</a></li><li><a href="https://x.com/UX__Hunter" target="_blank" rel="noreferrer" data-roll>X</a></li><li><a href="https://www.instagram.com/s_ultqn" target="_blank" rel="noreferrer" data-roll>Instagram</a></li><li><a href="https://www.tiktok.com/@uixhunter" target="_blank" rel="noreferrer" data-roll>TikTok</a></li><li><a href="https://wa.link/rbsrbb" target="_blank" rel="noreferrer" data-roll>WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="footer__logo" aria-hidden="true"><svg class="footer__sign" viewBox="-37 -645 2627 760" xmlns="http://www.w3.org/2000/svg" focusable="false"><defs><mask id="footer-sign-mask" maskUnits="userSpaceOnUse" x="-37" y="-645" width="2627" height="760"><g class="footer__sign-pen" fill="none" stroke="#fff" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"><path d="M279 95Q238 95 177 46Q134 39 103.5 27.5Q73 16 53 0Q25 -24 4 -64Q-17 -104 -17 -141Q-17 -169 -4 -191Q26 -244 72 -244Q107 -244 113 -185Q120 -130 124.5 -97.5Q129 -65 132 -55Q147 -6 183 28Q225 37 274 37Q382 37 481 -4Q523 -22 563 -51Q603 -80 629 -115Q655 -150 655 -183Q655 -230 572 -256L396 -296Q342 -308 309.5 -338.5Q277 -369 277 -408Q277 -468 352 -528Q390 -559 441 -580.5Q492 -602 548.5 -613.5Q605 -625 657 -625Q731 -625 783.5 -602Q836 -579 849 -535Q852 -525 852 -513Q852 -452 791 -428Q754 -413 728 -413Q712 -413 703 -419Q701 -421 701 -424Q701 -431 729 -432Q746 -433 757 -435Q768 -437 773 -439Q811 -459 811 -498Q811 -518 800 -540Q769 -597 645 -597Q600 -597 552 -587.5Q504 -578 461 -559.5Q418 -541 388 -513Q336 -465 336 -427Q336 -398 364.5 -375.5Q393 -353 451 -342L569 -320Q637 -307 679 -281.5Q721 -256 721 -204Q721 -158 698 -118Q675 -78 636.5 -46.5Q598 -15 549 6Q438 55 287 55Q268 55 249 54Q230 53 212 51Q226 59 247.5 67Q269 75 297 82Q300 83 300 86Q300 95 279 95ZM147 18Q120 -12 105 -44Q83 -94 72 -167Q64 -220 55 -220Q47 -220 33.5 -208Q20 -196 20 -157Q20 -81 74 -25Q101 3 147 18Z"/><path d="M795 11Q750 11 750 -46Q750 -68 763.5 -98.5Q777 -129 802 -163Q802 -163 784 -146Q766 -129 743 -103Q739 -99 733 -99Q729 -99 729 -104Q729 -109 738 -121L876 -283Q902 -313 933 -313Q956 -313 956 -295Q956 -288 950 -282Q931 -264 903.5 -231Q876 -198 850 -160Q824 -122 806.5 -87.5Q789 -53 789 -32Q789 -14 801 -14Q808 -14 823 -19.5Q838 -25 863 -42.5Q888 -60 923 -97Q929 -103 955 -133Q981 -163 1025 -219Q1103 -316 1127 -316Q1160 -316 1163 -289Q1165 -280 1121 -230Q1064 -161 1043 -131Q1004 -74 1004 -42Q1004 -20 1019 -20Q1034 -20 1057.5 -34.5Q1081 -49 1107 -71.5Q1133 -94 1157.5 -118.5Q1182 -143 1200 -164Q1206 -171 1212 -171Q1218 -171 1218 -165Q1218 -163 1217 -159Q1216 -155 1211 -150Q1195 -132 1170 -105.5Q1145 -79 1116 -53Q1087 -27 1060 -10Q1033 7 1014 7Q991 7 974 -5.5Q957 -18 957 -40Q957 -62 964 -84.5Q971 -107 975 -123Q928 -68 892.5 -39Q857 -10 833 0.5Q809 11 795 11Z"/><path d="M1249 2Q1220 2 1195 -12.5Q1170 -27 1170 -61Q1170 -108 1203.5 -173Q1237 -238 1280 -308Q1397 -498 1446 -498Q1456 -498 1466.5 -490.5Q1477 -483 1478 -474L1408 -380Q1367 -325 1334 -278.5Q1301 -232 1277 -195Q1265 -176 1250 -152Q1235 -128 1223.5 -102.5Q1212 -77 1212 -51Q1212 -39 1219 -29.5Q1226 -20 1244 -20Q1276 -20 1328 -54.5Q1380 -89 1431 -150Q1436 -156 1442 -161Q1448 -166 1452 -166Q1457 -166 1457 -160Q1457 -157 1450.5 -148.5Q1444 -140 1440 -135L1416 -108Q1396 -86 1368.5 -60Q1341 -34 1310.5 -16Q1280 2 1249 2Z"/><path d="M1478 6Q1446 6 1427.5 -9.5Q1409 -25 1409 -65Q1409 -88 1423 -123.5Q1437 -159 1458 -200Q1479 -241 1500 -281Q1487 -278 1477 -278Q1447 -278 1447 -301Q1447 -312 1455.5 -318Q1464 -324 1471 -325Q1471 -325 1473.5 -325Q1476 -325 1480 -326H1538Q1556 -349 1575 -375Q1602 -409 1618 -415H1621Q1628 -415 1641 -408Q1657 -399 1657 -390Q1657 -377 1609 -323Q1618 -322 1635 -322Q1652 -322 1677 -322Q1689 -322 1711.5 -322Q1734 -322 1758.5 -322.5Q1783 -323 1801 -323.5Q1819 -324 1821 -324Q1824 -323 1824 -321Q1824 -312 1706 -297Q1639 -288 1603.5 -283Q1568 -278 1565 -277Q1551 -265 1531 -236Q1511 -207 1491 -171Q1471 -135 1457.5 -102.5Q1444 -70 1444 -52Q1444 -36 1456 -25.5Q1468 -15 1495 -15Q1513 -15 1538 -23Q1563 -31 1585.5 -41.5Q1608 -52 1618 -58Q1644 -74 1675.5 -100.5Q1707 -127 1738 -161Q1752 -175 1757 -175Q1760 -175 1760 -171Q1760 -163 1745 -145Q1721 -116 1691.5 -89.5Q1662 -63 1626 -41Q1585 -16 1547.5 -5Q1510 6 1478 6Z"/><path d="M1780 5Q1756 5 1732 -12Q1708 -29 1705 -52Q1695 -129 1802 -235Q1908 -341 1993 -341Q2016 -341 2029 -330Q2036 -323 2039.5 -311Q2043 -299 2045 -299Q2049 -299 2052 -300.5Q2055 -302 2059 -302Q2071 -302 2080 -293Q2089 -284 2090 -277Q2091 -275 2026 -178Q1961 -83 1967 -49Q1972 -26 1989 -26Q2041 -26 2179 -198Q2182 -202 2185 -202Q2190 -202 2190 -195Q2190 -187 2181 -175Q2054 -4 1986 -4Q1977 -4 1969 -7Q1925 -24 1925 -73Q1925 -90 1929 -107L1867 -47Q1839 -19 1816.5 -7Q1794 5 1780 5ZM1771 -17Q1829 -17 1929 -144L2035 -290Q2027 -304 2009 -304Q1948 -304 1844 -206Q1736 -106 1747 -41Q1752 -17 1771 -17Z"/><path d="M2380 2Q2353 2 2342 -13.5Q2331 -29 2331 -52Q2331 -110 2371 -176L2435 -280Q2367 -230 2300 -155Q2282 -135 2259.5 -108Q2237 -81 2210 -46Q2174 1 2167 1Q2153 1 2144 -11.5Q2135 -24 2135 -34Q2135 -42 2140 -63.5Q2145 -85 2152 -101Q2159 -118 2166.5 -134.5Q2174 -151 2181 -167L2121 -104Q2119 -102 2109 -92Q2099 -82 2093 -82Q2088 -82 2088 -89Q2088 -91 2089.5 -94.5Q2091 -98 2096 -103Q2111 -118 2127 -135Q2143 -152 2160 -174Q2169 -185 2187 -207.5Q2205 -230 2226.5 -256Q2248 -282 2267 -304Q2272 -311 2278 -313.5Q2284 -316 2286 -316Q2313 -316 2313 -295Q2313 -289 2310 -283Q2220 -159 2202 -94Q2318 -210 2388.5 -268.5Q2459 -327 2489 -327Q2505 -327 2513.5 -322Q2522 -317 2522 -303Q2522 -298 2521 -295Q2518 -288 2480 -239Q2457 -211 2439.5 -188Q2422 -165 2411 -148Q2393 -120 2384 -95.5Q2375 -71 2375 -54Q2375 -47 2377 -37Q2379 -27 2389 -27Q2412 -27 2461 -67Q2484 -87 2504 -107.5Q2524 -128 2542 -148Q2546 -152 2555 -163.5Q2564 -175 2566 -175Q2570 -175 2570 -167Q2570 -163 2565.5 -153.5Q2561 -144 2556 -139Q2545 -126 2523.5 -103Q2502 -80 2475.5 -56Q2449 -32 2424 -15Q2399 2 2380 2Z"/></g></mask></defs><g fill="currentColor" mask="url(#footer-sign-mask)"><path d="M279 95Q238 95 177 46Q134 39 103.5 27.5Q73 16 53 0Q25 -24 4 -64Q-17 -104 -17 -141Q-17 -169 -4 -191Q26 -244 72 -244Q107 -244 113 -185Q120 -130 124.5 -97.5Q129 -65 132 -55Q147 -6 183 28Q225 37 274 37Q382 37 481 -4Q523 -22 563 -51Q603 -80 629 -115Q655 -150 655 -183Q655 -230 572 -256L396 -296Q342 -308 309.5 -338.5Q277 -369 277 -408Q277 -468 352 -528Q390 -559 441 -580.5Q492 -602 548.5 -613.5Q605 -625 657 -625Q731 -625 783.5 -602Q836 -579 849 -535Q852 -525 852 -513Q852 -452 791 -428Q754 -413 728 -413Q712 -413 703 -419Q701 -421 701 -424Q701 -431 729 -432Q746 -433 757 -435Q768 -437 773 -439Q811 -459 811 -498Q811 -518 800 -540Q769 -597 645 -597Q600 -597 552 -587.5Q504 -578 461 -559.5Q418 -541 388 -513Q336 -465 336 -427Q336 -398 364.5 -375.5Q393 -353 451 -342L569 -320Q637 -307 679 -281.5Q721 -256 721 -204Q721 -158 698 -118Q675 -78 636.5 -46.5Q598 -15 549 6Q438 55 287 55Q268 55 249 54Q230 53 212 51Q226 59 247.5 67Q269 75 297 82Q300 83 300 86Q300 95 279 95ZM147 18Q120 -12 105 -44Q83 -94 72 -167Q64 -220 55 -220Q47 -220 33.5 -208Q20 -196 20 -157Q20 -81 74 -25Q101 3 147 18Z"/><path d="M795 11Q750 11 750 -46Q750 -68 763.5 -98.5Q777 -129 802 -163Q802 -163 784 -146Q766 -129 743 -103Q739 -99 733 -99Q729 -99 729 -104Q729 -109 738 -121L876 -283Q902 -313 933 -313Q956 -313 956 -295Q956 -288 950 -282Q931 -264 903.5 -231Q876 -198 850 -160Q824 -122 806.5 -87.5Q789 -53 789 -32Q789 -14 801 -14Q808 -14 823 -19.5Q838 -25 863 -42.5Q888 -60 923 -97Q929 -103 955 -133Q981 -163 1025 -219Q1103 -316 1127 -316Q1160 -316 1163 -289Q1165 -280 1121 -230Q1064 -161 1043 -131Q1004 -74 1004 -42Q1004 -20 1019 -20Q1034 -20 1057.5 -34.5Q1081 -49 1107 -71.5Q1133 -94 1157.5 -118.5Q1182 -143 1200 -164Q1206 -171 1212 -171Q1218 -171 1218 -165Q1218 -163 1217 -159Q1216 -155 1211 -150Q1195 -132 1170 -105.5Q1145 -79 1116 -53Q1087 -27 1060 -10Q1033 7 1014 7Q991 7 974 -5.5Q957 -18 957 -40Q957 -62 964 -84.5Q971 -107 975 -123Q928 -68 892.5 -39Q857 -10 833 0.5Q809 11 795 11Z"/><path d="M1249 2Q1220 2 1195 -12.5Q1170 -27 1170 -61Q1170 -108 1203.5 -173Q1237 -238 1280 -308Q1397 -498 1446 -498Q1456 -498 1466.5 -490.5Q1477 -483 1478 -474L1408 -380Q1367 -325 1334 -278.5Q1301 -232 1277 -195Q1265 -176 1250 -152Q1235 -128 1223.5 -102.5Q1212 -77 1212 -51Q1212 -39 1219 -29.5Q1226 -20 1244 -20Q1276 -20 1328 -54.5Q1380 -89 1431 -150Q1436 -156 1442 -161Q1448 -166 1452 -166Q1457 -166 1457 -160Q1457 -157 1450.5 -148.5Q1444 -140 1440 -135L1416 -108Q1396 -86 1368.5 -60Q1341 -34 1310.5 -16Q1280 2 1249 2Z"/><path d="M1478 6Q1446 6 1427.5 -9.5Q1409 -25 1409 -65Q1409 -88 1423 -123.5Q1437 -159 1458 -200Q1479 -241 1500 -281Q1487 -278 1477 -278Q1447 -278 1447 -301Q1447 -312 1455.5 -318Q1464 -324 1471 -325Q1471 -325 1473.5 -325Q1476 -325 1480 -326H1538Q1556 -349 1575 -375Q1602 -409 1618 -415H1621Q1628 -415 1641 -408Q1657 -399 1657 -390Q1657 -377 1609 -323Q1618 -322 1635 -322Q1652 -322 1677 -322Q1689 -322 1711.5 -322Q1734 -322 1758.5 -322.5Q1783 -323 1801 -323.5Q1819 -324 1821 -324Q1824 -323 1824 -321Q1824 -312 1706 -297Q1639 -288 1603.5 -283Q1568 -278 1565 -277Q1551 -265 1531 -236Q1511 -207 1491 -171Q1471 -135 1457.5 -102.5Q1444 -70 1444 -52Q1444 -36 1456 -25.5Q1468 -15 1495 -15Q1513 -15 1538 -23Q1563 -31 1585.5 -41.5Q1608 -52 1618 -58Q1644 -74 1675.5 -100.5Q1707 -127 1738 -161Q1752 -175 1757 -175Q1760 -175 1760 -171Q1760 -163 1745 -145Q1721 -116 1691.5 -89.5Q1662 -63 1626 -41Q1585 -16 1547.5 -5Q1510 6 1478 6Z"/><path d="M1780 5Q1756 5 1732 -12Q1708 -29 1705 -52Q1695 -129 1802 -235Q1908 -341 1993 -341Q2016 -341 2029 -330Q2036 -323 2039.5 -311Q2043 -299 2045 -299Q2049 -299 2052 -300.5Q2055 -302 2059 -302Q2071 -302 2080 -293Q2089 -284 2090 -277Q2091 -275 2026 -178Q1961 -83 1967 -49Q1972 -26 1989 -26Q2041 -26 2179 -198Q2182 -202 2185 -202Q2190 -202 2190 -195Q2190 -187 2181 -175Q2054 -4 1986 -4Q1977 -4 1969 -7Q1925 -24 1925 -73Q1925 -90 1929 -107L1867 -47Q1839 -19 1816.5 -7Q1794 5 1780 5ZM1771 -17Q1829 -17 1929 -144L2035 -290Q2027 -304 2009 -304Q1948 -304 1844 -206Q1736 -106 1747 -41Q1752 -17 1771 -17Z"/><path d="M2380 2Q2353 2 2342 -13.5Q2331 -29 2331 -52Q2331 -110 2371 -176L2435 -280Q2367 -230 2300 -155Q2282 -135 2259.5 -108Q2237 -81 2210 -46Q2174 1 2167 1Q2153 1 2144 -11.5Q2135 -24 2135 -34Q2135 -42 2140 -63.5Q2145 -85 2152 -101Q2159 -118 2166.5 -134.5Q2174 -151 2181 -167L2121 -104Q2119 -102 2109 -92Q2099 -82 2093 -82Q2088 -82 2088 -89Q2088 -91 2089.5 -94.5Q2091 -98 2096 -103Q2111 -118 2127 -135Q2143 -152 2160 -174Q2169 -185 2187 -207.5Q2205 -230 2226.5 -256Q2248 -282 2267 -304Q2272 -311 2278 -313.5Q2284 -316 2286 -316Q2313 -316 2313 -295Q2313 -289 2310 -283Q2220 -159 2202 -94Q2318 -210 2388.5 -268.5Q2459 -327 2489 -327Q2505 -327 2513.5 -322Q2522 -317 2522 -303Q2522 -298 2521 -295Q2518 -288 2480 -239Q2457 -211 2439.5 -188Q2422 -165 2411 -148Q2393 -120 2384 -95.5Q2375 -71 2375 -54Q2375 -47 2377 -37Q2379 -27 2389 -27Q2412 -27 2461 -67Q2484 -87 2504 -107.5Q2524 -128 2542 -148Q2546 -152 2555 -163.5Q2564 -175 2566 -175Q2570 -175 2570 -167Q2570 -163 2565.5 -153.5Q2561 -144 2556 -139Q2545 -126 2523.5 -103Q2502 -80 2475.5 -56Q2449 -32 2424 -15Q2399 2 2380 2Z"/></g></svg></div>
+          </footer>
+  </div>
+</body>
+</html>
