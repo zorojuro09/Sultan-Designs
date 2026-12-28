@@ -30,6 +30,11 @@ The complete screen gallery is already included after Outcome & Reflection, usin
 | Import | File | Export guidance |
 | --- | --- | --- |
 
+## Ingot
+
+| Import | File | Export guidance |
+| --- | --- | --- |
+
 ## AutoPulse
 
 | Import | File | Export guidance |
