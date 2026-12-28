@@ -141,7 +141,6 @@ def render_sturdi_sections(data, list_details, paragraphs):
         ('challenge', 'Challenge', 'The challenge', data['problem']['title'], f'<div class="case-prose">{paragraphs(data["problem"]["paragraphs"])}</div>' + problems(s['problems'])),
         ('approach', 'Approach', 'The approach', data['approachTitle'], list_details(data['process'], 'case-process')),
         ('before-after', 'Before &amp; after', 'Before &amp; after', s['compareTitle'], intro(s['compareIntro']) + compare(s['compare'])),
-        ('structure', 'Structure', 'Structure', s['structureTitle'], intro(s['structureIntro']) + structure(s['structure'])),
         ('sending-money', 'Sending money', 'Key flow', s['flowTitle'], intro(s['flowIntro']) + flow(s['flow'])),
         ('decisions', 'Decisions', 'Design decisions', s['decisionsTitle'], decisions(s['decisions'])),
         ('style-guide', 'Style guide', 'Style guide', s['styleTitle'], intro(s['styleIntro']) + style_guide(s['style'])),

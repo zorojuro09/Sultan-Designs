@@ -149,17 +149,17 @@ def build_page(data, next_data, shell):
     prefix, suffix = shell
     prefix = prefix.replace('<title>Work | Sultan Aleje</title>', f'<title>{h(data["name"])} case study | Sultan Aleje</title>')
     prefix = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{h(data["summary"])}">', prefix)
-    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=7">', prefix)
+    prefix = re.sub(r'(<link rel="stylesheet" href="css/site.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/case-study.css?v=8">', prefix)
     prefix = prefix.replace('<body class="page-work">', f'<body class="page-case" style="--case-accent:{accent};--case-surface:{surface}">')
     prefix = prefix.replace('</head>', '  <script src="js/case-study-outline.js?v=1" defer></script>\n</head>')
     if data.get('headLinks'):
         prefix = prefix.replace('</head>', '  ' + '\n  '.join(data['headLinks']) + '\n</head>')
     if slug == 'nexa':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n  <script src="js/nexa-study.js?v=1" defer></script>\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/nexa-study.css?v=5">\n</head>')
     if slug == 'sturdi':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=3">\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/sturdi-study.css?v=4">\n</head>')
     if slug == 'ingot':
-        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/ingot-study.css?v=1">\n</head>')
+        prefix = prefix.replace('</head>', '  <link rel="stylesheet" href="css/ingot-study.css?v=2">\n</head>')
     prefix, suffix = to_subfolder(prefix), to_subfolder(suffix)
     overview_media = []
     design_media = []
@@ -199,15 +199,14 @@ def build_page(data, next_data, shell):
     if data.get('reflection'):
         sections.append(('reflection', 'Reflection', 'Outcome &amp; reflection', data['outcome']['title'], f'<div class="case-prose">{paragraphs(data["reflection"])}</div>'))
     sub_links = {
-        'research': [('survey', 'Survey'), ('findings', 'Findings'), ('personas', 'Personas')],
-        'structure': [('architecture', 'Architecture'), ('user-flows', 'User flows'), ('task-flows', 'Task flows')],
+        'research': [('survey', 'Survey'), ('findings', 'Findings')],
+        'structure': [('architecture', 'Architecture')],
     }
     toc, body = [], []
     for n, (sid, short, label, title, content) in enumerate(sections, 1):
         label = re.sub(r'^\d\d / ', '', label)
         toc.append(f'<a href="#{sid}">{short}</a>')
         body.append(f'''<section class="case-section" id="{sid}" aria-labelledby="{sid}-heading">
-              <p class="case-section__label mono" data-mono>{label}</p>
               <h2 class="h3" id="{sid}-heading" data-lines>{h(title)}</h2>
               {content}
             </section>''')

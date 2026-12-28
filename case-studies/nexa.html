@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
   <link rel="stylesheet" href="../css/site.css?v=11">
-  <link rel="stylesheet" href="../css/case-study.css?v=7">
+  <link rel="stylesheet" href="../css/case-study.css?v=8">
   <script defer src="../js/vendor/gsap.min.js"></script>
   <script defer src="../js/vendor/ScrollTrigger.min.js"></script>
   <script defer src="../js/vendor/SplitText.min.js"></script>
@@ -24,7 +24,6 @@
   <script defer src="../js/site.js?v=3"></script>
   <script src="../js/case-study-outline.js?v=1" defer></script>
   <link rel="stylesheet" href="../css/nexa-study.css?v=5">
-  <script src="../js/nexa-study.js?v=1" defer></script>
 </head>
 <body class="page-case" style="--case-accent:#347ac3;--case-surface:#eef2f6">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -88,21 +87,17 @@
           </aside>
           <div class="case-content">
             <section class="case-section" id="overview" aria-labelledby="overview-heading">
-              <p class="case-section__label mono" data-mono>Overview</p>
               <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
               <div class="case-prose"><p>NEXA is a team management app concept designed to make workplace communication easier to navigate. It brings departments, workspaces, direct messages and company settings together, with a clearer home screen and a visible Focus control.</p></div><div class="case-audience"><h3>Who it’s for</h3><ul><li>Employees who move between team channels and direct conversations throughout the day.</li><li>Team leads who coordinate work, organize members and onboard new colleagues.</li><li>Students, interns and professionals working in small to mid-size teams.</li></ul></div>
             </section>
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
-              <p class="case-section__label mono" data-mono>The challenge</p>
               <h2 class="h3" id="challenge-heading" data-lines>When every message needs attention.</h2>
               <div class="case-prose"><p>Crowded channels, fragmented conversations and frequent notifications make workplace messaging harder to follow. People need to find the right conversation quickly, while team leads need a clear way to organise members and workspaces.</p></div><ol class="case-goals"><li><h3>Make structure visible</h3><p>Separate company-wide conversations, departments, workspaces and direct messages so people can understand where a discussion belongs.</p></li><li><h3>Protect attention</h3><p>Explore a calmer interface and a Focus feature that helps users manage interruptions without losing access to their team.</p></li><li><h3>Keep common actions close</h3><p>Give messaging, meeting scheduling and workspace switching clear routes from the main experience.</p></li></ol>
             </section>
             <section class="case-section" id="research" aria-labelledby="research-heading">
-              <p class="case-section__label mono" data-mono>Research</p>
               <h2 class="h3" id="research-heading" data-lines>Listening first.</h2>
               
       <section class="nexa-study-block" id="survey" aria-labelledby="survey-heading">
-        <p class="nexa-kicker mono">Survey</p>
         <h3 id="survey-heading">Start with how teams work.</h3>
         <div class="nexa-study-overview">
           <div class="nexa-study-count"><strong>25</strong><span class="mono">Participants</span></div>
@@ -110,7 +105,6 @@
         </div>
       </section>
       <section class="nexa-study-block" id="findings" aria-labelledby="findings-heading">
-        <p class="nexa-kicker mono">Findings</p>
         <h3 id="findings-heading">Busy tools, scattered conversations.</h3>
         <div class="nexa-findings"><div class="nexa-findings__group"><h4 class="nexa-small-heading">Tool usage</h4><ul class="nexa-stats"><li class="nexa-stat" style="--value:60">
               <span class="nexa-stat__ring" aria-hidden="true"></span>
@@ -151,34 +145,12 @@
             </li></ul></div></div>
         <p class="nexa-caption">Share of survey respondents, rounded.</p>
       </section>
-      <section class="nexa-study-block" id="personas" aria-labelledby="personas-heading">
-        <p class="nexa-kicker mono">Personas</p>
-        <h3 id="personas-heading">Two people, two kinds of pressure.</h3>
-        <div class="nexa-personas"><article class="nexa-persona">
-          <header><span class="nexa-persona__avatar" aria-hidden="true">E</span><div><h4>Emily</h4><p>The team lead</p></div></header>
-          <dl>
-            <div><dt>Behaviour</dt><dd><ul class="nexa-list"><li>Spends 3–5 hours a day in messaging apps coordinating tasks.</li></ul></dd></div>
-            <div><dt>Goals</dt><dd><ul class="nexa-list"><li>A tool where the whole team can be onboarded easily.</li></ul></dd></div>
-            <div><dt>What NEXA should do</dt><dd><ul class="nexa-list"><li>Work the same way across phone and desktop.</li><li>Make onboarding simple for new hires.</li></ul></dd></div>
-          </dl>
-        </article><article class="nexa-persona">
-          <header><span class="nexa-persona__avatar" aria-hidden="true">S</span><div><h4>Sultan</h4><p>The distracted employee</p></div></header>
-          <dl>
-            <div><dt>Behaviour</dt><dd><ul class="nexa-list"><li>Spends 5+ hours a day in messaging apps for work.</li><li>Switches between WhatsApp and Teams for social and work chats.</li></ul></dd></div>
-            <div><dt>Goals</dt><dd><ul class="nexa-list"><li>A simple way to stay connected with coworkers.</li><li>Less noise and fewer distractions.</li><li>Chats, calls and notifications in one app.</li></ul></dd></div>
-            <div><dt>What NEXA should do</dt><dd><ul class="nexa-list"><li>Offer a Focus feature.</li><li>Keep the interface clean and minimal.</li><li>Make switching between workspaces easy.</li></ul></dd></div>
-          </dl>
-        </article></div>
-      </section>
     
             </section>
             <section class="case-section" id="structure" aria-labelledby="structure-heading">
-              <p class="case-section__label mono" data-mono>Structure</p>
               <h2 class="h3" id="structure-heading" data-lines>Organising the conversations.</h2>
               
-      <section class="nexa-study-block" id="architecture" aria-labelledby="architecture-heading">
-        <p class="nexa-kicker mono">Information architecture</p>
-        <h3 id="architecture-heading">A place for every conversation.</h3>
+      <section class="nexa-study-block" id="architecture" aria-label="Information architecture">
         <p class="nexa-intro">Account access and workspace setup lead into four main destinations. Team conversations live on Home, while personal conversations, updates and preferences each have their own place.</p>
         <div class="nexa-map" aria-label="NEXA information architecture">
           <div class="nexa-map__entry"><p class="nexa-small-heading">Entry &amp; setup</p><ol class="nexa-route" style="--route-steps:4" aria-label="App entry and workspace setup"><li><span>Splash screen</span></li><li><span>Onboarding · 3 screens</span></li><li><span>Login / Sign up</span></li><li><span>Create / Join workspace</span></li></ol></div>
@@ -198,36 +170,9 @@
         </details></div>
         </div>
       </section>
-      <section class="nexa-study-block" id="user-flows" aria-labelledby="user-flows-heading">
-        <p class="nexa-kicker mono">User flows</p>
-        <h3 id="user-flows-heading">From opening the app to getting things done.</h3>
-        <p class="nexa-intro">Four journeys cover the whole app. Each one follows a task from start to finish, with errors and optional steps noted beside the route they belong to.</p>
-        <div class="nexa-flows" data-nexa-flows>
-          <div class="nexa-flow-tabs" aria-label="Explore NEXA journeys"><button type="button" id="tab-getting-started" class="nexa-flow-tab mono" data-flow-tab="getting-started">Getting started</button><button type="button" id="tab-collaboration" class="nexa-flow-tab mono" data-flow-tab="collaboration">Collaboration</button><button type="button" id="tab-notifications" class="nexa-flow-tab mono" data-flow-tab="notifications">Notifications</button><button type="button" id="tab-settings" class="nexa-flow-tab mono" data-flow-tab="settings">Settings</button></div>
-          <section id="flow-getting-started" class="nexa-flow-panel" data-flow-panel="getting-started" aria-labelledby="flow-heading-getting-started">
-          <header class="nexa-flow-panel__header"><div><h4 id="flow-heading-getting-started">Find your way into a workspace.</h4><p>Splash and onboarding introduce NEXA. Account access then separates returning users from people joining for the first time.</p></div></header>
-          <div class="nexa-flow-track"><h5>Returning user</h5><ol class="nexa-route" style="--route-steps:4" aria-label="Returning user"><li><span>Sign in</span></li><li><span>Account verified</span></li><li><span>Existing workspace?</span></li><li class="nexa-route__decision"><ul aria-label="Alternative outcomes"><li>Yes → Home</li><li>No → Workspace setup</li></ul></li></ol><p class="nexa-route-note"><span>Along the way</span> If sign-in fails, show an error and let the user retry without losing their place.</p></div><div class="nexa-flow-track"><h5>New user</h5><ol class="nexa-route" style="--route-steps:3" aria-label="New user"><li><span>Sign up</span></li><li><span>Account created</span></li><li><span>Workspace setup</span></li></ol><p class="nexa-route-note"><span>Along the way</span> If account creation fails, explain the error and return to sign-up.</p></div><div class="nexa-flow-track"><h5>Create a workspace</h5><ol class="nexa-route" style="--route-steps:4" aria-label="Create a workspace"><li><span>Choose Create</span></li><li><span>Enter details</span></li><li><span>Create workspace &amp; default channel</span></li><li><span>Home</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Inviting teammates is optional after creation. A creation error returns to the details step.</p></div><div class="nexa-flow-track"><h5>Join a workspace</h5><ol class="nexa-route" style="--route-steps:4" aria-label="Join a workspace"><li><span>Choose Join</span></li><li><span>Enter invite code / link</span></li><li><span>Valid invite → Join</span></li><li><span>Home</span></li></ol><p class="nexa-route-note"><span>Along the way</span> An invalid invite returns to the code field with a clear error.</p></div>
-        </section><section id="flow-collaboration" class="nexa-flow-panel" data-flow-panel="collaboration" aria-labelledby="flow-heading-collaboration">
-          <header class="nexa-flow-panel__header"><div><h4 id="flow-heading-collaboration">Get to the right conversation.</h4><p>Channel conversations, direct messages and quick actions share a short route from the main navigation.</p></div></header>
-          <div class="nexa-flow-track"><h5>Workspace &amp; channels</h5><ol class="nexa-route" style="--route-steps:4" aria-label="Workspace &amp; channels"><li><span>Home</span></li><li><span>Select workspace</span></li><li><span>Choose channel</span></li><li><span>Conversation</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Read, send, reply, mention someone, share a file or start a meeting. Switching workspaces returns to the selected workspace’s Home.</p></div><div class="nexa-flow-track"><h5>Direct messages</h5><ol class="nexa-route" style="--route-steps:4" aria-label="Direct messages"><li><span>Direct Messages</span></li><li><span>Conversation list</span></li><li><span>Select conversation</span></li><li><span>Chat</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Send, reply, share files or start a meeting. For a new DM: New message → search/select a person → open chat → type and send. No match shows a no-results state.</p></div><div class="nexa-flow-track"><h5>Create new</h5><ol class="nexa-route" style="--route-steps:4" aria-label="Create new"><li><span>Home → Create new</span></li><li><span>Choose an action</span></li><li><span>Choose people / workspace</span></li><li><span>Conversation / Meeting / Setup</span></li></ol><p class="nexa-route-note"><span>Along the way</span> New message selects a person; Start meeting selects participants or a channel; Add workspace returns to Create or Join.</p></div><div class="nexa-flow-track"><h5>Workspace management</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Workspace management"><li><span>Select workspace</span></li><li><span>Workspace management</span></li><li><span>Choose management action</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Add teammates, manage members, create channels, edit the workspace or open workspace settings.</p></div>
-        </section><section id="flow-notifications" class="nexa-flow-panel" data-flow-panel="notifications" aria-labelledby="flow-heading-notifications">
-          <header class="nexa-flow-panel__header"><div><h4 id="flow-heading-notifications">Turn an update into an action.</h4><p>Notifications lead back to their context, so the user can act without searching for the original conversation.</p></div></header>
-          <div class="nexa-flow-track"><h5>Find an update</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Find an update"><li><span>Notifications</span></li><li><span>List &amp; optional filter</span></li><li><span>Select update</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Filter by All, Workspace Activity or Direct Messages.</p></div><div class="nexa-flow-track"><h5>Mentions, replies &amp; files</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Mentions, replies &amp; files"><li><span>Select notification</span></li><li><span>Identify update type</span></li><li><span>Open related message / channel / file</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Mentions open the referenced message or channel. Replies open the conversation; file updates open the related channel or file.</p></div><div class="nexa-flow-track"><h5>Meeting invite</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Meeting invite"><li><span>Open invite</span></li><li><span>Accept or decline?</span></li><li class="nexa-route__decision"><ul aria-label="Alternative outcomes"><li>Accept → Meeting / Calendar</li><li>Decline → Update notification</li></ul></li></ol><p class="nexa-route-note"><span>Along the way</span> The invite leads to a meeting or calendar on acceptance, or records the declined invitation.</p></div>
-        </section><section id="flow-settings" class="nexa-flow-panel" data-flow-panel="settings" aria-labelledby="flow-heading-settings">
-          <header class="nexa-flow-panel__header"><div><h4 id="flow-heading-settings">Keep personal controls together.</h4><p>Settings groups account details, everyday preferences, security and support into predictable routes.</p></div></header>
-          <div class="nexa-flow-track"><h5>Profile &amp; preferences</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Profile &amp; preferences"><li><span>Settings</span></li><li><span>Profile / App Preferences</span></li><li><span>Edit profile / Adjust preferences</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Preferences include theme, language and data usage.</p></div><div class="nexa-flow-track"><h5>Security &amp; support</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Security &amp; support"><li><span>Settings</span></li><li><span>Privacy &amp; Security / Help &amp; Support</span></li><li><span>Choose a control / Get help</span></li></ol><p class="nexa-route-note"><span>Along the way</span> Security: two-factor authentication, discoverability and session history. Support: FAQs, contact support and report a problem.</p></div><div class="nexa-flow-track"><h5>Log out</h5><ol class="nexa-route" style="--route-steps:3" aria-label="Log out"><li><span>Settings → Logout</span></li><li><span>Confirm?</span></li><li class="nexa-route__decision"><ul aria-label="Alternative outcomes"><li>Yes → Login</li><li>No → Settings</li></ul></li></ol><p class="nexa-route-note"><span>Along the way</span> Confirmation gives the user a way to cancel and remain in the app.</p></div>
-        </section>
-        </div>
-      </section>
-      <section class="nexa-study-block" id="task-flows" aria-labelledby="task-flows-heading">
-        <p class="nexa-kicker mono">Task flows</p>
-        <h3 id="task-flows-heading">The two most common jobs, step by step.</h3>
-        <div class="nexa-taskflows"><div class="nexa-flow-track"><h5>Send a quick message to a colleague</h5><ol class="nexa-route" style="--route-steps:5" aria-label="Send a quick message to a colleague"><li><span>Open NEXA</span></li><li><span>Tap the DM icon</span></li><li><span>Choose a contact</span></li><li><span>Type the message</span></li><li><span>Press Send</span></li></ol></div><div class="nexa-flow-track"><h5>Schedule a meeting</h5><ol class="nexa-route" style="--route-steps:5" aria-label="Schedule a meeting"><li><span>Open the Home screen</span></li><li><span>Tap the + button</span></li><li><span>Tap “Schedule a meeting”</span></li><li><span>Fill in the time and details</span></li><li><span>Tap Save</span></li></ol></div></div>
-      </section>
     
             </section>
             <section class="case-section" id="design" aria-labelledby="design-heading">
-              <p class="case-section__label mono" data-mono>The design</p>
               <h2 class="h3" id="design-heading" data-lines>A workspace with clearer routes.</h2>
               <section class="nexa-screen-showcase" id="media-wireframe-sequence" data-media-slot="wireframe-sequence" aria-labelledby="nexa-wireframe-sequence-heading">
           <header><h3 id="nexa-wireframe-sequence-heading">From wireframes to structure</h3><p>Wireframes establish the hierarchy and main routes before visual detail is added.</p></header>
@@ -278,12 +223,10 @@
         </section>
             </section>
             <section class="case-section" id="reflection" aria-labelledby="reflection-heading">
-              <p class="case-section__label mono" data-mono>Outcome &amp; reflection</p>
               <h2 class="h3" id="reflection-heading" data-lines>A complete interface direction</h2>
               <div class="case-prose"><p>A useful next step would be testing whether new users can identify the right department or workspace and send a first message without guidance.</p><p>Focus behavior would also need validation: which interruptions should pause, which should remain visible, and how should users understand the difference?</p></div>
             </section>
             <section class="case-section nexa-full-showcase" id="all-screens" aria-labelledby="all-screens-heading">
-      <p class="case-section__label mono" data-mono>All screens</p>
       <h2 class="h3" id="all-screens-heading" data-lines>The complete experience.</h2>
       <ol class="nexa-screen-grid nexa-full-screen-grid" aria-label="All NEXA screens in sequence"><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%201.png" target="_blank" rel="noopener" aria-label="View NEXA screen 01 at full size (opens in a new tab)">
@@ -294,164 +237,28 @@
             <img src="../assets/images/NEXA%202.png" alt="NEXA interface screen 02" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%203.png" target="_blank" rel="noopener" aria-label="View NEXA screen 03 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%203.png" alt="NEXA interface screen 03" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%204.png" target="_blank" rel="noopener" aria-label="View NEXA screen 04 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%204.png" alt="NEXA interface screen 04" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%205.png" target="_blank" rel="noopener" aria-label="View NEXA screen 05 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%205.png" alt="NEXA interface screen 05" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%206.png" target="_blank" rel="noopener" aria-label="View NEXA screen 06 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%206.png" alt="NEXA interface screen 06" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%207.png" target="_blank" rel="noopener" aria-label="View NEXA screen 07 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%207.png" alt="NEXA interface screen 07" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%208.png" target="_blank" rel="noopener" aria-label="View NEXA screen 08 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%208.png" alt="NEXA interface screen 08" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%209.png" target="_blank" rel="noopener" aria-label="View NEXA screen 09 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%209.png" alt="NEXA interface screen 09" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2010.png" target="_blank" rel="noopener" aria-label="View NEXA screen 10 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2010.png" alt="NEXA interface screen 10" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%2011.png" target="_blank" rel="noopener" aria-label="View NEXA screen 11 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%2011.png" alt="NEXA interface screen 11" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2012.png" target="_blank" rel="noopener" aria-label="View NEXA screen 12 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2012.png" alt="NEXA interface screen 12" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2013.png" target="_blank" rel="noopener" aria-label="View NEXA screen 13 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2013.png" alt="NEXA interface screen 13" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2014.png" target="_blank" rel="noopener" aria-label="View NEXA screen 14 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2014.png" alt="NEXA interface screen 14" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2015.png" target="_blank" rel="noopener" aria-label="View NEXA screen 15 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2015.png" alt="NEXA interface screen 15" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2016.png" target="_blank" rel="noopener" aria-label="View NEXA screen 16 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2016.png" alt="NEXA interface screen 16" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2017.png" target="_blank" rel="noopener" aria-label="View NEXA screen 17 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2017.png" alt="NEXA interface screen 17" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2018.png" target="_blank" rel="noopener" aria-label="View NEXA screen 18 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2018.png" alt="NEXA interface screen 18" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2019.png" target="_blank" rel="noopener" aria-label="View NEXA screen 19 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2019.png" alt="NEXA interface screen 19" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2020.png" target="_blank" rel="noopener" aria-label="View NEXA screen 20 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2020.png" alt="NEXA interface screen 20" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2021.png" target="_blank" rel="noopener" aria-label="View NEXA screen 21 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2021.png" alt="NEXA interface screen 21" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2022.png" target="_blank" rel="noopener" aria-label="View NEXA screen 22 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2022.png" alt="NEXA interface screen 22" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2023.png" target="_blank" rel="noopener" aria-label="View NEXA screen 23 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2023.png" alt="NEXA interface screen 23" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2024.png" target="_blank" rel="noopener" aria-label="View NEXA screen 24 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2024.png" alt="NEXA interface screen 24" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2025.png" target="_blank" rel="noopener" aria-label="View NEXA screen 25 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2025.png" alt="NEXA interface screen 25" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%2026.png" target="_blank" rel="noopener" aria-label="View NEXA screen 26 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%2026.png" alt="NEXA interface screen 26" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2027.png" target="_blank" rel="noopener" aria-label="View NEXA screen 27 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2027.png" alt="NEXA interface screen 27" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2028.png" target="_blank" rel="noopener" aria-label="View NEXA screen 28 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2028.png" alt="NEXA interface screen 28" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2029.png" target="_blank" rel="noopener" aria-label="View NEXA screen 29 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2029.png" alt="NEXA interface screen 29" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2030.png" target="_blank" rel="noopener" aria-label="View NEXA screen 30 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2030.png" alt="NEXA interface screen 30" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2031.png" target="_blank" rel="noopener" aria-label="View NEXA screen 31 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2031.png" alt="NEXA interface screen 31" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2032.png" target="_blank" rel="noopener" aria-label="View NEXA screen 32 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2032.png" alt="NEXA interface screen 32" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2033.png" target="_blank" rel="noopener" aria-label="View NEXA screen 33 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2033.png" alt="NEXA interface screen 33" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2034.png" target="_blank" rel="noopener" aria-label="View NEXA screen 34 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2034.png" alt="NEXA interface screen 34" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%2035.png" target="_blank" rel="noopener" aria-label="View NEXA screen 35 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%2035.png" alt="NEXA interface screen 35" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2036.png" target="_blank" rel="noopener" aria-label="View NEXA screen 36 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2036.png" alt="NEXA interface screen 36" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2037.png" target="_blank" rel="noopener" aria-label="View NEXA screen 37 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2037.png" alt="NEXA interface screen 37" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%2038.png" target="_blank" rel="noopener" aria-label="View NEXA screen 38 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%2038.png" alt="NEXA interface screen 38" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2039.png" target="_blank" rel="noopener" aria-label="View NEXA screen 39 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2039.png" alt="NEXA interface screen 39" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2040.png" target="_blank" rel="noopener" aria-label="View NEXA screen 40 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2040.png" alt="NEXA interface screen 40" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
           <a class="nexa-screen__image" href="../assets/images/NEXA%2041.png" target="_blank" rel="noopener" aria-label="View NEXA screen 41 at full size (opens in a new tab)">
             <img src="../assets/images/NEXA%2041.png" alt="NEXA interface screen 41" width="303" height="658" loading="lazy" decoding="async">
-          </a>
-        </li><li class="nexa-screen">
-          <a class="nexa-screen__image" href="../assets/images/NEXA%2042.png" target="_blank" rel="noopener" aria-label="View NEXA screen 42 at full size (opens in a new tab)">
-            <img src="../assets/images/NEXA%2042.png" alt="NEXA interface screen 42" width="303" height="658" loading="lazy" decoding="async">
           </a>
         </li></ol>
     </section>

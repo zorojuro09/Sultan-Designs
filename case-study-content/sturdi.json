@@ -169,7 +169,7 @@
         "label": "Done"
       }
     ],
-    "decisionsTitle": "Four choices that shaped it.",
+    "decisionsTitle": "The choices that shaped it.",
     "decisions": [
       {
         "title": "A wallet that looks like one",
@@ -208,19 +208,6 @@
         "alts": [
           "USD card",
           "USD card, frozen"
-        ]
-      },
-      {
-        "title": "No dead ends",
-        "body": "When there’s nothing to show, or the answer is no, the screen explains why and offers something useful to do.",
-        "tint": "#C7F0D2",
-        "images": [
-          "dec-no-dead-ends-1",
-          "dec-no-dead-ends-2"
-        ],
-        "alts": [
-          "Home for a new user with an empty balance and a way to unlock loans",
-          "Not eligible yet: what held you back and how to qualify"
         ]
       }
     ],
@@ -313,40 +300,20 @@
         "alt": "Welcome"
       },
       {
-        "image": "phone-number",
-        "alt": "Sign up: phone number"
-      },
-      {
         "image": "selfie",
         "alt": "Selfie check"
-      },
-      {
-        "image": "verifying",
-        "alt": "Checking your details"
       },
       {
         "image": "home-usd",
         "alt": "Home in dollars"
       },
       {
-        "image": "notifications",
-        "alt": "Notifications"
-      },
-      {
         "image": "fund-wallet",
         "alt": "Add money"
       },
       {
-        "image": "convert",
-        "alt": "Convert naira and dollars"
-      },
-      {
         "image": "credit",
         "alt": "Credit"
-      },
-      {
-        "image": "checking",
-        "alt": "Finding your loan offers"
       },
       {
         "image": "loan-sent",
@@ -355,18 +322,6 @@
       {
         "image": "card-ready",
         "alt": "Your card is ready"
-      },
-      {
-        "image": "card-payment",
-        "alt": "Card payment details"
-      },
-      {
-        "image": "card-limits",
-        "alt": "Card limits"
-      },
-      {
-        "image": "advisory",
-        "alt": "Advisory"
       },
       {
         "image": "profile",
