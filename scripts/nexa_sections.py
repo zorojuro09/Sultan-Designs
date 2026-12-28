@@ -50,7 +50,6 @@ def render_nexa_research():
         </article>''')
     return f'''
       <section class="nexa-study-block" id="survey" aria-labelledby="survey-heading">
-        <p class="nexa-kicker mono">Survey</p>
         <h3 id="survey-heading">Start with how teams work.</h3>
         <div class="nexa-study-overview">
           <div class="nexa-study-count"><strong>{study['participants']}</strong><span class="mono">Participants</span></div>
@@ -58,15 +57,9 @@ def render_nexa_research():
         </div>
       </section>
       <section class="nexa-study-block" id="findings" aria-labelledby="findings-heading">
-        <p class="nexa-kicker mono">Findings</p>
         <h3 id="findings-heading">Busy tools, scattered conversations.</h3>
         <div class="nexa-findings">{''.join(groups)}</div>
         <p class="nexa-caption">Share of survey respondents, rounded.</p>
-      </section>
-      <section class="nexa-study-block" id="personas" aria-labelledby="personas-heading">
-        <p class="nexa-kicker mono">Personas</p>
-        <h3 id="personas-heading">Two people, two kinds of pressure.</h3>
-        <div class="nexa-personas">{''.join(personas)}</div>
       </section>
     '''
 
@@ -97,9 +90,7 @@ def render_nexa_structure():
         </section>''')
     taskflows = ''.join(f'''<div class="nexa-flow-track"><h5>{h(flow['title'])}</h5>{route(flow['steps'], flow['title'])}</div>''' for i, flow in enumerate(data.get('taskflows', []), 1))
     return f'''
-      <section class="nexa-study-block" id="architecture" aria-labelledby="architecture-heading">
-        <p class="nexa-kicker mono">Information architecture</p>
-        <h3 id="architecture-heading">A place for every conversation.</h3>
+      <section class="nexa-study-block" id="architecture" aria-label="Information architecture">
         <p class="nexa-intro">Account access and workspace setup lead into four main destinations. Team conversations live on Home, while personal conversations, updates and preferences each have their own place.</p>
         <div class="nexa-map" aria-label="NEXA information architecture">
           <div class="nexa-map__entry"><p class="nexa-small-heading">Entry &amp; setup</p>{route(data['architecture']['entry'], 'App entry and workspace setup')}</div>
@@ -107,27 +98,13 @@ def render_nexa_structure():
           <div class="nexa-map__branches">{''.join(branches)}</div>
         </div>
       </section>
-      <section class="nexa-study-block" id="user-flows" aria-labelledby="user-flows-heading">
-        <p class="nexa-kicker mono">User flows</p>
-        <h3 id="user-flows-heading">From opening the app to getting things done.</h3>
-        <p class="nexa-intro">Four journeys cover the whole app. Each one follows a task from start to finish, with errors and optional steps noted beside the route they belong to.</p>
-        <div class="nexa-flows" data-nexa-flows>
-          <div class="nexa-flow-tabs" aria-label="Explore NEXA journeys">{''.join(tabs)}</div>
-          {''.join(panels)}
-        </div>
-      </section>
-      <section class="nexa-study-block" id="task-flows" aria-labelledby="task-flows-heading">
-        <p class="nexa-kicker mono">Task flows</p>
-        <h3 id="task-flows-heading">The two most common jobs, step by step.</h3>
-        <div class="nexa-taskflows">{taskflows}</div>
-      </section>
     '''
 
 
 def render_nexa_screens(config):
     root = Path(__file__).resolve().parents[1]
     screens = []
-    for number in range(config['first'], config['last'] + 1):
+    for number in config.get('pick') or range(config['first'], config['last'] + 1):
         filename = config['filenamePattern'].format(number=number)
         path = (root / filename).resolve()
         if not path.is_relative_to((root / 'assets/images').resolve()) or not path.is_file():
@@ -139,7 +116,6 @@ def render_nexa_screens(config):
           </a>
         </li>''')
     return f'''<section class="case-section nexa-full-showcase" id="all-screens" aria-labelledby="all-screens-heading">
-      <p class="case-section__label mono" data-mono>All screens</p>
       <h2 class="h3" id="all-screens-heading" data-lines>The complete experience.</h2>
       <ol class="nexa-screen-grid nexa-full-screen-grid" aria-label="All NEXA screens in sequence">{''.join(screens)}</ol>
     </section>'''

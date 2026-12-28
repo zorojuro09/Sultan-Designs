@@ -179,19 +179,14 @@ def screens(items):
 def render_ingot_sections(data, list_details, paragraphs):
     s = data['ingot']
     return [
-        ('overview', 'Overview', 'Overview', 'The project.', f'<div class="case-prose">{paragraphs(data["overview"])}</div>'),
+        ('overview', 'Overview', 'Overview', 'The project.', f'<div class="case-prose">{paragraphs(data["overview"][:1])}</div>'),
         ('challenge', 'Challenge', 'The challenge', data['problem']['title'], f'<div class="case-prose">{paragraphs(data["problem"]["paragraphs"])}</div>' + cards(s['problems'])),
         ('approach', 'Approach', 'The approach', data['approachTitle'], list_details(data['process'], 'case-process')),
-        ('process', 'Process', 'Process', s['processTitle'], intro(s['processIntro']) + process(s)),
-        ('structure', 'Structure', 'Structure', s['structureTitle'], intro(s['structureIntro']) + structure(s['tabs'])),
-        ('user-flow', 'User flow', 'User flow', s['journeysTitle'], intro(s['journeysIntro']) + journeys(s['journeys'])),
         ('naira-to-bitcoin', 'Naira to Bitcoin', 'Key flow', s['nairaTitle'], intro(s['nairaIntro']) + naira(s['nairaFlows'])),
-        ('trading', 'Trading', 'Trading', s['tradeTitle'], intro(s['tradeIntro']) + phone_row(s['trade'])),
         ('decisions', 'Decisions', 'Design decisions', s['decisionsTitle'], decisions(s['decisions'])),
         ('before-after', 'Before &amp; after', 'Before &amp; after', s['compareTitle'], before_after(s)),
         ('errors', 'Errors', 'When things go wrong', s['statesTitle'], intro(s['statesIntro']) + states(s['states'])),
         ('style-guide', 'Visual system', 'Visual system', s['styleTitle'], intro(s['styleIntro']) + style_guide(s)),
         ('brand', 'Logo &amp; coins', 'Logo &amp; coins', s['brandTitle'], f'<div class="case-prose">{paragraphs(s["brand"])}</div>' + brand(s)),
         ('screens', 'Screens', 'More screens', s['screensTitle'], screens(s['screens'])),
-        ('takeaways', 'Takeaways', 'Takeaways', 'What I learned.', cards(s['takeaways'], 'ig-cards ig-cards--plain') + f'<p class="ig-note">{h(s["note"])}</p>'),
     ]

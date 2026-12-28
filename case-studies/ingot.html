@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap">
   <link rel="stylesheet" href="../css/site.css?v=11">
-  <link rel="stylesheet" href="../css/case-study.css?v=7">
+  <link rel="stylesheet" href="../css/case-study.css?v=8">
   <script defer src="../js/vendor/gsap.min.js"></script>
   <script defer src="../js/vendor/ScrollTrigger.min.js"></script>
   <script defer src="../js/vendor/SplitText.min.js"></script>
@@ -23,7 +23,7 @@
   <script defer src="../js/vendor/lenis.min.js"></script>
   <script defer src="../js/site.js?v=3"></script>
   <script src="../js/case-study-outline.js?v=1" defer></script>
-  <link rel="stylesheet" href="../css/ingot-study.css?v=1">
+  <link rel="stylesheet" href="../css/ingot-study.css?v=2">
 </head>
 <body class="page-case" style="--case-accent:#dd9201;--case-surface:#eeeeee">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -79,83 +79,29 @@
               <a href="#overview">Overview</a>
               <a href="#challenge">Challenge</a>
               <a href="#approach">Approach</a>
-              <a href="#process">Process</a>
-              <a href="#structure">Structure</a>
-              <a href="#user-flow">User flow</a>
               <a href="#naira-to-bitcoin">Naira to Bitcoin</a>
-              <a href="#trading">Trading</a>
               <a href="#decisions">Decisions</a>
               <a href="#before-after">Before &amp; after</a>
               <a href="#errors">Errors</a>
               <a href="#style-guide">Visual system</a>
               <a href="#brand">Logo &amp; coins</a>
               <a href="#screens">Screens</a>
-              <a href="#takeaways">Takeaways</a>
             </nav>
           </aside>
           <div class="case-content">
             <section class="case-section" id="overview" aria-labelledby="overview-heading">
-              <p class="case-section__label mono" data-mono>Overview</p>
               <h2 class="h3" id="overview-heading" data-lines>The project.</h2>
-              <div class="case-prose"><p>Ingot is a crypto app for people whose money starts in a bank account, not on an exchange. You put in naira, buy a coin, and trade, swap, send or cash out from one place.</p><p>The aim was to make a first purchase feel as simple as a bank transfer, and still leave room to trade properly.</p></div>
+              <div class="case-prose"><p>Ingot is a crypto app for people whose money starts in a bank account, not on an exchange. You put in naira, buy a coin, and trade, swap, send or cash out from one place.</p></div>
             </section>
             <section class="case-section" id="challenge" aria-labelledby="challenge-heading">
-              <p class="case-section__label mono" data-mono>The challenge</p>
               <h2 class="h3" id="challenge-heading" data-lines>A first coin asks a lot.</h2>
               <div class="case-prose"><p>Buying a first coin asks a lot of someone who has never done it before.</p></div><ul class="ig-cards"><li class="ig-card"><h3>Money starts in a bank</h3><p>People have naira. Many crypto apps open on wallets and coin addresses.</p></li><li class="ig-card"><h3>The words are new</h3><p>Network, slippage and limit order mean nothing on day one.</p></li><li class="ig-card"><h3>Mistakes can be final</h3><p>Coins sent to the wrong address or network usually can’t be pulled back.</p></li></ul>
             </section>
             <section class="case-section" id="approach" aria-labelledby="approach-heading">
-              <p class="case-section__label mono" data-mono>The approach</p>
               <h2 class="h3" id="approach-heading" data-lines>What I aimed for.</h2>
               <ol class="case-process"><li><div><h3>Start from naira</h3><p>The first deposit and the first buy both begin with an amount in naira.</p></div></li><li><div><h3>Ask one thing per screen</h3><p>Pick a coin, then an amount, then check it. Each step has one main button.</p></div></li><li><div><h3>Explain in place</h3><p>A hard word gets one plain line, right where it shows up.</p></div></li><li><div><h3>Slow down the risky parts</h3><p>The more final an action is, the more it takes to confirm it.</p></div></li></ol>
             </section>
-            <section class="case-section" id="process" aria-labelledby="process-heading">
-              <p class="case-section__label mono" data-mono>Process</p>
-              <h2 class="h3" id="process-heading" data-lines>Look first, then flows.</h2>
-              <div class="case-prose"><p>Look first, then flows, then every state a flow can end in.</p></div><ul class="ig-cards ig-cards--four ig-cards--plain"><li class="ig-card"><h3>Set the look</h3><p>Home, market and swap came first. They fixed the colour, type and cards.</p></li><li class="ig-card"><h3>Map the flows</h3><p>Each journey was laid out from the first tap to the last screen.</p></li><li class="ig-card"><h3>Design every state</h3><p>Flows got their success, error and empty screens.</p></li><li class="ig-card"><h3>Refine</h3><p>Spacing, names and the network step all changed after review.</p></li></ul><h3 class="ig-sub">First direction</h3><ol class="ig-row ig-row--five"><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-home.webp" alt="First version of the home screen" width="600" height="1264" loading="lazy" decoding="async">
-                  
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-market.webp" alt="First version of the market screen" width="600" height="1264" loading="lazy" decoding="async">
-                  
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-swap.webp" alt="First version of the swap screen" width="600" height="1264" loading="lazy" decoding="async">
-                  
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-confirm.webp" alt="First version of the swap confirmation" width="600" height="1264" loading="lazy" decoding="async">
-                  
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/orig-success.webp" alt="First version of the swap success screen" width="600" height="1264" loading="lazy" decoding="async">
-                  
-                </li></ol>
-            </section>
-            <section class="case-section" id="structure" aria-labelledby="structure-heading">
-              <p class="case-section__label mono" data-mono>Structure</p>
-              <h2 class="h3" id="structure-heading" data-lines>Five tabs, one job each.</h2>
-              <div class="case-prose"><p>Trade takes the middle button, so it’s one tap away from every tab.</p></div><ul class="ig-tabs" aria-label="App structure"><li class="ig-tab">
-                  <p class="ig-tab__name">Home</p>
-                  <ul><li>Portfolio</li><li>Deposit</li><li>Withdraw</li><li>Watchlist</li><li>Notifications</li></ul>
-                </li><li class="ig-tab">
-                  <p class="ig-tab__name">Market</p>
-                  <ul><li>Search and filter</li><li>Coin page</li><li>Buy and sell</li><li>Price alerts</li></ul>
-                </li><li class="ig-tab is-main">
-                  <p class="ig-tab__name">Trade</p>
-                  <ul><li>Chart</li><li>Order book</li><li>Market orders</li><li>Limit orders</li><li>Order history</li></ul>
-                </li><li class="ig-tab">
-                  <p class="ig-tab__name">Assets</p>
-                  <ul><li>Balances</li><li>Deposit and send</li><li>Swap</li><li>Activity</li><li>Receipts</li></ul>
-                </li><li class="ig-tab">
-                  <p class="ig-tab__name">Settings</p>
-                  <ul><li>Profile</li><li>Security</li><li>Payment methods</li><li>Currency</li><li>Help</li></ul>
-                </li></ul>
-            </section>
-            <section class="case-section" id="user-flow" aria-labelledby="user-flow-heading">
-              <p class="case-section__label mono" data-mono>User flow</p>
-              <h2 class="h3" id="user-flow-heading" data-lines>The main journeys.</h2>
-              <div class="case-prose"><p>Every one ends on a screen that says what happened.</p></div><ul class="ig-journeys"><li class="ig-journey"><p class="ig-journey__name">Sign up</p><ol class="ig-chips"><li class="ig-chip is-end">Intro</li><li class="ig-chip">Email</li><li class="ig-chip">Passcode</li><li class="ig-chip">Face ID</li><li class="ig-chip">Verify ID</li><li class="ig-chip is-end">Home</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Deposit</p><ol class="ig-chips"><li class="ig-chip is-end">Home</li><li class="ig-chip">Bank transfer</li><li class="ig-chip">Amount</li><li class="ig-chip">Bank details</li><li class="ig-chip is-end">Received</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Buy</p><ol class="ig-chips"><li class="ig-chip is-end">Market</li><li class="ig-chip">Coin</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Bought</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Trade</p><ol class="ig-chips"><li class="ig-chip is-end">Trade</li><li class="ig-chip">Pair</li><li class="ig-chip">Order type</li><li class="ig-chip">Price</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Order placed</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Swap</p><ol class="ig-chips"><li class="ig-chip is-end">Assets</li><li class="ig-chip">Two coins</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Swapped</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Send</p><ol class="ig-chips"><li class="ig-chip is-end">Assets</li><li class="ig-chip">Coin</li><li class="ig-chip">Network</li><li class="ig-chip">Address</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip">Passcode</li><li class="ig-chip is-end">Sent</li></ol></li><li class="ig-journey"><p class="ig-journey__name">Withdraw</p><ol class="ig-chips"><li class="ig-chip is-end">Home</li><li class="ig-chip">To your bank</li><li class="ig-chip">Amount</li><li class="ig-chip">Swipe</li><li class="ig-chip is-end">Sent</li></ol></li></ul>
-            </section>
             <section class="case-section" id="naira-to-bitcoin" aria-labelledby="naira-to-bitcoin-heading">
-              <p class="case-section__label mono" data-mono>Key flow</p>
               <h2 class="h3" id="naira-to-bitcoin-heading" data-lines>From naira to Bitcoin.</h2>
               <div class="case-prose"><p>The most important journey in the app. It starts with a bank transfer and ends with a coin.</p></div><h3 class="ig-sub">Put naira in</h3><ol class="ig-row"><li>
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/dep-1.webp" alt="Pick how to pay in" width="600" height="1264" loading="lazy" decoding="async">
@@ -183,36 +129,9 @@
                   <p class="ig-row__label">See what you got</p>
                 </li></ol>
             </section>
-            <section class="case-section" id="trading" aria-labelledby="trading-heading">
-              <p class="case-section__label mono" data-mono>Trading</p>
-              <h2 class="h3" id="trading-heading" data-lines>Setting your own price.</h2>
-              <div class="case-prose"><p>A limit order buys only when a coin reaches the price you choose. The form asks for a price and an amount, and works out the rest.</p></div><ol class="ig-row"><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-1.webp" alt="Watch the market" width="600" height="1264" loading="lazy" decoding="async">
-                  <p class="ig-row__label">Watch the market</p>
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-2.webp" alt="Set a price" width="600" height="1264" loading="lazy" decoding="async">
-                  <p class="ig-row__label">Set a price</p>
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-3.webp" alt="Check the order" width="600" height="1264" loading="lazy" decoding="async">
-                  <p class="ig-row__label">Check the order</p>
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-4.webp" alt="Let it wait" width="600" height="1264" loading="lazy" decoding="async">
-                  <p class="ig-row__label">Let it wait</p>
-                </li></ol>
-            </section>
             <section class="case-section" id="decisions" aria-labelledby="decisions-heading">
-              <p class="case-section__label mono" data-mono>Design decisions</p>
-              <h2 class="h3" id="decisions-heading" data-lines>Five choices that shaped the app.</h2>
-              <div class="ig-decisions"><div class="ig-decision" style="--stage:#F8E9CC">
-                <div class="ig-decision__text">
-                  <h3>A step for the network</h3>
-                  <p>The same coin can move on several networks, and the wrong one can lose it. So the network gets its own screen, with help if you’re not sure.</p><p>Bitcoin only has one here, so it skips the step.</p>
-                </div>
-                <div class="ig-stage">
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-network-1.webp" alt="Choose network screen" width="600" height="1264" loading="lazy" decoding="async">
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-network-2.webp" alt="Which network help sheet" width="600" height="1264" loading="lazy" decoding="async">
-                </div>
-              </div><div class="ig-decision ig-decision--flip is-dark" style="--stage:#000000">
+              <h2 class="h3" id="decisions-heading" data-lines>The choices that shaped it.</h2>
+              <div class="ig-decisions"><div class="ig-decision is-dark" style="--stage:#000000">
                 <div class="ig-decision__text">
                   <h3>Swipe, then passcode</h3>
                   <p>Buying, selling, swapping and sending all take a swipe, so a stray tap can’t spend money.</p><p>Coins sent to someone else can’t be called back, so sending asks for the passcode too.</p>
@@ -221,7 +140,7 @@
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-swipe-1.webp" alt="Confirm send screen with swipe to send" width="600" height="1264" loading="lazy" decoding="async">
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-swipe-2.webp" alt="Enter passcode screen" width="600" height="1264" loading="lazy" decoding="async">
                 </div>
-              </div><div class="ig-decision is-dark" style="--stage:#DD9201">
+              </div><div class="ig-decision ig-decision--flip is-dark" style="--stage:#DD9201">
                 <div class="ig-decision__text">
                   <h3>A quick buy and a full trade</h3>
                   <p>New to this? Pick a coin, type an amount in naira and swipe.</p><p>Want more control? Trade has the candles, the order book and limit orders.</p>
@@ -229,15 +148,6 @@
                 <div class="ig-stage">
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/buy-2.webp" alt="Buy Bitcoin amount screen" width="600" height="1264" loading="lazy" decoding="async">
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/limit-1.webp" alt="Trade screen with candles and order book" width="600" height="1264" loading="lazy" decoding="async">
-                </div>
-              </div><div class="ig-decision ig-decision--flip" style="--stage:#F5F5F5">
-                <div class="ig-decision__text">
-                  <h3>Hard words, one line each</h3>
-                  <p>Market, limit and slippage each get a short line under the name, on the screen where you choose.</p>
-                </div>
-                <div class="ig-stage">
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-words-1.webp" alt="Order type sheet explaining market and limit" width="600" height="1264" loading="lazy" decoding="async">
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/dec-words-2.webp" alt="Slippage sheet" width="600" height="1264" loading="lazy" decoding="async">
                 </div>
               </div><div class="ig-decision" style="--stage:#FDF6EA">
                 <div class="ig-decision__text">
@@ -251,7 +161,6 @@
               </div></div>
             </section>
             <section class="case-section" id="before-after" aria-labelledby="before-after-heading">
-              <p class="case-section__label mono" data-mono>Before &amp; after</p>
               <h2 class="h3" id="before-after-heading" data-lines>How two screens changed.</h2>
               <div class="ig-compare">
                 <div class="ig-compare__text">
@@ -272,16 +181,11 @@
               </div>
             </section>
             <section class="case-section" id="errors" aria-labelledby="errors-heading">
-              <p class="case-section__label mono" data-mono>When things go wrong</p>
               <h2 class="h3" id="errors-heading" data-lines>When things go wrong.</h2>
               <div class="case-prose"><p>Errors say what happened and what to do next. Empty screens point somewhere useful.</p></div><ul class="ig-states"><li>
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/err-address.webp" alt="Wrong address screen" width="600" height="1264" loading="lazy" decoding="async">
                   <h3>Wrong address</h3>
                   <p>Caught before the amount, and it names the network the address belongs to.</p>
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/err-money.webp" alt="Not enough money screen" width="600" height="1264" loading="lazy" decoding="async">
-                  <h3>Not enough money</h3>
-                  <p>The button turns into the reason, so you know what to change.</p>
                 </li><li>
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/err-swap.webp" alt="A swap that fails screen" width="600" height="1264" loading="lazy" decoding="async">
                   <h3>A swap that fails</h3>
@@ -290,18 +194,9 @@
                   <img class="ig-phone" src="../assets/images/case-studies/ingot/empty-home.webp" alt="Nothing in it yet screen" width="600" height="1264" loading="lazy" decoding="async">
                   <h3>Nothing in it yet</h3>
                   <p>Deposit is the only bright button on a new account.</p>
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/empty-search.webp" alt="No results screen" width="600" height="1264" loading="lazy" decoding="async">
-                  <h3>No results</h3>
-                  <p>Shows what you typed and a way back to the market.</p>
-                </li><li>
-                  <img class="ig-phone" src="../assets/images/case-studies/ingot/empty-orders.webp" alt="No open orders screen" width="600" height="1264" loading="lazy" decoding="async">
-                  <h3>No open orders</h3>
-                  <p>One line on what goes here, and a button to start.</p>
                 </li></ul>
             </section>
             <section class="case-section" id="style-guide" aria-labelledby="style-guide-heading">
-              <p class="case-section__label mono" data-mono>Visual system</p>
               <h2 class="h3" id="style-guide-heading" data-lines>Ochre does the talking.</h2>
               <div class="case-prose"><p>White keeps the numbers readable, and black is saved for the next step.</p></div><div class="ig-style">
                 <ul class="ig-swatches"><li class="ig-swatch ig-swatch--big" style="background:#DD9201"><span>Ochre</span><span class="mono">#DD9201</span></li><li class="ig-swatch ig-swatch--big" style="background:#C87D00"><span>Ribbon</span><span class="mono">#C87D00</span></li><li class="ig-swatch" style="background:#F8E9CC"><span>Tint</span><span class="mono">#F8E9CC</span></li><li class="ig-swatch" style="background:#FDF6EA"><span>Cream</span><span class="mono">#FDF6EA</span></li><li class="ig-swatch is-dark" style="background:#000000"><span>Black</span><span class="mono">#000000</span></li><li class="ig-swatch is-line" style="background:#FFFFFF"><span>White</span><span class="mono">#FFFFFF</span></li></ul>
@@ -332,7 +227,6 @@
               </div>
             </section>
             <section class="case-section" id="brand" aria-labelledby="brand-heading">
-              <p class="case-section__label mono" data-mono>Logo &amp; coins</p>
               <h2 class="h3" id="brand-heading" data-lines>A gold bar, and gold coins.</h2>
               <div class="case-prose"><p>The logo is a gold bar in three flat shapes, so it works small and in one colour.</p><p>The coins are 3D, made in Blender with the same gold and the same light, so they look like a set.</p></div><div class="ig-brand">
                 <div class="ig-brand__logo">
@@ -343,14 +237,8 @@
               </div>
             </section>
             <section class="case-section" id="screens" aria-labelledby="screens-heading">
-              <p class="case-section__label mono" data-mono>More screens</p>
               <h2 class="h3" id="screens-heading" data-lines>The rest of the app.</h2>
-              <ul class="ig-screens"><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/intro.webp" alt="Intro: buy crypto with naira" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/create-account.webp" alt="Create your account" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/face-id.webp" alt="Turn on Face ID" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/scan-id.webp" alt="Scan your ID" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/selfie.webp" alt="Take a selfie" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/verified.webp" alt="You’re in" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/notifications.webp" alt="Notifications" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/market.webp" alt="Market" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/price-alert.webp" alt="Set a price alert" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/swap-progress.webp" alt="Swap in progress" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/scan-code.webp" alt="Scan a wallet code" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/usdt-address.webp" alt="Deposit USDT address" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/withdraw-review.webp" alt="Confirm withdrawal to bank" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/order-details.webp" alt="Order details" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/activity.webp" alt="Activity" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/settings.webp" alt="Settings" width="480" height="1011" loading="lazy" decoding="async"></li></ul>
-            </section>
-            <section class="case-section" id="takeaways" aria-labelledby="takeaways-heading">
-              <p class="case-section__label mono" data-mono>Takeaways</p>
-              <h2 class="h3" id="takeaways-heading" data-lines>What I learned.</h2>
-              <ul class="ig-cards ig-cards--plain"><li class="ig-card"><h3>The gaps are the product</h3><p>Choosing a network, failed swaps and empty pages needed as much care as the home page.</p></li><li class="ig-card"><h3>One word can mislead</h3><p>Wallet looked harmless until the send flow needed the same word for something else.</p></li><li class="ig-card"><h3>Less said more</h3><p>The splash got better every time something came off it.</p></li></ul><p class="ig-note">Ingot hasn’t been tested with users yet. Balances, prices and fees are sample data.</p>
+              <ul class="ig-screens"><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/intro.webp" alt="Intro: buy crypto with naira" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/create-account.webp" alt="Create your account" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/market.webp" alt="Market" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/price-alert.webp" alt="Set a price alert" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/swap-progress.webp" alt="Swap in progress" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/withdraw-review.webp" alt="Confirm withdrawal to bank" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/activity.webp" alt="Activity" width="480" height="1011" loading="lazy" decoding="async"></li><li><img class="ig-phone" src="../assets/images/case-studies/ingot/screens/settings.webp" alt="Settings" width="480" height="1011" loading="lazy" decoding="async"></li></ul>
             </section>
             
           </div>

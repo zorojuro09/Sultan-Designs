@@ -178,7 +178,17 @@
     "last": 42,
     "filenamePattern": "assets/images/NEXA {number}.png",
     "width": 303,
-    "height": 658
+    "height": 658,
+    "pick": [
+      1,
+      2,
+      6,
+      11,
+      26,
+      35,
+      38,
+      41
+    ]
   },
   "sourceNotes": [
     "Source: user-supplied NEXA case-study image. Role, six-week duration, tools, survey size, personas, flows and screens are documented in that image.",

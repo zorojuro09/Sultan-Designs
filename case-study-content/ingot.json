@@ -6,176 +6,548 @@
   "summary": "A mobile app for buying, trading and keeping crypto in Nigeria.",
   "role": "UI/UX Designer",
   "scope": "End to end app design · iPhone app",
-  "tools": ["Figma", "Blender"],
+  "tools": [
+    "Figma",
+    "Blender"
+  ],
   "overview": [
     "Ingot is a crypto app for people whose money starts in a bank account, not on an exchange. You put in naira, buy a coin, and trade, swap, send or cash out from one place.",
     "The aim was to make a first purchase feel as simple as a bank transfer, and still leave room to trade properly."
   ],
   "problem": {
     "title": "A first coin asks a lot.",
-    "paragraphs": ["Buying a first coin asks a lot of someone who has never done it before."]
+    "paragraphs": [
+      "Buying a first coin asks a lot of someone who has never done it before."
+    ]
   },
   "goals": [],
   "process": [
-    {"title": "Start from naira", "body": "The first deposit and the first buy both begin with an amount in naira."},
-    {"title": "Ask one thing per screen", "body": "Pick a coin, then an amount, then check it. Each step has one main button."},
-    {"title": "Explain in place", "body": "A hard word gets one plain line, right where it shows up."},
-    {"title": "Slow down the risky parts", "body": "The more final an action is, the more it takes to confirm it."}
+    {
+      "title": "Start from naira",
+      "body": "The first deposit and the first buy both begin with an amount in naira."
+    },
+    {
+      "title": "Ask one thing per screen",
+      "body": "Pick a coin, then an amount, then check it. Each step has one main button."
+    },
+    {
+      "title": "Explain in place",
+      "body": "A hard word gets one plain line, right where it shows up."
+    },
+    {
+      "title": "Slow down the risky parts",
+      "body": "The more final an action is, the more it takes to confirm it."
+    }
   ],
   "approachTitle": "What I aimed for.",
   "decisions": [],
   "media": [],
   "palette": [],
   "paletteConfirmed": false,
-  "outcome": {"title": "", "paragraphs": []},
+  "outcome": {
+    "title": "",
+    "paragraphs": []
+  },
   "reflection": [],
-  "sourceNotes": ["Source: the Ingot case study frame in the Selected works Figma file."],
+  "sourceNotes": [
+    "Source: the Ingot case study frame in the Selected works Figma file."
+  ],
   "ingot": {
     "problems": [
-      {"title": "Money starts in a bank", "body": "People have naira. Many crypto apps open on wallets and coin addresses."},
-      {"title": "The words are new", "body": "Network, slippage and limit order mean nothing on day one."},
-      {"title": "Mistakes can be final", "body": "Coins sent to the wrong address or network usually can’t be pulled back."}
+      {
+        "title": "Money starts in a bank",
+        "body": "People have naira. Many crypto apps open on wallets and coin addresses."
+      },
+      {
+        "title": "The words are new",
+        "body": "Network, slippage and limit order mean nothing on day one."
+      },
+      {
+        "title": "Mistakes can be final",
+        "body": "Coins sent to the wrong address or network usually can’t be pulled back."
+      }
     ],
     "processTitle": "Look first, then flows.",
     "processIntro": "Look first, then flows, then every state a flow can end in.",
     "steps": [
-      {"title": "Set the look", "body": "Home, market and swap came first. They fixed the colour, type and cards."},
-      {"title": "Map the flows", "body": "Each journey was laid out from the first tap to the last screen."},
-      {"title": "Design every state", "body": "Flows got their success, error and empty screens."},
-      {"title": "Refine", "body": "Spacing, names and the network step all changed after review."}
+      {
+        "title": "Set the look",
+        "body": "Home, market and swap came first. They fixed the colour, type and cards."
+      },
+      {
+        "title": "Map the flows",
+        "body": "Each journey was laid out from the first tap to the last screen."
+      },
+      {
+        "title": "Design every state",
+        "body": "Flows got their success, error and empty screens."
+      },
+      {
+        "title": "Refine",
+        "body": "Spacing, names and the network step all changed after review."
+      }
     ],
     "firstDirection": {
       "title": "First direction",
       "screens": [
-        {"image": "orig-home", "alt": "First version of the home screen"},
-        {"image": "orig-market", "alt": "First version of the market screen"},
-        {"image": "orig-swap", "alt": "First version of the swap screen"},
-        {"image": "orig-confirm", "alt": "First version of the swap confirmation"},
-        {"image": "orig-success", "alt": "First version of the swap success screen"}
+        {
+          "image": "orig-home",
+          "alt": "First version of the home screen"
+        },
+        {
+          "image": "orig-market",
+          "alt": "First version of the market screen"
+        },
+        {
+          "image": "orig-swap",
+          "alt": "First version of the swap screen"
+        },
+        {
+          "image": "orig-confirm",
+          "alt": "First version of the swap confirmation"
+        },
+        {
+          "image": "orig-success",
+          "alt": "First version of the swap success screen"
+        }
       ]
     },
     "structureTitle": "Five tabs, one job each.",
     "structureIntro": "Trade takes the middle button, so it’s one tap away from every tab.",
     "tabs": [
-      {"name": "Home", "pages": ["Portfolio", "Deposit", "Withdraw", "Watchlist", "Notifications"]},
-      {"name": "Market", "pages": ["Search and filter", "Coin page", "Buy and sell", "Price alerts"]},
-      {"name": "Trade", "pages": ["Chart", "Order book", "Market orders", "Limit orders", "Order history"], "main": true},
-      {"name": "Assets", "pages": ["Balances", "Deposit and send", "Swap", "Activity", "Receipts"]},
-      {"name": "Settings", "pages": ["Profile", "Security", "Payment methods", "Currency", "Help"]}
+      {
+        "name": "Home",
+        "pages": [
+          "Portfolio",
+          "Deposit",
+          "Withdraw",
+          "Watchlist",
+          "Notifications"
+        ]
+      },
+      {
+        "name": "Market",
+        "pages": [
+          "Search and filter",
+          "Coin page",
+          "Buy and sell",
+          "Price alerts"
+        ]
+      },
+      {
+        "name": "Trade",
+        "pages": [
+          "Chart",
+          "Order book",
+          "Market orders",
+          "Limit orders",
+          "Order history"
+        ],
+        "main": true
+      },
+      {
+        "name": "Assets",
+        "pages": [
+          "Balances",
+          "Deposit and send",
+          "Swap",
+          "Activity",
+          "Receipts"
+        ]
+      },
+      {
+        "name": "Settings",
+        "pages": [
+          "Profile",
+          "Security",
+          "Payment methods",
+          "Currency",
+          "Help"
+        ]
+      }
     ],
     "journeysTitle": "The main journeys.",
     "journeysIntro": "Every one ends on a screen that says what happened.",
     "journeys": [
-      {"name": "Sign up", "steps": ["Intro", "Email", "Passcode", "Face ID", "Verify ID", "Home"]},
-      {"name": "Deposit", "steps": ["Home", "Bank transfer", "Amount", "Bank details", "Received"]},
-      {"name": "Buy", "steps": ["Market", "Coin", "Amount", "Swipe", "Bought"]},
-      {"name": "Trade", "steps": ["Trade", "Pair", "Order type", "Price", "Swipe", "Order placed"]},
-      {"name": "Swap", "steps": ["Assets", "Two coins", "Amount", "Swipe", "Swapped"]},
-      {"name": "Send", "steps": ["Assets", "Coin", "Network", "Address", "Amount", "Swipe", "Passcode", "Sent"]},
-      {"name": "Withdraw", "steps": ["Home", "To your bank", "Amount", "Swipe", "Sent"]}
+      {
+        "name": "Sign up",
+        "steps": [
+          "Intro",
+          "Email",
+          "Passcode",
+          "Face ID",
+          "Verify ID",
+          "Home"
+        ]
+      },
+      {
+        "name": "Deposit",
+        "steps": [
+          "Home",
+          "Bank transfer",
+          "Amount",
+          "Bank details",
+          "Received"
+        ]
+      },
+      {
+        "name": "Buy",
+        "steps": [
+          "Market",
+          "Coin",
+          "Amount",
+          "Swipe",
+          "Bought"
+        ]
+      },
+      {
+        "name": "Trade",
+        "steps": [
+          "Trade",
+          "Pair",
+          "Order type",
+          "Price",
+          "Swipe",
+          "Order placed"
+        ]
+      },
+      {
+        "name": "Swap",
+        "steps": [
+          "Assets",
+          "Two coins",
+          "Amount",
+          "Swipe",
+          "Swapped"
+        ]
+      },
+      {
+        "name": "Send",
+        "steps": [
+          "Assets",
+          "Coin",
+          "Network",
+          "Address",
+          "Amount",
+          "Swipe",
+          "Passcode",
+          "Sent"
+        ]
+      },
+      {
+        "name": "Withdraw",
+        "steps": [
+          "Home",
+          "To your bank",
+          "Amount",
+          "Swipe",
+          "Sent"
+        ]
+      }
     ],
     "nairaTitle": "From naira to Bitcoin.",
     "nairaIntro": "The most important journey in the app. It starts with a bank transfer and ends with a coin.",
     "nairaFlows": [
-      {"title": "Put naira in", "steps": [
-        {"image": "dep-1", "label": "Pick how to pay in"},
-        {"image": "dep-2", "label": "Type an amount"},
-        {"image": "dep-3", "label": "Pay from your bank"},
-        {"image": "dep-4", "label": "See it land"}
-      ]},
-      {"title": "Buy a coin", "steps": [
-        {"image": "buy-1", "label": "Open a coin"},
-        {"image": "buy-2", "label": "Type an amount in naira"},
-        {"image": "buy-3", "label": "Check the cost, then swipe"},
-        {"image": "buy-4", "label": "See what you got"}
-      ]}
+      {
+        "title": "Put naira in",
+        "steps": [
+          {
+            "image": "dep-1",
+            "label": "Pick how to pay in"
+          },
+          {
+            "image": "dep-2",
+            "label": "Type an amount"
+          },
+          {
+            "image": "dep-3",
+            "label": "Pay from your bank"
+          },
+          {
+            "image": "dep-4",
+            "label": "See it land"
+          }
+        ]
+      },
+      {
+        "title": "Buy a coin",
+        "steps": [
+          {
+            "image": "buy-1",
+            "label": "Open a coin"
+          },
+          {
+            "image": "buy-2",
+            "label": "Type an amount in naira"
+          },
+          {
+            "image": "buy-3",
+            "label": "Check the cost, then swipe"
+          },
+          {
+            "image": "buy-4",
+            "label": "See what you got"
+          }
+        ]
+      }
     ],
     "tradeTitle": "Setting your own price.",
     "tradeIntro": "A limit order buys only when a coin reaches the price you choose. The form asks for a price and an amount, and works out the rest.",
     "trade": [
-      {"image": "limit-1", "label": "Watch the market"},
-      {"image": "limit-2", "label": "Set a price"},
-      {"image": "limit-3", "label": "Check the order"},
-      {"image": "limit-4", "label": "Let it wait"}
+      {
+        "image": "limit-1",
+        "label": "Watch the market"
+      },
+      {
+        "image": "limit-2",
+        "label": "Set a price"
+      },
+      {
+        "image": "limit-3",
+        "label": "Check the order"
+      },
+      {
+        "image": "limit-4",
+        "label": "Let it wait"
+      }
     ],
-    "decisionsTitle": "Five choices that shaped the app.",
+    "decisionsTitle": "The choices that shaped it.",
     "decisions": [
-      {"title": "A step for the network", "body": ["The same coin can move on several networks, and the wrong one can lose it. So the network gets its own screen, with help if you’re not sure.", "Bitcoin only has one here, so it skips the step."], "tint": "#F8E9CC", "images": ["dec-network-1", "dec-network-2"], "alts": ["Choose network screen", "Which network help sheet"]},
-      {"title": "Swipe, then passcode", "body": ["Buying, selling, swapping and sending all take a swipe, so a stray tap can’t spend money.", "Coins sent to someone else can’t be called back, so sending asks for the passcode too."], "tint": "#000000", "images": ["dec-swipe-1", "dec-swipe-2"], "alts": ["Confirm send screen with swipe to send", "Enter passcode screen"]},
-      {"title": "A quick buy and a full trade", "body": ["New to this? Pick a coin, type an amount in naira and swipe.", "Want more control? Trade has the candles, the order book and limit orders."], "tint": "#DD9201", "images": ["buy-2", "limit-1"], "alts": ["Buy Bitcoin amount screen", "Trade screen with candles and order book"]},
-      {"title": "Hard words, one line each", "body": ["Market, limit and slippage each get a short line under the name, on the screen where you choose."], "tint": "#F5F5F5", "images": ["dec-words-1", "dec-words-2"], "alts": ["Order type sheet explaining market and limit", "Slippage sheet"]},
-      {"title": "Assets, not Wallet", "body": ["This tab was called Wallet at first. In crypto, a wallet is also the place outside the app you send coins to, so the word was doing two jobs.", "Assets holds what you own. Wallet now only means somewhere else."], "tint": "#FDF6EA", "images": ["dec-assets-1", "dec-assets-2"], "alts": ["Assets tab", "Bitcoin in assets with activity"]}
+      {
+        "title": "Swipe, then passcode",
+        "body": [
+          "Buying, selling, swapping and sending all take a swipe, so a stray tap can’t spend money.",
+          "Coins sent to someone else can’t be called back, so sending asks for the passcode too."
+        ],
+        "tint": "#000000",
+        "images": [
+          "dec-swipe-1",
+          "dec-swipe-2"
+        ],
+        "alts": [
+          "Confirm send screen with swipe to send",
+          "Enter passcode screen"
+        ]
+      },
+      {
+        "title": "A quick buy and a full trade",
+        "body": [
+          "New to this? Pick a coin, type an amount in naira and swipe.",
+          "Want more control? Trade has the candles, the order book and limit orders."
+        ],
+        "tint": "#DD9201",
+        "images": [
+          "buy-2",
+          "limit-1"
+        ],
+        "alts": [
+          "Buy Bitcoin amount screen",
+          "Trade screen with candles and order book"
+        ]
+      },
+      {
+        "title": "Assets, not Wallet",
+        "body": [
+          "This tab was called Wallet at first. In crypto, a wallet is also the place outside the app you send coins to, so the word was doing two jobs.",
+          "Assets holds what you own. Wallet now only means somewhere else."
+        ],
+        "tint": "#FDF6EA",
+        "images": [
+          "dec-assets-1",
+          "dec-assets-2"
+        ],
+        "alts": [
+          "Assets tab",
+          "Bitcoin in assets with activity"
+        ]
+      }
     ],
     "compareTitle": "How two screens changed.",
     "home": {
       "title": "Home",
-      "notes": ["Spacing follows one grid, so edges line up from the header to the tab bar.", "Prices are bigger and the small print is shorter.", "Icons all come from one set, Hugeicons.", "Search joined notifications in the header."],
-      "before": "orig-home", "after": "hero-phone"
+      "notes": [
+        "Spacing follows one grid, so edges line up from the header to the tab bar.",
+        "Prices are bigger and the small print is shorter.",
+        "Icons all come from one set, Hugeicons.",
+        "Search joined notifications in the header."
+      ],
+      "before": "orig-home",
+      "after": "hero-phone"
     },
     "splash": {
       "title": "Splash",
-      "body": ["Earlier versions had 3D coins floating around the logo. They looked good and said too much for a screen you see for a second.", "The final one is a colour and a mark. The name changed on the way too, from Wura to Ingot."],
-      "versions": [{"image": "splash-1", "label": "Early"}, {"image": "splash-2", "label": "Later"}, {"image": "splash-3", "label": "Final"}]
+      "body": [
+        "Earlier versions had 3D coins floating around the logo. They looked good and said too much for a screen you see for a second.",
+        "The final one is a colour and a mark. The name changed on the way too, from Wura to Ingot."
+      ],
+      "versions": [
+        {
+          "image": "splash-1",
+          "label": "Early"
+        },
+        {
+          "image": "splash-2",
+          "label": "Later"
+        },
+        {
+          "image": "splash-3",
+          "label": "Final"
+        }
+      ]
     },
     "statesTitle": "When things go wrong.",
     "statesIntro": "Errors say what happened and what to do next. Empty screens point somewhere useful.",
     "states": [
-      {"image": "err-address", "title": "Wrong address", "body": "Caught before the amount, and it names the network the address belongs to."},
-      {"image": "err-money", "title": "Not enough money", "body": "The button turns into the reason, so you know what to change."},
-      {"image": "err-swap", "title": "A swap that fails", "body": "It says nothing was charged, then offers two ways forward."},
-      {"image": "empty-home", "title": "Nothing in it yet", "body": "Deposit is the only bright button on a new account."},
-      {"image": "empty-search", "title": "No results", "body": "Shows what you typed and a way back to the market."},
-      {"image": "empty-orders", "title": "No open orders", "body": "One line on what goes here, and a button to start."}
+      {
+        "image": "err-address",
+        "title": "Wrong address",
+        "body": "Caught before the amount, and it names the network the address belongs to."
+      },
+      {
+        "image": "err-swap",
+        "title": "A swap that fails",
+        "body": "It says nothing was charged, then offers two ways forward."
+      },
+      {
+        "image": "empty-home",
+        "title": "Nothing in it yet",
+        "body": "Deposit is the only bright button on a new account."
+      }
     ],
     "styleTitle": "Ochre does the talking.",
     "styleIntro": "White keeps the numbers readable, and black is saved for the next step.",
     "colours": [
-      {"label": "Ochre", "value": "#DD9201", "big": true},
-      {"label": "Ribbon", "value": "#C87D00", "big": true},
-      {"label": "Tint", "value": "#F8E9CC"},
-      {"label": "Cream", "value": "#FDF6EA"},
-      {"label": "Black", "value": "#000000", "dark": true},
-      {"label": "White", "value": "#FFFFFF", "line": true}
+      {
+        "label": "Ochre",
+        "value": "#DD9201",
+        "big": true
+      },
+      {
+        "label": "Ribbon",
+        "value": "#C87D00",
+        "big": true
+      },
+      {
+        "label": "Tint",
+        "value": "#F8E9CC"
+      },
+      {
+        "label": "Cream",
+        "value": "#FDF6EA"
+      },
+      {
+        "label": "Black",
+        "value": "#000000",
+        "dark": true
+      },
+      {
+        "label": "White",
+        "value": "#FFFFFF",
+        "line": true
+      }
     ],
     "type": [
-      {"sample": "₦50,000", "use": "Amounts, 72 Light", "size": "amount"},
-      {"sample": "Buy crypto", "use": "Headlines, 72 Regular", "size": "headline"},
-      {"sample": "Assets", "use": "Tab titles, 30 Regular", "size": "tab"},
-      {"sample": "Confirm Buy", "use": "Page titles, 18 Medium", "size": "page"},
-      {"sample": "You get 0.00045 BTC", "use": "Details, 14 to 16 Light", "size": "detail"}
+      {
+        "sample": "₦50,000",
+        "use": "Amounts, 72 Light",
+        "size": "amount"
+      },
+      {
+        "sample": "Buy crypto",
+        "use": "Headlines, 72 Regular",
+        "size": "headline"
+      },
+      {
+        "sample": "Assets",
+        "use": "Tab titles, 30 Regular",
+        "size": "tab"
+      },
+      {
+        "sample": "Confirm Buy",
+        "use": "Page titles, 18 Medium",
+        "size": "page"
+      },
+      {
+        "sample": "You get 0.00045 BTC",
+        "use": "Details, 14 to 16 Light",
+        "size": "detail"
+      }
     ],
     "brandTitle": "A gold bar, and gold coins.",
-    "brand": ["The logo is a gold bar in three flat shapes, so it works small and in one colour.", "The coins are 3D, made in Blender with the same gold and the same light, so they look like a set."],
+    "brand": [
+      "The logo is a gold bar in three flat shapes, so it works small and in one colour.",
+      "The coins are 3D, made in Blender with the same gold and the same light, so they look like a set."
+    ],
     "coins": [
-      {"image": "coin-naira", "alt": "3D naira coin"},
-      {"image": "coin-bitcoin", "alt": "3D Bitcoin coin"},
-      {"image": "coin-tether", "alt": "3D Tether coin"},
-      {"image": "coin-ethereum", "alt": "3D Ethereum coin"},
-      {"image": "coin-solana", "alt": "3D Solana coin"}
+      {
+        "image": "coin-naira",
+        "alt": "3D naira coin"
+      },
+      {
+        "image": "coin-bitcoin",
+        "alt": "3D Bitcoin coin"
+      },
+      {
+        "image": "coin-tether",
+        "alt": "3D Tether coin"
+      },
+      {
+        "image": "coin-ethereum",
+        "alt": "3D Ethereum coin"
+      },
+      {
+        "image": "coin-solana",
+        "alt": "3D Solana coin"
+      }
     ],
     "screensTitle": "The rest of the app.",
     "screens": [
-      {"image": "intro", "alt": "Intro: buy crypto with naira"},
-      {"image": "create-account", "alt": "Create your account"},
-      {"image": "face-id", "alt": "Turn on Face ID"},
-      {"image": "scan-id", "alt": "Scan your ID"},
-      {"image": "selfie", "alt": "Take a selfie"},
-      {"image": "verified", "alt": "You’re in"},
-      {"image": "notifications", "alt": "Notifications"},
-      {"image": "market", "alt": "Market"},
-      {"image": "price-alert", "alt": "Set a price alert"},
-      {"image": "swap-progress", "alt": "Swap in progress"},
-      {"image": "scan-code", "alt": "Scan a wallet code"},
-      {"image": "usdt-address", "alt": "Deposit USDT address"},
-      {"image": "withdraw-review", "alt": "Confirm withdrawal to bank"},
-      {"image": "order-details", "alt": "Order details"},
-      {"image": "activity", "alt": "Activity"},
-      {"image": "settings", "alt": "Settings"}
+      {
+        "image": "intro",
+        "alt": "Intro: buy crypto with naira"
+      },
+      {
+        "image": "create-account",
+        "alt": "Create your account"
+      },
+      {
+        "image": "market",
+        "alt": "Market"
+      },
+      {
+        "image": "price-alert",
+        "alt": "Set a price alert"
+      },
+      {
+        "image": "swap-progress",
+        "alt": "Swap in progress"
+      },
+      {
+        "image": "withdraw-review",
+        "alt": "Confirm withdrawal to bank"
+      },
+      {
+        "image": "activity",
+        "alt": "Activity"
+      },
+      {
+        "image": "settings",
+        "alt": "Settings"
+      }
     ],
     "takeaways": [
-      {"title": "The gaps are the product", "body": "Choosing a network, failed swaps and empty pages needed as much care as the home page."},
-      {"title": "One word can mislead", "body": "Wallet looked harmless until the send flow needed the same word for something else."},
-      {"title": "Less said more", "body": "The splash got better every time something came off it."}
+      {
+        "title": "The gaps are the product",
+        "body": "Choosing a network, failed swaps and empty pages needed as much care as the home page."
+      },
+      {
+        "title": "One word can mislead",
+        "body": "Wallet looked harmless until the send flow needed the same word for something else."
+      },
+      {
+        "title": "Less said more",
+        "body": "The splash got better every time something came off it."
+      }
     ],
     "note": "Ingot hasn’t been tested with users yet. Balances, prices and fees are sample data."
   }
