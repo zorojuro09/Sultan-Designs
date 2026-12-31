@@ -60,7 +60,7 @@
       },
       {
         "title": "The words are new",
-        "body": "Network, slippage and limit order mean nothing on day one."
+        "body": "Network, slippage and leverage mean nothing on day one."
       },
       {
         "title": "Mistakes can be final",
@@ -246,7 +246,7 @@
       }
     ],
     "nairaTitle": "From naira to Bitcoin.",
-    "nairaIntro": "The most important journey in the app. It starts with a bank transfer and ends with a coin.",
+    "nairaIntro": "The most important journey in the app. A bank transfer becomes USDT, and USDT buys the coin.",
     "nairaFlows": [
       {
         "title": "Put naira in",
@@ -278,11 +278,11 @@
           },
           {
             "image": "buy-2",
-            "label": "Type an amount in naira"
+            "label": "Type an amount"
           },
           {
             "image": "buy-3",
-            "label": "Check the cost, then swipe"
+            "label": "Check it, then swipe"
           },
           {
             "image": "buy-4",
@@ -291,24 +291,24 @@
         ]
       }
     ],
-    "tradeTitle": "Setting your own price.",
-    "tradeIntro": "A limit order buys only when a coin reaches the price you choose. The form asks for a price and an amount, and works out the rest.",
+    "tradeTitle": "Trading long or short.",
+    "tradeIntro": "Trade is for people who want more. They can earn when a price goes up or down, and use leverage to make a trade bigger. The risk is on screen before anything opens.",
     "trade": [
       {
-        "image": "limit-1",
-        "label": "Watch the market"
+        "image": "perp-1",
+        "label": "Pick long or short"
       },
       {
-        "image": "limit-2",
-        "label": "Set a price"
+        "image": "perp-2",
+        "label": "Set the leverage"
       },
       {
-        "image": "limit-3",
-        "label": "Check the order"
+        "image": "perp-3",
+        "label": "Check it, then swipe"
       },
       {
-        "image": "limit-4",
-        "label": "Let it wait"
+        "image": "perp-4",
+        "label": "Follow the trade"
       }
     ],
     "decisionsTitle": "The choices that shaped it.",
@@ -316,7 +316,7 @@
       {
         "title": "Swipe, then passcode",
         "body": [
-          "Buying, selling, swapping and sending all take a swipe, so a stray tap can’t spend money.",
+          "Buying, selling, swapping, trading and sending all take a swipe, so a stray tap can’t spend money.",
           "Coins sent to someone else can’t be called back, so sending asks for the passcode too."
         ],
         "tint": "#000000",
@@ -332,33 +332,33 @@
       {
         "title": "A quick buy and a full trade",
         "body": [
-          "New to this? Pick a coin, type an amount in naira and swipe.",
-          "Want more control? Trade has the candles, the order book and limit orders."
+          "New to this? Put in naira, pick a coin, type an amount and swipe.",
+          "Want more control? Switch to Limit to name your price, or open Trade to go long or short."
         ],
         "tint": "#DD9201",
         "images": [
-          "buy-2",
-          "limit-1"
+          "dec-buy-1",
+          "dec-buy-2"
         ],
         "alts": [
-          "Buy Bitcoin amount screen",
-          "Trade screen with candles and order book"
+          "Buy Bitcoin screen with a 20 USDT amount",
+          "Bitcoin perp screen with candles, long and short"
         ]
       },
       {
-        "title": "Assets, not Wallet",
+        "title": "Show the risk first",
         "body": [
-          "This tab was called Wallet at first. In crypto, a wallet is also the place outside the app you send coins to, so the word was doing two jobs.",
-          "Assets holds what you own. Wallet now only means somewhere else."
+          "Leverage can wipe out what you put in. The slider says how small a drop would close the trade, and turns red when that drop gets tiny.",
+          "If an open trade gets close, the screen says so and offers two ways out."
         ],
-        "tint": "#FDF6EA",
+        "tint": "#000000",
         "images": [
-          "dec-assets-1",
-          "dec-assets-2"
+          "dec-risk-1",
+          "dec-risk-2"
         ],
         "alts": [
-          "Assets tab",
-          "Bitcoin in assets with activity"
+          "Leverage sheet set to 25x with a warning",
+          "Open trade close to being closed, with cash out"
         ]
       }
     ],
@@ -515,20 +515,20 @@
         "alt": "Market"
       },
       {
-        "image": "price-alert",
-        "alt": "Set a price alert"
+        "image": "perps",
+        "alt": "Perps list with Bitcoin, Ethereum and Solana"
       },
       {
         "image": "swap-progress",
-        "alt": "Swap in progress"
+        "alt": "Swap in progress, Bitcoin to Ethereum"
       },
       {
         "image": "withdraw-review",
         "alt": "Confirm withdrawal to bank"
       },
       {
-        "image": "activity",
-        "alt": "Activity"
+        "image": "auto-close",
+        "alt": "Auto close sheet with take profit and stop loss"
       },
       {
         "image": "settings",

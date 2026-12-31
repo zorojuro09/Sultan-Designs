@@ -183,6 +183,7 @@ def render_ingot_sections(data, list_details, paragraphs):
         ('challenge', 'Challenge', 'The challenge', data['problem']['title'], f'<div class="case-prose">{paragraphs(data["problem"]["paragraphs"])}</div>' + cards(s['problems'])),
         ('approach', 'Approach', 'The approach', data['approachTitle'], list_details(data['process'], 'case-process')),
         ('naira-to-bitcoin', 'Naira to Bitcoin', 'Key flow', s['nairaTitle'], intro(s['nairaIntro']) + naira(s['nairaFlows'])),
+        ('trading', 'Trading', 'Trading', s['tradeTitle'], intro(s['tradeIntro']) + phone_row(s['trade'])),
         ('decisions', 'Decisions', 'Design decisions', s['decisionsTitle'], decisions(s['decisions'])),
         ('before-after', 'Before &amp; after', 'Before &amp; after', s['compareTitle'], before_after(s)),
         ('errors', 'Errors', 'When things go wrong', s['statesTitle'], intro(s['statesIntro']) + states(s['states'])),
