@@ -6,6 +6,16 @@ Use 1600–2400 px-wide image exports or 2× exports of your frames. Keep full d
 
 Save each export at the listed path. PNG, JPG, SVG and WebP images with the same filename stem are also accepted. MP4/WebM are accepted for walkthroughs. Then run `python scripts/build-case-studies.py` to replace the placeholders. The build leaves missing media as intentional placeholders.
 
+## Ingot
+
+| Import | File | Export guidance |
+| --- | --- | --- |
+
+## Sturdi
+
+| Import | File | Export guidance |
+| --- | --- | --- |
+
 ## NEXA
 
 Research, information architecture and user flows are authored in the page. No image exports are needed for these sections. To add survey-result charts later, provide the original response totals per question; the current visual records the study scope only.
@@ -24,16 +34,6 @@ The complete screen gallery is already included after Outcome & Reflection, usin
 | Hikaru in context | `assets/images/case-studies/hikaru/in-context.webp` | Laptop mockup of the homepage. |
 | The full storefront | `assets/images/case-studies/hikaru/desktop-homepage.webp` | Full-length desktop homepage export. |
 | Product discovery in detail | `assets/images/case-studies/hikaru/product-discovery.webp` | Close-up of the browsing sections. |
-
-## Sturdi
-
-| Import | File | Export guidance |
-| --- | --- | --- |
-
-## Ingot
-
-| Import | File | Export guidance |
-| --- | --- | --- |
 
 ## AutoPulse
 

@@ -13,8 +13,8 @@ from sturdi_sections import render_sturdi_sections
 from ingot_sections import render_ingot_sections
 
 ROOT = Path(__file__).resolve().parents[1]
-FEATURED = ['nexa', 'hikaru', 'sturdi', 'ingot']
-ORDER = ['nexa', 'hikaru', 'sturdi', 'ingot', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
+FEATURED = ['ingot', 'sturdi', 'nexa', 'hikaru']
+ORDER = ['ingot', 'sturdi', 'nexa', 'hikaru', 'autopulse', 'wvlk', 'lyrics', 'voxpilot']
 PREVIEWS = {
     'nexa': 'project-nexa-preview.webp',
     'autopulse': 'project-autopulse-preview.webp',
