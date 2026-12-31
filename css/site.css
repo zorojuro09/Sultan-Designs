@@ -427,7 +427,7 @@ html:not(.js) .visual__curtain { display: none; }
   display: grid;
   grid-template-rows: minmax(0, 100%);
   place-items: center;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 5 / 4;
   background: var(--card-bg, var(--surface));
 }
 .work-card__media img { width: auto; height: 84%; object-fit: contain; filter: drop-shadow(0 1.5rem 2.5rem rgba(0,0,0,0.12)); transition: transform 0.9s var(--ease-out); }
@@ -627,7 +627,7 @@ html:not(.js) .cta__inline-visual { width: 1.4em; }
   .nav__menu { grid-column: 3 / span 1; }
   .nav__talk { grid-column: 4 / span 1; }
   .work-grid { grid-template-columns: 1fr; }
-  .work-card__media { aspect-ratio: 4 / 4.4; }
+  .work-card__media { aspect-ratio: 1 / 1; }
   .services__tag { display: none; }
   .cta__copy { grid-column: 1 / -1; }
     .footer__col--nav, .footer__col--social { grid-column: span 2; }
